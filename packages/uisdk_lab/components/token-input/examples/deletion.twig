@@ -1,0 +1,68 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        {% embed 'uisdk:select' with { options: {"default-value":"whole"} } only %}
+          {% block content %}
+          {% embed 'uisdk:select-label' only %}
+            {% block content -%}
+              Backspace
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select-trigger' only %}
+            {% block content %}
+            <button>
+              {{ include('uisdk:select-value', {}, with_context = false) }}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select-content' only %}
+            {% block content %}
+            
+                  {% embed 'uisdk:select-item' with { options: {"value":"whole"} } only %}
+                    {% block content %}
+                    Whole
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-item' with { options: {"value":"select"} } only %}
+                    {% block content %}
+                    Select
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-item' with { options: {"value":"revert"} } only %}
+                    {% block content %}
+                    Revert
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </div>
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Prompt
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

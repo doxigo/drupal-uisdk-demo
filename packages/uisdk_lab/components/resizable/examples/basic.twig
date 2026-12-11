@@ -1,0 +1,36 @@
+{% embed 'uisdk:resizable' only %}
+  {% block content %}
+      {% embed 'uisdk:resizable-panel' with { options: {"default-size":35,"min-size":20} } only %}
+        {% block content %}
+        <h3>Files</h3>
+        <ul>
+          <li>page.tsx</li>
+          <li>layout.tsx</li>
+          <li>globals.css</li>
+        </ul>
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:resizable-handle', { attributes: create_attribute({"aria-label":"Resize files"}) }, with_context = false) }}
+      {% embed 'uisdk:resizable-panel' with { options: {"default-size":65,"min-size":40} } only %}
+        {% block content %}
+        {% embed 'uisdk:resizable' with { options: {"orientation":"vertical"} } only %}
+          {% block content %}
+          {% embed 'uisdk:resizable-panel' with { options: {"default-size":60,"min-size":30} } only %}
+            {% block content %}
+            <h3>page.tsx</h3>
+            <span data-slot="hint">Saved just now</span>
+            {% endblock %}
+          {% endembed %}
+          {{ include('uisdk:resizable-handle', { attributes: create_attribute({"aria-label":"Resize editor"}) }, with_context = false) }}
+          {% embed 'uisdk:resizable-panel' with { options: {"default-size":40,"min-size":30} } only %}
+            {% block content %}
+            <h3>Terminal</h3>
+            <span data-slot="hint">Ready on port 3000</span>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

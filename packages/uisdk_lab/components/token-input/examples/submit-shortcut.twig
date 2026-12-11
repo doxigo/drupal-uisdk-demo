@@ -1,0 +1,16 @@
+<form>
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Message
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:token-input' with { options: {"submit-shortcut":"mod+enter"} } only %}
+          {% block content %}
+          {{ include('uisdk:token-input-editor', { options: {"placeholder":"Write a message…"} }, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </form>

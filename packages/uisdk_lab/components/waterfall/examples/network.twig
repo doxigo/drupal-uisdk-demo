@@ -1,0 +1,119 @@
+{% embed 'uisdk:waterfall' with { attributes: create_attribute({"aria-label":"Network requests"}) } only %}
+  {% block content %}
+      {% embed 'uisdk:waterfall-header-row' only %}
+        {% block content %}
+        {% embed 'uisdk:waterfall-column-header' only %}
+          {% block content -%}
+            Name
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:waterfall-column-header' only %}
+          {% block content -%}
+            Size
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:waterfall-column-header' with { attributes: create_attribute({"aria-label":"Timeline"}) } only %}
+          {% block content %}
+          {{ include('uisdk:waterfall-axis', { options: {"max-ticks":5} }, with_context = false) }}
+          {% embed 'uisdk:waterfall-mark' with { options: {"time":620} } only %}
+            {% block content -%}
+              DOMContentLoaded
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      
+            {% embed 'uisdk:waterfall-row' with { options: {"value":"document"} } only %}
+              {% block content %}
+              {% embed 'uisdk:waterfall-row-header' only %}
+                {% block content -%}
+                  /
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:waterfall-cell' only %}
+                {% block content -%}
+                  14 kB
+                {%- endblock %}
+              {% endembed %}
+              {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:waterfall-row' with { options: {"value":"styles"} } only %}
+              {% block content %}
+              {% embed 'uisdk:waterfall-row-header' only %}
+                {% block content -%}
+                  app.css
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:waterfall-cell' only %}
+                {% block content -%}
+                  8 kB
+                {%- endblock %}
+              {% endembed %}
+              {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:waterfall-row' with { options: {"value":"script"} } only %}
+              {% block content %}
+              {% embed 'uisdk:waterfall-row-header' only %}
+                {% block content -%}
+                  app.js
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:waterfall-cell' only %}
+                {% block content -%}
+                  212 kB
+                {%- endblock %}
+              {% endembed %}
+              {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:waterfall-row' with { options: {"value":"font"} } only %}
+              {% block content %}
+              {% embed 'uisdk:waterfall-row-header' only %}
+                {% block content -%}
+                  inter.woff2
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:waterfall-cell' only %}
+                {% block content -%}
+                  48 kB
+                {%- endblock %}
+              {% endembed %}
+              {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:waterfall-row' with { options: {"value":"user"} } only %}
+              {% block content %}
+              {% embed 'uisdk:waterfall-row-header' only %}
+                {% block content -%}
+                  api/user
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:waterfall-cell' only %}
+                {% block content -%}
+                  1 kB
+                {%- endblock %}
+              {% endembed %}
+              {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:waterfall-row' with { options: {"value":"avatar"} } only %}
+              {% block content %}
+              {% embed 'uisdk:waterfall-row-header' only %}
+                {% block content -%}
+                  avatar.png
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:waterfall-cell' only %}
+                {% block content -%}
+                  36 kB
+                {%- endblock %}
+              {% endembed %}
+              {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+              {% endblock %}
+            {% endembed %}
+      {% endblock %}
+{% endembed %}

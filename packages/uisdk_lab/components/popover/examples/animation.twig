@@ -1,0 +1,30 @@
+{% embed 'uisdk:popover' only %}
+  {% block content %}
+      {% embed 'uisdk:popover-trigger' only %}
+        {% block content %}
+        <button>What's New</button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:popover-content' with { options: {"keep-mounted":true} } only %}
+        {% block content %}
+        {% embed 'uisdk:popover-title' only %}
+          {% block content -%}
+            What's new
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:popover-description' only %}
+          {% block content -%}
+            Comments now support threads and reactions.
+          {%- endblock %}
+        {% endembed %}
+        <div data-slot="row">
+          {% embed 'uisdk:popover-close' only %}
+            {% block content %}
+            <button data-variant="solid">Got It</button>
+            {% endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

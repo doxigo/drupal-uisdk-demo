@@ -1,0 +1,34 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Temperature
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:number-input' with { options: {"default-value":-2,"min":-20,"max":40} } only %}
+        {% block content %}
+        {% embed 'uisdk:number-input-group' only %}
+          {% block content %}
+          {% embed 'uisdk:number-input-decrement' only %}
+            {% block content %}
+            <button aria-label="Colder">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:number-input-control' only %}
+            {% block content %}
+            <input />
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:number-input-increment' only %}
+            {% block content %}
+            <button aria-label="Warmer"></button>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

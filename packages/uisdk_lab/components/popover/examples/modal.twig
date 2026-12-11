@@ -1,0 +1,108 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        {% embed 'uisdk:select' with { options: {"default-value":"false"} } only %}
+          {% block content %}
+          {% embed 'uisdk:select-label' only %}
+            {% block content -%}
+              Modal
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select-trigger' only %}
+            {% block content %}
+            <button>
+              {{ include('uisdk:select-value', {}, with_context = false) }}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select-content' with { attributes: create_attribute({"hidden":""}) } only %}
+            {% block content %}
+            
+                  {% embed 'uisdk:select-item' with { options: {"value":"false"} } only %}
+                    {% block content %}
+                    Non-modal
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-item' with { options: {"value":"trap-focus"} } only %}
+                    {% block content %}
+                    Trap focus
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-item' with { options: {"value":"true"} } only %}
+                    {% block content %}
+                    Modal
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </div>
+      {% embed 'uisdk:popover' with { options: {"modal":false} } only %}
+        {% block content %}
+        {% embed 'uisdk:popover-trigger' only %}
+          {% block content %}
+          <button>Add Comment</button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:popover-content' only %}
+          {% block content %}
+          {% embed 'uisdk:popover-title' only %}
+            {% block content -%}
+              Add a comment
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:popover-description' only %}
+            {% block content -%}
+              Tab can leave, and focus leaving closes it.
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:field' only %}
+            {% block content %}
+            {% embed 'uisdk:field-label' only %}
+              {% block content -%}
+                Comment
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:textarea' only %}
+              {% block content %}
+              <textarea>Looks good to me.</textarea>
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          <div data-slot="row">
+            {% embed 'uisdk:popover-close' only %}
+              {% block content %}
+              <button>Cancel</button>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:popover-close' only %}
+              {% block content %}
+              <button data-variant="solid">Comment</button>
+              {% endblock %}
+            {% endembed %}
+          </div>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

@@ -1,0 +1,10 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Signed on
+        {%- endblock %}
+      {% endembed %}
+      {{ include('uisdk:date-input', { options: {"default-value":"2026-11-02","read-only":true} }, with_context = false) }}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,41 @@
+{% embed 'uisdk:toggle-group' with { options: {"default-value":"start","deselectable":false}, attributes: create_attribute({"aria-label":"Text alignment"}) } only %}
+  {% block content %}
+      
+            {% embed 'uisdk:toggle' with { options: {"value":"start"} } only %}
+              {% block content %}
+              <button aria-label="Align start">
+                {% embed 'uisdk:toggle-icon' with { options: {"mirror":true} } only %}
+                  {% block content -%}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 5H3"></path><path d="M15 12H3"></path><path d="M17 19H3"></path></svg>
+                  {%- endblock %}
+                {% endembed %}
+              </button>
+              {% endblock %}
+            {% endembed %}
+          
+            {% embed 'uisdk:toggle' with { options: {"value":"center"} } only %}
+              {% block content %}
+              <button aria-label="Align center">
+                {% embed 'uisdk:toggle-icon' only %}
+                  {% block content -%}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 5H3"></path><path d="M17 12H7"></path><path d="M19 19H5"></path></svg>
+                  {%- endblock %}
+                {% endembed %}
+              </button>
+              {% endblock %}
+            {% endembed %}
+          
+            {% embed 'uisdk:toggle' with { options: {"value":"end"} } only %}
+              {% block content %}
+              <button aria-label="Align end">
+                {% embed 'uisdk:toggle-icon' with { options: {"mirror":true} } only %}
+                  {% block content -%}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 5H3"></path><path d="M21 12H9"></path><path d="M21 19H7"></path></svg>
+                  {%- endblock %}
+                {% endembed %}
+              </button>
+              {% endblock %}
+            {% endembed %}
+          
+      {% endblock %}
+{% endembed %}

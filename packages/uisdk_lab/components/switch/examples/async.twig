@@ -1,0 +1,8 @@
+<label data-slot="label">
+      Automatic backups
+      {% embed 'uisdk:switch' with { attributes: create_attribute({"aria-busy":"false"}) } only %}
+        {% block content %}
+        {{ include('uisdk:switch-thumb', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+    </label>

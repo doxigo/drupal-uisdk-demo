@@ -1,0 +1,21 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Popover trigger"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        disabled: {"type":"boolean"}
+        focusable-when-disabled: {"type":"boolean"}
+        shortcut: {"type":"string"}
+        for: {"type":"string"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/popover

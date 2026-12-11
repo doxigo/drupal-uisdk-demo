@@ -1,0 +1,31 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Carousel"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        page: {"type":"number"}
+        default-page: {"type":"number"}
+        playing: {"type":"boolean"}
+        default-playing: {"type":"boolean"}
+        interval: {"type":"number"}
+        orientation: {"enum":["horizontal","vertical"]}
+        align: {"enum":["center","start","end"]}
+        slides-per-page: {"anyOf":[{"type":"number"},{"enum":["auto"]}]}
+        loop: {"type":"boolean"}
+        skip-snaps: {"type":"boolean"}
+        drag-free: {"type":"boolean"}
+        drag: {"type":"boolean"}
+        disabled: {"type":"boolean"}
+        debug: {"type":"boolean"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/carousel

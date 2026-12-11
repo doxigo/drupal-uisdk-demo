@@ -1,0 +1,60 @@
+{% embed 'uisdk:field-set' only %}
+  {% block content %}
+      <fieldset>
+        <legend>Address</legend>
+        {% embed 'uisdk:field-description' only %}
+          {% block content -%}
+            We need your address to deliver your order.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field-group' only %}
+          {% block content %}
+          {% embed 'uisdk:field' with { options: {"name":"street"} } only %}
+            {% block content %}
+            {% embed 'uisdk:field-label' only %}
+              {% block content -%}
+                Street address
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:input' only %}
+              {% block content -%}
+                <input autocomplete="street-address" />
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          <div data-slot="grid">
+            {% embed 'uisdk:field' with { options: {"name":"city"} } only %}
+              {% block content %}
+              {% embed 'uisdk:field-label' only %}
+                {% block content -%}
+                  City
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:input' only %}
+                {% block content -%}
+                  <input autocomplete="address-level2" />
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:field' with { options: {"name":"postal-code"} } only %}
+              {% block content %}
+              {% embed 'uisdk:field-label' only %}
+                {% block content -%}
+                  Postal code
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:input' only %}
+                {% block content -%}
+                  <input autocomplete="postal-code" />
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+          </div>
+          {% endblock %}
+        {% endembed %}
+      </fieldset>
+      {% endblock %}
+{% endembed %}

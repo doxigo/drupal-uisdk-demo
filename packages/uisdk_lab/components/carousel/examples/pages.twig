@@ -1,0 +1,96 @@
+{% embed 'uisdk:carousel' with { options: {"slides-per-page":3}, attributes: create_attribute({"aria-label":"Products"}) } only %}
+  {% block content %}
+      <div data-slot="row">
+        {% embed 'uisdk:carousel-previous' only %}
+          {% block content %}
+          <button aria-label="Previous page"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:carousel-viewport' only %}
+          {% block content %}
+          {% embed 'uisdk:carousel-content' only %}
+            {% block content %}
+            {% embed 'uisdk:carousel-item' only %}
+              {% block content -%}
+                <div data-slot="tile">1</div>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' only %}
+              {% block content -%}
+                <div data-slot="tile">2</div>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' only %}
+              {% block content -%}
+                <div data-slot="tile">3</div>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' only %}
+              {% block content -%}
+                <div data-slot="tile">4</div>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' only %}
+              {% block content -%}
+                <div data-slot="tile">5</div>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' only %}
+              {% block content -%}
+                <div data-slot="tile">6</div>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' only %}
+              {% block content -%}
+                <div data-slot="tile">7</div>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' only %}
+              {% block content -%}
+                <div data-slot="tile">8</div>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:carousel-next' only %}
+          {% block content %}
+          <button aria-label="Next page"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+          {% endblock %}
+        {% endembed %}
+      </div>
+      <div data-slot="row">
+        {% embed 'uisdk:carousel-indicator-group' with { attributes: create_attribute({"aria-label":"Choose a page"}) } only %}
+          {% block content %}
+          {% embed 'uisdk:carousel-indicator' only %}
+            {% block content -%}
+              <button aria-label="Page 1"></button>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-indicator' only %}
+            {% block content -%}
+              <button aria-label="Page 2"></button>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-indicator' only %}
+            {% block content -%}
+              <button aria-label="Page 3"></button>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-indicator' only %}
+            {% block content -%}
+              <button aria-label="Page 4"></button>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-indicator' only %}
+            {% block content -%}
+              <button aria-label="Page 5"></button>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-indicator' only %}
+            {% block content -%}
+              <button aria-label="Page 6"></button>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-indicator' only %}
+            {% block content -%}
+              <button aria-label="Page 7"></button>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-indicator' only %}
+            {% block content -%}
+              <button aria-label="Page 8"></button>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </div>
+      {% endblock %}
+{% endembed %}

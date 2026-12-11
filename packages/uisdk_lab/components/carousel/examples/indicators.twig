@@ -1,0 +1,66 @@
+{% embed 'uisdk:carousel' with { attributes: create_attribute({"aria-label":"Photos"}) } only %}
+  {% block content %}
+      {% embed 'uisdk:carousel-viewport' only %}
+        {% block content %}
+        {% embed 'uisdk:carousel-content' only %}
+          {% block content %}
+          {% embed 'uisdk:carousel-item' only %}
+            {% block content -%}
+              <div data-slot="tile">Dunes</div>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-item' only %}
+            {% block content -%}
+              <div data-slot="tile">Forest</div>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-item' only %}
+            {% block content -%}
+              <div data-slot="tile">Glacier</div>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-item' only %}
+            {% block content -%}
+              <div data-slot="tile">Canyon</div>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-item' only %}
+            {% block content -%}
+              <div data-slot="tile">Meadow</div>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-item' only %}
+            {% block content -%}
+              <div data-slot="tile">Harbor</div>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:carousel-indicator-group' with { attributes: create_attribute({"aria-label":"Choose a photo"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:carousel-indicator' only %}
+          {% block content -%}
+            <button aria-label="Dunes"></button>
+          {%- endblock %}
+        {% endembed %}{% embed 'uisdk:carousel-indicator' only %}
+          {% block content -%}
+            <button aria-label="Forest"></button>
+          {%- endblock %}
+        {% endembed %}{% embed 'uisdk:carousel-indicator' only %}
+          {% block content -%}
+            <button aria-label="Glacier"></button>
+          {%- endblock %}
+        {% endembed %}{% embed 'uisdk:carousel-indicator' only %}
+          {% block content -%}
+            <button aria-label="Canyon"></button>
+          {%- endblock %}
+        {% endembed %}{% embed 'uisdk:carousel-indicator' only %}
+          {% block content -%}
+            <button aria-label="Meadow"></button>
+          {%- endblock %}
+        {% endembed %}{% embed 'uisdk:carousel-indicator' only %}
+          {% block content -%}
+            <button aria-label="Harbor"></button>
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

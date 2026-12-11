@@ -1,0 +1,14 @@
+{% embed 'uisdk:tooltip' only %}
+  {% block content %}
+      {% embed 'uisdk:tooltip-trigger' only %}
+        {% block content -%}
+          <a href="https://example.com/changelog" data-variant="link">Changelog</a>
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tooltip-content' only %}
+        {% block content -%}
+          See what's new in 2.0
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

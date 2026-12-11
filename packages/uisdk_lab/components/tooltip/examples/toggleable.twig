@@ -1,0 +1,18 @@
+<div data-slot="row">
+      <span data-slot="label">Storage</span>
+      {% embed 'uisdk:tooltip' with { options: {"toggleable":true} } only %}
+        {% block content %}
+        {% embed 'uisdk:tooltip-trigger' only %}
+          {% block content %}
+          <button aria-label="About storage" data-size="sm"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg></button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tooltip-content' only %}
+          {% block content -%}
+            Files in the trash still use storage.
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <span data-slot="hint">12.4 of 15 GB used</span>
+    </div>

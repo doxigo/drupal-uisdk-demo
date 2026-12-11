@@ -1,0 +1,26 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Trigger menu"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        container: {"type":"string"}
+        open: {"type":"boolean"}
+        pending-announcement: {"type":"string"}
+        status: {"enum":["error","idle","loading"]}
+        auto-highlight: {"type":"boolean"}
+        loop: {"type":"boolean"}
+        shortcut: {"type":"string"}
+        dismissible: {"type":"boolean"}
+        debug: {"type":"boolean"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/trigger-menu

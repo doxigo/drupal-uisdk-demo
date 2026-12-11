@@ -1,0 +1,268 @@
+<div data-slot="stack">
+      <form id="select-newsletter" data-slot="stack">
+        {% embed 'uisdk:field' only %}
+          {% block content %}
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Country
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select' with { options: {"name":"country","auto-complete":"country","required":true,"placeholder":"Select a country"} } only %}
+            {% block content %}
+            
+  {% embed 'uisdk:select-trigger' only %}
+    {% block content %}
+    <button>
+      {{ include('uisdk:select-value', {}, with_context = false) }}
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+    </button>
+    {% endblock %}
+  {% endembed %}
+
+            {% embed 'uisdk:select-content' only %}
+              {% block content %}
+              
+  {% embed 'uisdk:select-item' with { options: {"value":"au"} } only %}
+    {% block content %}
+    Australia
+    {% embed 'uisdk:select-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:select-item' with { options: {"value":"br"} } only %}
+    {% block content %}
+    Brazil
+    {% embed 'uisdk:select-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:select-item' with { options: {"value":"ca"} } only %}
+    {% block content %}
+    Canada
+    {% embed 'uisdk:select-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:select-item' with { options: {"value":"fr"} } only %}
+    {% block content %}
+    France
+    {% embed 'uisdk:select-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:select-item' with { options: {"value":"de"} } only %}
+    {% block content %}
+    Germany
+    {% embed 'uisdk:select-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:select-item' with { options: {"value":"jp"} } only %}
+    {% block content %}
+    Japan
+    {% embed 'uisdk:select-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:select-item' with { options: {"value":"es"} } only %}
+    {% block content %}
+    Spain
+    {% embed 'uisdk:select-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:select-item' with { options: {"value":"se"} } only %}
+    {% block content %}
+    Sweden
+    {% embed 'uisdk:select-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field' only %}
+          {% block content %}
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Topics
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select' with { options: {"name":"topics","multiple":true,"default-value":"Design"} } only %}
+            {% block content %}
+            
+  {% embed 'uisdk:select-trigger' only %}
+    {% block content %}
+    <button>
+      {{ include('uisdk:select-value', {}, with_context = false) }}
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+    </button>
+    {% endblock %}
+  {% endembed %}
+
+            {% embed 'uisdk:select-content' only %}
+              {% block content %}
+              
+  {% embed 'uisdk:select-item' with { options: {"value":"Design"} } only %}
+    {% block content %}
+    Design
+    {% embed 'uisdk:select-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:select-item' with { options: {"value":"Engineering"} } only %}
+    {% block content %}
+    Engineering
+    {% embed 'uisdk:select-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:select-item' with { options: {"value":"Marketing"} } only %}
+    {% block content %}
+    Marketing
+    {% embed 'uisdk:select-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:select-item' with { options: {"value":"Research"} } only %}
+    {% block content %}
+    Research
+    {% embed 'uisdk:select-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:select-item' with { options: {"value":"Sales"} } only %}
+    {% block content %}
+    Sales
+    {% embed 'uisdk:select-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </form>
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Frequency
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:select' with { options: {"name":"frequency","form":"select-newsletter","default-value":"Weekly"} } only %}
+          {% block content %}
+          
+  {% embed 'uisdk:select-trigger' only %}
+    {% block content %}
+    <button>
+      {{ include('uisdk:select-value', {}, with_context = false) }}
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+    </button>
+    {% endblock %}
+  {% endembed %}
+
+          {% embed 'uisdk:select-content' only %}
+            {% block content %}
+            
+  {% embed 'uisdk:select-item' with { options: {"value":"Daily"} } only %}
+    {% block content %}
+    Daily
+    {% embed 'uisdk:select-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:select-item' with { options: {"value":"Weekly"} } only %}
+    {% block content %}
+    Weekly
+    {% embed 'uisdk:select-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:select-item' with { options: {"value":"Monthly"} } only %}
+    {% block content %}
+    Monthly
+    {% embed 'uisdk:select-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <div data-slot="row">
+        <button type="submit" form="select-newsletter" data-variant="solid">Save</button>
+        <button type="reset" form="select-newsletter">Reset</button>
+      </div>
+    </div>

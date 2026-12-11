@@ -1,0 +1,26 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:slider' with { options: {"default-value":"10/20/70","step":10} } only %}
+        {% block content %}
+        <div data-slot="row">
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Alert thresholds
+            {%- endblock %}
+          {% endembed %}
+          {{ include('uisdk:slider-value', {}, with_context = false) }}
+        </div>
+        {% embed 'uisdk:slider-control' only %}
+          {% block content %}
+          {% embed 'uisdk:slider-track' only %}
+            {% block content %}
+            {{ include('uisdk:slider-indicator', {}, with_context = false) }}
+            {{ include('uisdk:slider-thumb', { attributes: create_attribute({"aria-label":"Low"}) }, with_context = false) }}{{ include('uisdk:slider-thumb', { attributes: create_attribute({"aria-label":"Medium"}) }, with_context = false) }}{{ include('uisdk:slider-thumb', { attributes: create_attribute({"aria-label":"High"}) }, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

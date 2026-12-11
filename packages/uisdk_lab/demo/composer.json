@@ -1,0 +1,55 @@
+{
+  "name": "uisdk/drupal-demo",
+  "description": "A standalone Drupal installation of the UI SDK component gallery.",
+  "type": "project",
+  "license": "GPL-2.0-or-later",
+  "repositories": [
+    {
+      "type": "path",
+      "url": "packages/*",
+      "options": {
+        "symlink": false,
+        "reference": "none",
+        "versions": {
+          "drupal/uisdk": "1.0.x-dev",
+          "drupal/uisdk_lab": "dev-main"
+        }
+      }
+    }
+  ],
+  "require": {
+    "composer/installers": "^2.3",
+    "drupal/core-composer-scaffold": "^11.5",
+    "drupal/core-recommended": "^11.5",
+    "drupal/uisdk": "^1.0@dev",
+    "drupal/uisdk_lab": "dev-main"
+  },
+  "config": {
+    "allow-plugins": {
+      "composer/installers": true,
+      "drupal/core-composer-scaffold": true,
+      "symfony/runtime": true
+    }
+  },
+  "extra": {
+    "drupal-scaffold": {
+      "locations": {
+        "web-root": "web/"
+      }
+    },
+    "installer-paths": {
+      "web/core": [
+        "type:drupal-core"
+      ],
+      "web/themes/contrib/{$name}": [
+        "type:drupal-theme"
+      ]
+    }
+  },
+  "scripts": {
+    "demo": [
+      "Composer\\Config::disableProcessTimeout",
+      "@php vendor/bin/dr quick-start ../recipe --site-name=\"UI SDK Lab\" --suppress-login --verbose"
+    ]
+  }
+}

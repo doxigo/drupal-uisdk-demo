@@ -1,0 +1,26 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Image cropper"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        src: {"type":"string"}
+        mode: {"enum":["frame","box"]}
+        aspect-ratio: {"type":"number"}
+        shape: {"enum":["circle","rectangle"]}
+        min-width: {"type":"number"}
+        min-height: {"type":"number"}
+        max-zoom: {"type":"number"}
+        disabled: {"type":"boolean"}
+        debug: {"type":"boolean"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/image-cropper

@@ -1,0 +1,38 @@
+{% embed 'uisdk:file-input' with { options: {"multiple":true} } only %}
+  {% block content %}
+      <div data-slot="row">
+        <p data-slot="hint">Drop files anywhere.</p>
+        {% embed 'uisdk:file-input-trigger' only %}
+          {% block content -%}
+            <button>Upload Files</button>
+          {%- endblock %}
+        {% endembed %}
+      </div>
+      {% embed 'uisdk:file-input-dropzone' with { options: {"target":"document"}, attributes: create_attribute({"data-variant":"overlay"}) } only %}
+        {% block content %}
+        <div data-slot="stack">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"></path><path d="m17 8-5-5-5 5"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path></svg>
+          <p>Drop to attach</p>
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:file-input-list' with { attributes: create_attribute({"aria-label":"Attachments"}) } only %}
+        {% block content %}
+        <template>
+          {% embed 'uisdk:file-input-item' only %}
+            {% block content %}
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path></svg>
+            <span data-file="name"></span>
+            <span data-file="size" data-slot="hint"></span>
+            {% embed 'uisdk:file-input-item-remove' only %}
+              {% block content -%}
+                <button type="button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+        </template>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

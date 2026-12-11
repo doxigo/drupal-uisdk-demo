@@ -1,0 +1,19 @@
+{% embed 'uisdk:meter' with { options: {"value":750,"max":1000} } only %}
+  {% block content %}
+      {% embed 'uisdk:meter-label' only %}
+        {% block content -%}
+          API requests
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:meter-value' only %}
+        {% block content -%}
+          750 / 1,000
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:meter-track' only %}
+        {% block content %}
+        {{ include('uisdk:meter-indicator', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

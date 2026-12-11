@@ -1,0 +1,15 @@
+{% embed 'uisdk:progress' with { options: {"value":60} } only %}
+  {% block content %}
+      {% embed 'uisdk:progress-label' only %}
+        {% block content -%}
+          Exporting video
+        {%- endblock %}
+      {% endembed %}
+      {{ include('uisdk:progress-value', {}, with_context = false) }}
+      {% embed 'uisdk:progress-track' only %}
+        {% block content %}
+        {{ include('uisdk:progress-indicator', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

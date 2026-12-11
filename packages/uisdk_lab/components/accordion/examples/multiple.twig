@@ -1,0 +1,74 @@
+{% embed 'uisdk:accordion' with { options: {"multiple":true,"default-value":"notifications"} } only %}
+  {% block content %}
+      
+            {% embed 'uisdk:accordion-item' with { options: {"value":"notifications"} } only %}
+              {% block content %}
+              {% embed 'uisdk:accordion-header' only %}
+                {% block content %}
+                <h3>
+                  {% embed 'uisdk:accordion-trigger' only %}
+                    {% block content %}
+                    <button type="button" aria-expanded="true">
+                      Notification settings
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                    </button>
+                    {% endblock %}
+                  {% endembed %}
+                </h3>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-panel' only %}
+                {% block content %}
+                Choose what we email you about, and how often.
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:accordion-item' with { options: {"value":"privacy"} } only %}
+              {% block content %}
+              {% embed 'uisdk:accordion-header' only %}
+                {% block content %}
+                <h3>
+                  {% embed 'uisdk:accordion-trigger' only %}
+                    {% block content %}
+                    <button type="button" aria-expanded="false">
+                      Privacy and security
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                    </button>
+                    {% endblock %}
+                  {% endembed %}
+                </h3>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                {% block content %}
+                Turn on two-factor authentication and review signed-in devices.
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:accordion-item' with { options: {"value":"billing"} } only %}
+              {% block content %}
+              {% embed 'uisdk:accordion-header' only %}
+                {% block content %}
+                <h3>
+                  {% embed 'uisdk:accordion-trigger' only %}
+                    {% block content %}
+                    <button type="button" aria-expanded="false">
+                      Billing and subscription
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                    </button>
+                    {% endblock %}
+                  {% endembed %}
+                </h3>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                {% block content %}
+                Update your payment method and download past invoices.
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+      {% endblock %}
+{% endembed %}

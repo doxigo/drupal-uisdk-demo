@@ -1,0 +1,90 @@
+{% embed 'uisdk:autocomplete' with { options: {"presentation":"sheet"} } only %}
+  {% block content %}
+      <div data-slot="stack">
+        {% embed 'uisdk:autocomplete-label' only %}
+          {% block content -%}
+            Favorite fruit
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:autocomplete-input' only %}
+          {% block content %}
+          <input placeholder="e.g. Mango" />
+          {% endblock %}
+        {% endembed %}
+      </div>
+      {% embed 'uisdk:autocomplete-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        {% embed 'uisdk:autocomplete-empty' only %}
+          {% block content -%}
+            No fruits found.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:autocomplete-list' only %}
+          {% block content %}
+          {% embed 'uisdk:autocomplete-item' with { options: {"value":"Apple"} } only %}
+            {% block content -%}
+              Apple
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Apricot"} } only %}
+            {% block content -%}
+              Apricot
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Avocado"} } only %}
+            {% block content -%}
+              Avocado
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Banana"} } only %}
+            {% block content -%}
+              Banana
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Blackberry"} } only %}
+            {% block content -%}
+              Blackberry
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Blueberry"} } only %}
+            {% block content -%}
+              Blueberry
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Cherry"} } only %}
+            {% block content -%}
+              Cherry
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Grape"} } only %}
+            {% block content -%}
+              Grape
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Lemon"} } only %}
+            {% block content -%}
+              Lemon
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Mango"} } only %}
+            {% block content -%}
+              Mango
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Orange"} } only %}
+            {% block content -%}
+              Orange
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Peach"} } only %}
+            {% block content -%}
+              Peach
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Pear"} } only %}
+            {% block content -%}
+              Pear
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Pineapple"} } only %}
+            {% block content -%}
+              Pineapple
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Strawberry"} } only %}
+            {% block content -%}
+              Strawberry
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,26 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Checkbox group"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        value: {"type":"string"}
+        default-value: {"type":"string"}
+        all-values: {"type":"string"}
+        disabled: {"type":"boolean"}
+        read-only: {"type":"boolean"}
+        required: {"type":"boolean"}
+        name: {"type":"string"}
+        form: {"type":"string"}
+        debug: {"type":"boolean"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/checkbox

@@ -1,0 +1,20 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Navigation menu link"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        current: {"type":"boolean"}
+        close-on-select: {"type":"boolean"}
+        for: {"type":"string"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/navigation-menu

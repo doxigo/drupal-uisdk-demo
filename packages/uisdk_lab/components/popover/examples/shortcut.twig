@@ -1,0 +1,52 @@
+{% embed 'uisdk:popover' only %}
+  {% block content %}
+      {% embed 'uisdk:popover-trigger' with { options: {"shortcut":"mod+i"} } only %}
+        {% block content %}
+        <button>
+          Invite
+          {{ include('uisdk:popover-shortcut', {}, with_context = false) }}
+        </button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:popover-content' only %}
+        {% block content %}
+        {% embed 'uisdk:popover-title' only %}
+          {% block content -%}
+            Invite people
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:popover-description' only %}
+          {% block content -%}
+            They'll get an email with a link to join.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field' only %}
+          {% block content %}
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Email
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:input' only %}
+            {% block content %}
+            <input type="email" placeholder="wren@example.com" />
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        <div data-slot="row">
+          {% embed 'uisdk:popover-close' only %}
+            {% block content %}
+            <button>Cancel</button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:popover-close' only %}
+            {% block content %}
+            <button data-variant="solid">Send Invite</button>
+            {% endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,51 @@
+{% set instance_id = 'uisdk-radio-form'|clean_unique_id %}
+<div data-slot="stack">
+      {% embed 'uisdk:field' with { instance_id: instance_id } only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Shipping speed
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:radio-group' with { options: {"name":"shipping","form":instance_id ~ "-checkout","required":true,"default-value":"standard"} } only %}
+          {% block content %}
+          
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"standard"} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  Standard
+                  <span data-slot="hint">(Free, 5 to 7 days)</span>
+                </label>
+              
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"express"} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  Express
+                  <span data-slot="hint">($9, 2 days)</span>
+                </label>
+              
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"overnight"} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  Overnight
+                  <span data-slot="hint">($24, next day)</span>
+                </label>
+              
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <form data-slot="row" id="{{ instance_id }}-checkout">
+        <button type="submit" data-variant="solid">Continue</button>
+        <button type="reset">Reset</button>
+      </form>
+    </div>

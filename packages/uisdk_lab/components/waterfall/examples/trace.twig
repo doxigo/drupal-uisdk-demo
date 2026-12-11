@@ -1,0 +1,145 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button type="button">Expand All</button>
+        <button type="button">Collapse All</button>
+      </div>
+      {% embed 'uisdk:waterfall' with { options: {"default-expanded":"checkout"}, attributes: create_attribute({"aria-label":"Checkout trace"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:waterfall-header-row' only %}
+          {% block content %}
+          {% embed 'uisdk:waterfall-column-header' only %}
+            {% block content -%}
+              Span
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:waterfall-column-header' with { attributes: create_attribute({"aria-label":"Timeline"}) } only %}
+            {% block content %}
+            {{ include('uisdk:waterfall-axis', {}, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        
+        {% embed 'uisdk:waterfall-row' with { options: {"value":"checkout"} } only %}
+          {% block content %}
+          {% embed 'uisdk:waterfall-row-header' only %}
+            {% block content %}
+            {% embed 'uisdk:waterfall-indicator' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            POST /checkout
+            {% endblock %}
+          {% endembed %}
+          {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        
+        {% embed 'uisdk:waterfall-row' with { options: {"value":"auth"} } only %}
+          {% block content %}
+          {% embed 'uisdk:waterfall-row-header' only %}
+            {% block content %}
+            
+            auth.verify
+            {% endblock %}
+          {% endembed %}
+          {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        
+        {% embed 'uisdk:waterfall-row' with { options: {"value":"cart"} } only %}
+          {% block content %}
+          {% embed 'uisdk:waterfall-row-header' only %}
+            {% block content %}
+            {% embed 'uisdk:waterfall-indicator' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            cart.load
+            {% endblock %}
+          {% endembed %}
+          {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        
+        {% embed 'uisdk:waterfall-row' with { options: {"value":"cart-db"} } only %}
+          {% block content %}
+          {% embed 'uisdk:waterfall-row-header' only %}
+            {% block content %}
+            
+            db.query carts
+            {% endblock %}
+          {% endembed %}
+          {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        
+        {% embed 'uisdk:waterfall-row' with { options: {"value":"prices"} } only %}
+          {% block content %}
+          {% embed 'uisdk:waterfall-row-header' only %}
+            {% block content %}
+            
+            pricing.quote
+            {% endblock %}
+          {% endembed %}
+          {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        
+        {% embed 'uisdk:waterfall-row' with { options: {"value":"payment"} } only %}
+          {% block content %}
+          {% embed 'uisdk:waterfall-row-header' only %}
+            {% block content %}
+            {% embed 'uisdk:waterfall-indicator' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            payments.charge
+            {% endblock %}
+          {% endembed %}
+          {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        
+        {% embed 'uisdk:waterfall-row' with { options: {"value":"fraud"} } only %}
+          {% block content %}
+          {% embed 'uisdk:waterfall-row-header' only %}
+            {% block content %}
+            
+            fraud.score
+            {% endblock %}
+          {% endembed %}
+          {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        
+        {% embed 'uisdk:waterfall-row' with { options: {"value":"gateway"} } only %}
+          {% block content %}
+          {% embed 'uisdk:waterfall-row-header' only %}
+            {% block content %}
+            
+            gateway.capture
+            {% endblock %}
+          {% endembed %}
+          {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        
+        {% embed 'uisdk:waterfall-row' with { options: {"value":"email"} } only %}
+          {% block content %}
+          {% embed 'uisdk:waterfall-row-header' only %}
+            {% block content %}
+            
+            email.enqueue
+            {% endblock %}
+          {% endembed %}
+          {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+    </div>

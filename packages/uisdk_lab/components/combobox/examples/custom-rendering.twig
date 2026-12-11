@@ -1,0 +1,90 @@
+{% embed 'uisdk:combobox' only %}
+  {% block content %}
+      <div data-slot="stack">
+        {% embed 'uisdk:combobox-label' only %}
+          {% block content -%}
+            Assignee
+          {%- endblock %}
+        {% endembed %}
+        <div data-slot="row">
+          <div data-slot="row">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg>
+            {% embed 'uisdk:combobox-input' only %}
+              {% block content %}
+              <input placeholder="Search people…" />
+              {% endblock %}
+            {% endembed %}
+          </div>
+          {% embed 'uisdk:combobox-trigger' only %}
+            {% block content %}
+            <button aria-label="Show people"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+            {% endblock %}
+          {% endembed %}
+        </div>
+      </div>
+      {% embed 'uisdk:combobox-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        {% embed 'uisdk:combobox-empty' only %}
+          {% block content -%}
+            No one by that name.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:combobox-list' only %}
+          {% block content %}
+          
+                {% embed 'uisdk:combobox-item' with { options: {"value":"hollis","label":"Hollis Grant","keywords":"hollis"} } only %}
+                  {% block content %}
+                  <span data-slot="badge">H</span>
+                  <span data-slot="stack">
+                    Hollis Grant
+                    <span data-slot="hint">@hollis</span>
+                  </span>
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"ines","label":"Inès Moreau","keywords":"ines"} } only %}
+                  {% block content %}
+                  <span data-slot="badge">I</span>
+                  <span data-slot="stack">
+                    Inès Moreau
+                    <span data-slot="hint">@ines</span>
+                  </span>
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"kofi","label":"Kofi Mensah","keywords":"kofi"} } only %}
+                  {% block content %}
+                  <span data-slot="badge">K</span>
+                  <span data-slot="stack">
+                    Kofi Mensah
+                    <span data-slot="hint">@kofi</span>
+                  </span>
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"wren","label":"Wren Takahashi","keywords":"wren"} } only %}
+                  {% block content %}
+                  <span data-slot="badge">W</span>
+                  <span data-slot="stack">
+                    Wren Takahashi
+                    <span data-slot="hint">@wren</span>
+                  </span>
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"tomasz","label":"Tomasz Wójcik","keywords":"tomasz"} } only %}
+                  {% block content %}
+                  <span data-slot="badge">T</span>
+                  <span data-slot="stack">
+                    Tomasz Wójcik
+                    <span data-slot="hint">@tomasz</span>
+                  </span>
+                  {% endblock %}
+                {% endembed %}
+              
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

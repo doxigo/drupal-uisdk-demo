@@ -1,0 +1,33 @@
+site:
+  css:
+    base:
+      css/site.css: {}
+      # css/tailwind.css: {}
+upstream:
+  css:
+    theme:
+      css/upstream.css: {}
+gallery:
+  css:
+    theme:
+      css/gallery.css: {}
+  js:
+    js/gallery.js: { attributes: { type: module }, preprocess: false }
+sink:
+  css:
+    theme:
+      components/sink/sink.css: {}
+sink-alerts:
+  js:
+    components/sink/alerts.js: {}
+  dependencies:
+    - uisdk_lab/sink
+    - core/drupal
+    - core/once
+sink-requests:
+  js:
+    components/sink/requests.js: {}
+  dependencies:
+    - uisdk_lab/sink
+    - core/drupal
+    - core/once

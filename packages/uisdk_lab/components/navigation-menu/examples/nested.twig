@@ -1,0 +1,163 @@
+{% embed 'uisdk:navigation-menu' with { attributes: create_attribute({"aria-label":"Main"}) } only %}
+  {% block content %}
+      {% embed 'uisdk:navigation-menu-list' only %}
+        {% block content %}
+        {% embed 'uisdk:navigation-menu-item' with { options: {"value":"guides"} } only %}
+          {% block content %}
+          {% embed 'uisdk:navigation-menu-trigger' only %}
+            {% block content %}
+            <button>
+              Guides
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:navigation-menu-content' only %}
+            {% block content %}
+            <ul>
+              
+              <li>
+                {% embed 'uisdk:navigation-menu-link' only %}
+                  {% block content %}
+                  <a href="#">
+                    <span>Introduction</span>
+                    <span data-slot="hint">Unstyled components with one core for every framework.</span>
+                  </a>
+                  {% endblock %}
+                {% endembed %}
+              </li>
+              <li>
+                {% embed 'uisdk:navigation-menu-link' only %}
+                  {% block content %}
+                  <a href="#">
+                    <span>Installation</span>
+                    <span data-slot="hint">Add the package for your framework and render your first part.</span>
+                  </a>
+                  {% endblock %}
+                {% endembed %}
+              </li>
+              <li>
+                {% embed 'uisdk:navigation-menu-link' only %}
+                  {% block content %}
+                  <a href="#">
+                    <span>Styling</span>
+                    <span data-slot="hint">Style parts with data attributes, CSS variables and any CSS.</span>
+                  </a>
+                  {% endblock %}
+                {% endembed %}
+              </li>
+            </ul>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:navigation-menu-item' with { options: {"value":"components"} } only %}
+          {% block content %}
+          {% embed 'uisdk:navigation-menu-trigger' only %}
+            {% block content %}
+            <button>
+              Components
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:navigation-menu-content' only %}
+            {% block content %}
+            {% embed 'uisdk:navigation-menu' with { options: {"orientation":"vertical"} } only %}
+              {% block content %}
+              {% embed 'uisdk:navigation-menu-list' only %}
+                {% block content %}
+                
+                {% embed 'uisdk:navigation-menu-item' with { options: {"value":"overlays"} } only %}
+                  {% block content %}
+                  {% embed 'uisdk:navigation-menu-trigger' only %}
+                    {% block content %}
+                    <button>
+                      Overlays
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                    </button>
+                    {% endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:navigation-menu-content' with { options: {"side-offset":9,"align-offset":-5} } only %}
+                    {% block content %}
+                    <ul>
+                      
+                      <li>
+                        {% embed 'uisdk:navigation-menu-link' only %}
+                          {% block content %}
+                          <a href="#">Dialog</a>
+                          {% endblock %}
+                        {% endembed %}
+                      </li>
+                      <li>
+                        {% embed 'uisdk:navigation-menu-link' only %}
+                          {% block content %}
+                          <a href="#">Popover</a>
+                          {% endblock %}
+                        {% endembed %}
+                      </li>
+                      <li>
+                        {% embed 'uisdk:navigation-menu-link' only %}
+                          {% block content %}
+                          <a href="#">Tooltip</a>
+                          {% endblock %}
+                        {% endembed %}
+                      </li>
+                    </ul>
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:navigation-menu-item' with { options: {"value":"forms"} } only %}
+                  {% block content %}
+                  {% embed 'uisdk:navigation-menu-trigger' only %}
+                    {% block content %}
+                    <button>
+                      Forms
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                    </button>
+                    {% endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:navigation-menu-content' with { options: {"side-offset":9,"align-offset":-5} } only %}
+                    {% block content %}
+                    <ul>
+                      
+                      <li>
+                        {% embed 'uisdk:navigation-menu-link' only %}
+                          {% block content %}
+                          <a href="#">Input</a>
+                          {% endblock %}
+                        {% endembed %}
+                      </li>
+                      <li>
+                        {% embed 'uisdk:navigation-menu-link' only %}
+                          {% block content %}
+                          <a href="#">Select</a>
+                          {% endblock %}
+                        {% endembed %}
+                      </li>
+                      <li>
+                        {% embed 'uisdk:navigation-menu-link' only %}
+                          {% block content %}
+                          <a href="#">Checkbox</a>
+                          {% endblock %}
+                        {% endembed %}
+                      </li>
+                    </ul>
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:navigation-menu-viewport', { options: {"side-offset":8} }, with_context = false) }}
+      {% endblock %}
+{% endembed %}

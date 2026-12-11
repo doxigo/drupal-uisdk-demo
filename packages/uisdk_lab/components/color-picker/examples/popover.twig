@@ -1,0 +1,34 @@
+{% embed 'uisdk:color-picker' with { options: {"default-value":"#22c55e"}, attributes: create_attribute({"aria-label":"Background"}) } only %}
+  {% block content %}
+      {% embed 'uisdk:popover' only %}
+        {% block content %}
+        {% embed 'uisdk:popover-trigger' only %}
+          {% block content %}
+          <button aria-label="Background">
+            {{ include('uisdk:color-picker-swatch', {}, with_context = false) }}
+          </button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:popover-content' only %}
+          {% block content %}
+          {% embed 'uisdk:color-picker-area' only %}
+            {% block content %}
+            {{ include('uisdk:color-picker-area-thumb', {}, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:color-picker-slider' with { options: {"channel":"hue"} } only %}
+            {% block content %}
+            {{ include('uisdk:color-picker-slider-thumb', {}, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:color-picker-input' only %}
+            {% block content %}
+            <input aria-label="Hex" />
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

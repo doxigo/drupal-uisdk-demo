@@ -1,0 +1,20 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Start date
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:date-input' with { options: {"default-value":"2026-11-02"} } only %}
+        {% block content %}
+        <template>
+          {% embed 'uisdk:date-input-segment' only %}
+            {% block content -%}
+              <input />
+            {%- endblock %}
+          {% endembed %}
+        </template>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

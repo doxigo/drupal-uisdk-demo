@@ -1,0 +1,97 @@
+{% embed 'uisdk:checkbox-group' with { options: {"default-value":"hollis","all-values":"hollis,ines,kofi,wren"}, attributes: create_attribute({"aria-label":"Team members"}) } only %}
+  {% block content %}
+      <table>
+        <caption data-slot="visually-hidden">Team members</caption>
+        <thead>
+          <tr>
+            <th>
+              {% embed 'uisdk:checkbox' with { options: {"parent":true}, attributes: create_attribute({"aria-label":"Select all"}) } only %}
+                {% block content %}
+                {% embed 'uisdk:checkbox-indicator' only %}
+                  {% block content %}
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path></svg>
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+            </th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Role</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+                <tr>
+                  <td>
+                    {% embed 'uisdk:checkbox' with { options: {"value":"hollis"}, attributes: create_attribute({"aria-label":"Select Hollis Grant"}) } only %}
+                      {% block content %}
+                      {% embed 'uisdk:checkbox-indicator' only %}
+                        {% block content %}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {% endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                  </td>
+                  <td>Hollis Grant</td>
+                  <td>hollis@example.com</td>
+                  <td>Owner</td>
+                </tr>
+              
+                <tr>
+                  <td>
+                    {% embed 'uisdk:checkbox' with { options: {"value":"ines"}, attributes: create_attribute({"aria-label":"Select Inès Moreau"}) } only %}
+                      {% block content %}
+                      {% embed 'uisdk:checkbox-indicator' only %}
+                        {% block content %}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {% endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                  </td>
+                  <td>Inès Moreau</td>
+                  <td>ines@example.com</td>
+                  <td>Editor</td>
+                </tr>
+              
+                <tr>
+                  <td>
+                    {% embed 'uisdk:checkbox' with { options: {"value":"kofi"}, attributes: create_attribute({"aria-label":"Select Kofi Mensah"}) } only %}
+                      {% block content %}
+                      {% embed 'uisdk:checkbox-indicator' only %}
+                        {% block content %}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {% endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                  </td>
+                  <td>Kofi Mensah</td>
+                  <td>kofi@example.com</td>
+                  <td>Viewer</td>
+                </tr>
+              
+                <tr>
+                  <td>
+                    {% embed 'uisdk:checkbox' with { options: {"value":"wren"}, attributes: create_attribute({"aria-label":"Select Wren Takahashi"}) } only %}
+                      {% block content %}
+                      {% embed 'uisdk:checkbox-indicator' only %}
+                        {% block content %}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {% endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                  </td>
+                  <td>Wren Takahashi</td>
+                  <td>wren@example.com</td>
+                  <td>Editor</td>
+                </tr>
+              
+        </tbody>
+      </table>
+      {% endblock %}
+{% endembed %}

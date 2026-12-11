@@ -1,0 +1,22 @@
+{
+  "name": "drupal-uisdk-cli",
+  "version": "0.1.0",
+  "description": "Pick and customize UI SDK components in a Drupal child theme.",
+  "type": "module",
+  "bin": {
+    "uisdk": "uisdk.js"
+  },
+  "files": ["uisdk.js", "components.js", "LICENSE.txt"],
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
+  },
+  "dependencies": {
+    "@inquirer/search": "^5.0.0",
+    "yaml": "^2.9.1"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "homepage": "https://www.drupal.org/project/uisdk",
+  "license": "GPL-2.0-or-later"
+}

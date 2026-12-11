@@ -1,0 +1,35 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button type="button">Focus Toolbar</button>
+      </div>
+      {% embed 'uisdk:toolbar' with { attributes: create_attribute({"aria-label":"Notes formatting"}) } only %}
+        {% block content %}
+        
+              {% embed 'uisdk:toolbar-button' only %}
+                {% block content %}
+                <button aria-label="Bold">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7a4 4 0 0 1 0 8"></path></svg>
+                </button>
+                {% endblock %}
+              {% endembed %}
+            
+              {% embed 'uisdk:toolbar-button' only %}
+                {% block content %}
+                <button aria-label="Italic">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" x2="10" y1="4" y2="4"></line><line x1="14" x2="5" y1="20" y2="20"></line><line x1="15" x2="9" y1="4" y2="20"></line></svg>
+                </button>
+                {% endblock %}
+              {% endembed %}
+            
+              {% embed 'uisdk:toolbar-button' only %}
+                {% block content %}
+                <button aria-label="Insert link">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                </button>
+                {% endblock %}
+              {% endembed %}
+            
+        {% endblock %}
+      {% endembed %}
+      <textarea aria-label="Notes" placeholder="Type, then press Alt+F10"></textarea>
+    </div>

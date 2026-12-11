@@ -1,0 +1,87 @@
+{% embed 'uisdk:listbox' with { options: {"multiple":true,"default-value":"banana"}, attributes: create_attribute({"aria-label":"Produce"}) } only %}
+  {% block content %}
+      
+            
+            {% embed 'uisdk:listbox-group' only %}
+              {% block content %}
+              {% embed 'uisdk:listbox-group-label' only %}
+                {% block content -%}
+                  Fruits
+                {%- endblock %}
+              {% endembed %}
+              
+                    {% embed 'uisdk:listbox-item' with { options: {"value":"apple"} } only %}
+                      {% block content %}
+                      Apple
+                      {% embed 'uisdk:listbox-item-indicator' only %}
+                        {% block content -%}
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {%- endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                    {% embed 'uisdk:listbox-item' with { options: {"value":"banana"} } only %}
+                      {% block content %}
+                      Banana
+                      {% embed 'uisdk:listbox-item-indicator' only %}
+                        {% block content -%}
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {%- endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                    {% embed 'uisdk:listbox-item' with { options: {"value":"orange"} } only %}
+                      {% block content %}
+                      Orange
+                      {% embed 'uisdk:listbox-item-indicator' only %}
+                        {% block content -%}
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {%- endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {{ include('uisdk:listbox-separator', {}, with_context = false) }}
+            {% embed 'uisdk:listbox-group' only %}
+              {% block content %}
+              {% embed 'uisdk:listbox-group-label' only %}
+                {% block content -%}
+                  Vegetables
+                {%- endblock %}
+              {% endembed %}
+              
+                    {% embed 'uisdk:listbox-item' with { options: {"value":"carrot"} } only %}
+                      {% block content %}
+                      Carrot
+                      {% embed 'uisdk:listbox-item-indicator' only %}
+                        {% block content -%}
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {%- endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                    {% embed 'uisdk:listbox-item' with { options: {"value":"broccoli"} } only %}
+                      {% block content %}
+                      Broccoli
+                      {% embed 'uisdk:listbox-item-indicator' only %}
+                        {% block content -%}
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {%- endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                    {% embed 'uisdk:listbox-item' with { options: {"value":"spinach"} } only %}
+                      {% block content %}
+                      Spinach
+                      {% embed 'uisdk:listbox-item-indicator' only %}
+                        {% block content -%}
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {%- endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+              {% endblock %}
+            {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,38 @@
+{% embed 'uisdk:tabs' with { options: {"default-value":"overview"} } only %}
+  {% block content %}
+      {% embed 'uisdk:tabs-list' with { attributes: create_attribute({"aria-label":"Project"}) } only %}
+        {% block content %}
+        
+              {% embed 'uisdk:tabs-tab' with { options: {"value":"overview"} } only %}
+                {% block content %}
+                <a href="#project-overview">Overview</a>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:tabs-tab' with { options: {"value":"activity"} } only %}
+                {% block content %}
+                <a href="#project-activity">Activity</a>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:tabs-tab' with { options: {"value":"members"} } only %}
+                {% block content %}
+                <a href="#project-members">Members</a>
+                {% endblock %}
+              {% endembed %}
+        {{ include('uisdk:tabs-indicator', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"overview"} } only %}
+        {% block content -%}
+          Hollis Grant started this project in March. It has 14 open issues.
+        {%- endblock %}
+      {% endembed %}{% embed 'uisdk:tabs-panel' with { options: {"value":"activity"} } only %}
+        {% block content -%}
+          Wren Takahashi merged 3 pull requests and closed 5 issues this week.
+        {%- endblock %}
+      {% endembed %}{% embed 'uisdk:tabs-panel' with { options: {"value":"members"} } only %}
+        {% block content -%}
+          Hollis Grant owns the project. Wren Takahashi and 3 others can edit it.
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

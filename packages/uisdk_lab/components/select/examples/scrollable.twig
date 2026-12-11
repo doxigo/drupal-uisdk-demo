@@ -1,0 +1,337 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Time zone
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:select' with { options: {"placeholder":"Select a time zone"} } only %}
+        {% block content %}
+        {% embed 'uisdk:select-trigger' only %}
+          {% block content %}
+          <button>
+            {{ include('uisdk:select-value', {}, with_context = false) }}
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:select-content' only %}
+          {% block content %}
+          {% embed 'uisdk:select-scroll-up-arrow' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select-list' only %}
+            {% block content %}
+            
+                  {% embed 'uisdk:select-group' only %}
+                    {% block content %}
+                    {% embed 'uisdk:select-group-label' only %}
+                      {% block content -%}
+                        North America
+                      {%- endblock %}
+                    {% endembed %}
+                    
+                          {% embed 'uisdk:select-item' with { options: {"value":"est"} } only %}
+                            {% block content %}
+                            Eastern Standard Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"cst"} } only %}
+                            {% block content %}
+                            Central Standard Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"mst"} } only %}
+                            {% block content %}
+                            Mountain Standard Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"pst"} } only %}
+                            {% block content %}
+                            Pacific Standard Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"akst"} } only %}
+                            {% block content %}
+                            Alaska Standard Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"hst"} } only %}
+                            {% block content %}
+                            Hawaii Standard Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-group' only %}
+                    {% block content %}
+                    {% embed 'uisdk:select-group-label' only %}
+                      {% block content -%}
+                        Europe & Africa
+                      {%- endblock %}
+                    {% endembed %}
+                    
+                          {% embed 'uisdk:select-item' with { options: {"value":"gmt"} } only %}
+                            {% block content %}
+                            Greenwich Mean Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"cet"} } only %}
+                            {% block content %}
+                            Central European Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"eet"} } only %}
+                            {% block content %}
+                            Eastern European Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"west"} } only %}
+                            {% block content %}
+                            Western European Summer Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"cat"} } only %}
+                            {% block content %}
+                            Central Africa Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"eat"} } only %}
+                            {% block content %}
+                            East Africa Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-group' only %}
+                    {% block content %}
+                    {% embed 'uisdk:select-group-label' only %}
+                      {% block content -%}
+                        Asia
+                      {%- endblock %}
+                    {% endembed %}
+                    
+                          {% embed 'uisdk:select-item' with { options: {"value":"msk"} } only %}
+                            {% block content %}
+                            Moscow Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"ist"} } only %}
+                            {% block content %}
+                            India Standard Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"cst-china"} } only %}
+                            {% block content %}
+                            China Standard Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"jst"} } only %}
+                            {% block content %}
+                            Japan Standard Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"kst"} } only %}
+                            {% block content %}
+                            Korea Standard Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"ist-indonesia"} } only %}
+                            {% block content %}
+                            Indonesia Central Standard Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-group' only %}
+                    {% block content %}
+                    {% embed 'uisdk:select-group-label' only %}
+                      {% block content -%}
+                        Australia & Pacific
+                      {%- endblock %}
+                    {% endembed %}
+                    
+                          {% embed 'uisdk:select-item' with { options: {"value":"awst"} } only %}
+                            {% block content %}
+                            Australian Western Standard Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"acst"} } only %}
+                            {% block content %}
+                            Australian Central Standard Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"aest"} } only %}
+                            {% block content %}
+                            Australian Eastern Standard Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"nzst"} } only %}
+                            {% block content %}
+                            New Zealand Standard Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"fjt"} } only %}
+                            {% block content %}
+                            Fiji Time
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                    {% endblock %}
+                  {% endembed %}
+                
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select-scroll-down-arrow' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

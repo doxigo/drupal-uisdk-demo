@@ -1,0 +1,22 @@
+{% extends '@uisdk/sdk-element.html.twig' %}
+{% if value is defined %}
+  {% set attributes = attributes.setAttribute('value', value|trim) %}
+{% endif %}
+{% if heading is defined %}
+  {% set attributes = attributes.addClass('uisdk-accordion-item') %}
+{% endif %}
+{% block children %}
+  {% if heading is defined %}
+    {% set tag = heading_tag|default('h3') %}
+    {% set tag = tag in ['h1', 'h2', 'h3', 'h4', 'h5', 'h6'] ? tag : 'h3' %}
+    <ui-accordion-header>
+      <{{ tag }}>
+        <ui-accordion-trigger><button type="button">{{ heading }}</button></ui-accordion-trigger>
+        <span class="uisdk-accordion-heading">{{ heading }}</span>
+      </{{ tag }}>
+    </ui-accordion-header>
+    <ui-accordion-panel>{{ block('content') }}</ui-accordion-panel>
+  {% else %}
+    {{ parent() }}
+  {% endif %}
+{% endblock %}

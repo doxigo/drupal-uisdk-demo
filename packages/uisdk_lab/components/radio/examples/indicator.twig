@@ -1,0 +1,41 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Theme
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:radio-group' with { options: {"default-value":"system"} } only %}
+        {% block content %}
+        
+              <label data-slot="label">
+                {% embed 'uisdk:radio' with { options: {"value":"light"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', { options: {"keep-mounted":true} }, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+                Light
+              </label>
+            
+              <label data-slot="label">
+                {% embed 'uisdk:radio' with { options: {"value":"dark"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', { options: {"keep-mounted":true} }, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+                Dark
+              </label>
+            
+              <label data-slot="label">
+                {% embed 'uisdk:radio' with { options: {"value":"system"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', { options: {"keep-mounted":true} }, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+                System
+              </label>
+            
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,94 @@
+<div data-slot="stack">
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Theme
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field-description' only %}
+          {% block content -%}
+            Set by your organization.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:radio-group' with { options: {"default-value":"light","disabled":true} } only %}
+          {% block content %}
+          
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"light"} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  Light
+                </label>
+              
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"dark"} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  Dark
+                </label>
+              
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"system"} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  System
+                </label>
+              
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Backups
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field-description' only %}
+          {% block content -%}
+            Hourly backups need the Pro plan.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:radio-group' with { options: {"default-value":"daily"} } only %}
+          {% block content %}
+          
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"hourly","disabled":true} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  Hourly
+                </label>
+              
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"daily"} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  Daily
+                </label>
+              
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"weekly"} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  Weekly
+                </label>
+              
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

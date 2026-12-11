@@ -1,0 +1,10 @@
+/* Show a plain heading and readable content until the control is available. */
+.uisdk-accordion-item > ui-accordion-header ui-accordion-trigger:not(:defined),
+ui-accordion-trigger:defined + .uisdk-accordion-heading {
+  display: none;
+}
+
+.uisdk-accordion-item,
+.uisdk-accordion-item > ui-accordion-panel:not(:defined) {
+  display: block;
+}

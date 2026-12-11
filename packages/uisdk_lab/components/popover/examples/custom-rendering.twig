@@ -1,0 +1,32 @@
+{% embed 'uisdk:popover' only %}
+  {% block content %}
+      {% embed 'uisdk:popover-trigger' with { options: {"shortcut":"mod+u"} } only %}
+        {% block content %}
+        <button>
+          <span data-hide="open">Show Updates</span>
+          <span data-show="open">Hide Updates</span>
+          {{ include('uisdk:popover-shortcut', {}, with_context = false) }}
+        </button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:popover-content' only %}
+        {% block content %}
+        {% embed 'uisdk:popover-title' with { options: {"as-child":true} } only %}
+          {% block content -%}
+            <h3>Updates</h3>
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:popover-description' only %}
+          {% block content -%}
+            Version 2.4 adds threaded comments.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:popover-close' only %}
+          {% block content %}
+          <a href="#">Read the Changelog</a>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

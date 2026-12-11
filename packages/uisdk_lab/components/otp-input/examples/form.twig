@@ -1,0 +1,63 @@
+<div data-slot="stack">
+      <form id="verify-sign-in">
+        {% embed 'uisdk:field' only %}
+          {% block content %}
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Verification code
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:otp-input' with { options: {"name":"code","required":true} } only %}
+            {% block content %}
+            {% embed 'uisdk:otp-input-group' only %}
+              {% block content %}
+              {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+              {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+              {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+              {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+              {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+              {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:field-description' only %}
+            {% block content -%}
+              Enter the six-digit code we sent to hollis@example.com.
+            {%- endblock %}
+          {% endembed %}
+          {{ include('uisdk:field-error', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+      </form>
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Recovery code (optional)
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:otp-input' with { options: {"name":"recovery","form":"verify-sign-in","max-length":8,"pattern":"alphanumeric"} } only %}
+          {% block content %}
+          {% embed 'uisdk:otp-input-group' only %}
+            {% block content %}
+            {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+            {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+            {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+            {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+            {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+            {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+            {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+            {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {{ include('uisdk:field-error', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      <div data-slot="row">
+        <button type="reset" form="verify-sign-in">Reset</button>
+        <button type="submit" form="verify-sign-in" data-variant="solid">Verify</button>
+      </div>
+    </div>

@@ -1,0 +1,85 @@
+<div>
+      <nav data-slot="controls" aria-label="Jump to">
+        <a href="#refund-timeline">Jump to the refund timeline</a>
+        <a href="#return-label">Print a return label</a>
+      </nav>
+      {% embed 'uisdk:accordion' with { options: {"hidden-until-found":true} } only %}
+        {% block content %}
+        
+              {% embed 'uisdk:accordion-item' with { options: {"value":"returns"} } only %}
+                {% block content %}
+                {% embed 'uisdk:accordion-header' only %}
+                  {% block content %}
+                  <h3>
+                    {% embed 'uisdk:accordion-trigger' only %}
+                      {% block content %}
+                      <button type="button" aria-expanded="false">
+                        Returns
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                      </button>
+                      {% endblock %}
+                    {% endembed %}
+                  </h3>
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":"until-found"}) } only %}
+                  {% block content %}
+                  <div data-slot="stack">
+      <p>Return any unused item in its original packaging within 30 days.</p>
+      <p id="return-label">To print a return label, open the order and choose Return. The label is free.</p></div>
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-item' with { options: {"value":"refunds"} } only %}
+                {% block content %}
+                {% embed 'uisdk:accordion-header' only %}
+                  {% block content %}
+                  <h3>
+                    {% embed 'uisdk:accordion-trigger' only %}
+                      {% block content %}
+                      <button type="button" aria-expanded="false">
+                        Refunds
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                      </button>
+                      {% endblock %}
+                    {% endembed %}
+                  </h3>
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":"until-found"}) } only %}
+                  {% block content %}
+                  <div data-slot="stack">
+      <p>Refunds go back to the card you paid with.</p>
+      <p id="refund-timeline">Timeline: we inspect the item within 2 days of receiving it, and your bank shows the refund 5 to 7 business days later.</p></div>
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-item' with { options: {"value":"exchanges"} } only %}
+                {% block content %}
+                {% embed 'uisdk:accordion-header' only %}
+                  {% block content %}
+                  <h3>
+                    {% embed 'uisdk:accordion-trigger' only %}
+                      {% block content %}
+                      <button type="button" aria-expanded="false">
+                        Exchanges
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                      </button>
+                      {% endblock %}
+                    {% endembed %}
+                  </h3>
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":"until-found"}) } only %}
+                  {% block content %}
+                  <div data-slot="stack">
+      <p>Start a return, choose Exchange and pick the new size. Shipping both ways is free.</p></div>
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

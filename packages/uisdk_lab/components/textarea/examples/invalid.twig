@@ -1,0 +1,19 @@
+{% embed 'uisdk:field' with { options: {"invalid":true} } only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Review
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:textarea' only %}
+        {% block content %}
+        <textarea>Great.</textarea>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field-error' with { options: {"match":true} } only %}
+        {% block content -%}
+          Write at least 20 characters.
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

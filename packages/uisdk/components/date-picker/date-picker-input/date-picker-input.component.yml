@@ -1,0 +1,19 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Date picker input"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        end: {"type":"boolean"}
+        for: {"type":"string"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/date-picker

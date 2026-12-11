@@ -1,0 +1,102 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button type="button">Go to Current Step</button>
+      </div>
+      {% embed 'uisdk:timeline' with { attributes: create_attribute({"aria-label":"Order status"}) } only %}
+        {% block content %}
+        
+              {% embed 'uisdk:timeline-item' with { options: {"value":"placed","status":"complete"} } only %}
+                {% block content %}
+                {% embed 'uisdk:timeline-marker' only %}
+                  {% block content -%}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                  {%- endblock %}
+                {% endembed %}
+                {{ include('uisdk:timeline-connector', {}, with_context = false) }}
+                {% embed 'uisdk:timeline-title' only %}
+                  {% block content -%}
+                    Order placed
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:timeline-time' only %}
+                  {% block content -%}
+                    <time datetime="2026-11-01">Nov 1</time>
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:timeline-description' only %}
+                  {% block content -%}
+                    We received your order.
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-item' with { options: {"value":"packed","status":"complete"} } only %}
+                {% block content %}
+                {% embed 'uisdk:timeline-marker' only %}
+                  {% block content -%}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                  {%- endblock %}
+                {% endembed %}
+                {{ include('uisdk:timeline-connector', {}, with_context = false) }}
+                {% embed 'uisdk:timeline-title' only %}
+                  {% block content -%}
+                    Packed
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:timeline-time' only %}
+                  {% block content -%}
+                    <time datetime="2026-11-02">Nov 2</time>
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:timeline-description' only %}
+                  {% block content -%}
+                    Your items left the shelf.
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-item' with { options: {"value":"shipped","status":"current"} } only %}
+                {% block content %}
+                {{ include('uisdk:timeline-marker', {}, with_context = false) }}
+                {{ include('uisdk:timeline-connector', {}, with_context = false) }}
+                {% embed 'uisdk:timeline-title' only %}
+                  {% block content -%}
+                    Shipped
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:timeline-time' only %}
+                  {% block content -%}
+                    <time datetime="2026-11-03">Nov 3</time>
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:timeline-description' only %}
+                  {% block content -%}
+                    On its way with the carrier.
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-item' with { options: {"value":"delivered","status":"upcoming"} } only %}
+                {% block content %}
+                {{ include('uisdk:timeline-marker', {}, with_context = false) }}
+                {{ include('uisdk:timeline-connector', {}, with_context = false) }}
+                {% embed 'uisdk:timeline-title' only %}
+                  {% block content -%}
+                    Delivered
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:timeline-time' only %}
+                  {% block content -%}
+                    <time datetime="2026-11-05">Nov 5</time>
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:timeline-description' only %}
+                  {% block content -%}
+                    Expected by Thursday.
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

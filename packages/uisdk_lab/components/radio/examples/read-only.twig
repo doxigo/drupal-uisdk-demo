@@ -1,0 +1,46 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Your plan
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field-description' only %}
+        {% block content -%}
+          Ask an admin to change plans.
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:radio-group' with { options: {"default-value":"pro","read-only":true} } only %}
+        {% block content %}
+        
+              <label data-slot="label">
+                {% embed 'uisdk:radio' with { options: {"value":"free"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+                Free
+              </label>
+            
+              <label data-slot="label">
+                {% embed 'uisdk:radio' with { options: {"value":"pro"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+                Pro
+              </label>
+            
+              <label data-slot="label">
+                {% embed 'uisdk:radio' with { options: {"value":"team"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+                Team
+              </label>
+            
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

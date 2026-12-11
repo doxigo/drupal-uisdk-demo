@@ -1,0 +1,37 @@
+{% embed 'uisdk:tabs' with { options: {"default-value":"shipping","hidden-until-found":true} } only %}
+  {% block content %}
+      {% embed 'uisdk:tabs-list' with { attributes: create_attribute({"aria-label":"Policies"}) } only %}
+        {% block content %}
+        
+              {% embed 'uisdk:tabs-tab' with { options: {"value":"shipping"} } only %}
+                {% block content %}
+                <button type="button">Shipping</button>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:tabs-tab' with { options: {"value":"returns"} } only %}
+                {% block content %}
+                <button type="button">Returns</button>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:tabs-tab' with { options: {"value":"warranty"} } only %}
+                {% block content %}
+                <button type="button">Warranty</button>
+                {% endblock %}
+              {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"shipping"} } only %}
+        {% block content -%}
+          Orders leave our warehouse within two working days. Express delivery arrives the next morning.
+        {%- endblock %}
+      {% endembed %}{% embed 'uisdk:tabs-panel' with { options: {"value":"returns"}, attributes: create_attribute({"hidden":"until-found"}) } only %}
+        {% block content -%}
+          Send anything back within 30 days. Opened electronics carry a restocking fee of 10 percent.
+        {%- endblock %}
+      {% endembed %}{% embed 'uisdk:tabs-panel' with { options: {"value":"warranty"}, attributes: create_attribute({"hidden":"until-found"}) } only %}
+        {% block content -%}
+          Every product has a two-year warranty. Batteries are covered for one year from delivery.
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

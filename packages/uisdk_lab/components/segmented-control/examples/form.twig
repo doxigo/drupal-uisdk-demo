@@ -1,0 +1,64 @@
+<form data-slot="stack">
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Theme
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:segmented-control' with { options: {"name":"theme","required":true,"default-value":"system"} } only %}
+          {% block content %}
+          {{ include('uisdk:segmented-control-indicator', {}, with_context = false) }}
+          {% embed 'uisdk:segmented-control-item' with { options: {"value":"light"} } only %}
+            {% block content -%}
+              Light
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:segmented-control-item' with { options: {"value":"dark"} } only %}
+            {% block content -%}
+              Dark
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:segmented-control-item' with { options: {"value":"system"} } only %}
+            {% block content -%}
+              System
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field-description' only %}
+          {% block content -%}
+            System follows your device's setting.
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Density
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:segmented-control' with { options: {"name":"density","default-value":"comfortable"} } only %}
+          {% block content %}
+          {{ include('uisdk:segmented-control-indicator', {}, with_context = false) }}
+          {% embed 'uisdk:segmented-control-item' with { options: {"value":"compact"} } only %}
+            {% block content -%}
+              Compact
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:segmented-control-item' with { options: {"value":"comfortable"} } only %}
+            {% block content -%}
+              Comfortable
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <div data-slot="row">
+        <button type="submit" data-variant="solid">Save</button>
+        <button type="reset">Reset</button>
+      </div>
+    </form>

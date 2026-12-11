@@ -1,0 +1,20 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Waterfall axis"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        max-ticks: {"type":"number"}
+        for: {"type":"string"}
+        as-child: {"type":"boolean"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/waterfall

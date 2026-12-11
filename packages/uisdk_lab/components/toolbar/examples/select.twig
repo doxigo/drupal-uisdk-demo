@@ -1,0 +1,94 @@
+{% embed 'uisdk:toolbar' with { attributes: create_attribute({"aria-label":"View"}) } only %}
+  {% block content %}
+      {% embed 'uisdk:toolbar-button' with { attributes: create_attribute({"data-action":"zoom-out"}) } only %}
+        {% block content %}
+        <button aria-label="Zoom out">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" x2="16.65" y1="21" y2="16.65"></line><line x1="8" x2="14" y1="11" y2="11"></line></svg>
+        </button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:select' with { options: {"default-value":"100%"} } only %}
+        {% block content %}
+        {% embed 'uisdk:toolbar-button' only %}
+          {% block content %}
+          {% embed 'uisdk:select-trigger' only %}
+            {% block content %}
+            <button aria-label="Zoom">
+              {{ include('uisdk:select-value', {}, with_context = false) }}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"></path><path d="m7 9 5-5 5 5"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:select-content' only %}
+          {% block content %}
+          
+                {% embed 'uisdk:select-item' with { options: {"value":"50%"} } only %}
+                  {% block content %}
+                  50%
+                  {% embed 'uisdk:select-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:select-item' with { options: {"value":"75%"} } only %}
+                  {% block content %}
+                  75%
+                  {% embed 'uisdk:select-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:select-item' with { options: {"value":"100%"} } only %}
+                  {% block content %}
+                  100%
+                  {% embed 'uisdk:select-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:select-item' with { options: {"value":"150%"} } only %}
+                  {% block content %}
+                  150%
+                  {% embed 'uisdk:select-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:select-item' with { options: {"value":"200%"} } only %}
+                  {% block content %}
+                  200%
+                  {% embed 'uisdk:select-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:toolbar-button' with { attributes: create_attribute({"data-action":"zoom-in"}) } only %}
+        {% block content %}
+        <button aria-label="Zoom in">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" x2="16.65" y1="21" y2="16.65"></line><line x1="11" x2="11" y1="8" y2="14"></line><line x1="8" x2="14" y1="11" y2="11"></line></svg>
+        </button>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

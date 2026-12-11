@@ -1,0 +1,12 @@
+<div data-slot="row">
+      {% embed 'uisdk:switch' with { attributes: create_attribute({"id":"updates"}) } only %}
+        {% block content %}
+        {{ include('uisdk:switch-thumb', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:label' with { attributes: create_attribute({"for":"updates"}) } only %}
+        {% block content -%}
+          Email me product updates
+        {%- endblock %}
+      {% endembed %}
+    </div>

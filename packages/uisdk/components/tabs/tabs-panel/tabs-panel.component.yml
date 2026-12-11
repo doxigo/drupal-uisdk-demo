@@ -1,0 +1,22 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Tabs panel"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        value: {"type":"string"}
+        keep-mounted: {"type":"boolean"}
+        hidden-until-found: {"type":"boolean"}
+        for: {"type":"string"}
+        as-child: {"type":"boolean"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/tabs

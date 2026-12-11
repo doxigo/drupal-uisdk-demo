@@ -1,0 +1,5 @@
+name: 'UI SDK Lab'
+type: theme
+'base theme': uisdk
+description: 'Interactive Drupal SDC and upstream UI SDK component examples.'
+core_version_requirement: ^11.5

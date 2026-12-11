@@ -1,0 +1,50 @@
+{% embed 'uisdk:carousel' with { attributes: create_attribute({"aria-label":"Photos"}) } only %}
+  {% block content %}
+      {% embed 'uisdk:carousel-viewport' only %}
+        {% block content %}
+        {% embed 'uisdk:carousel-content' only %}
+          {% block content %}
+          {% embed 'uisdk:carousel-item' only %}
+            {% block content -%}
+              <div data-slot="tile">Dunes<span data-slot="hint">1 / 6<span hidden> · showing</span></span></div>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-item' only %}
+            {% block content -%}
+              <div data-slot="tile">Forest<span data-slot="hint">2 / 6<span hidden> · showing</span></span></div>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-item' only %}
+            {% block content -%}
+              <div data-slot="tile">Glacier<span data-slot="hint">3 / 6<span hidden> · showing</span></span></div>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-item' only %}
+            {% block content -%}
+              <div data-slot="tile">Canyon<span data-slot="hint">4 / 6<span hidden> · showing</span></span></div>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-item' only %}
+            {% block content -%}
+              <div data-slot="tile">Meadow<span data-slot="hint">5 / 6<span hidden> · showing</span></span></div>
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:carousel-item' only %}
+            {% block content -%}
+              <div data-slot="tile">Harbor<span data-slot="hint">6 / 6<span hidden> · showing</span></span></div>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <div data-slot="row">
+        {% embed 'uisdk:carousel-previous' only %}
+          {% block content %}
+          <button><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg> Previous</button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:carousel-next' only %}
+          {% block content %}
+          <button>Next <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+          {% endblock %}
+        {% endembed %}
+        <a href="https://example.com/gallery" hidden>See all photos</a>
+      </div>
+      {% endblock %}
+{% endembed %}

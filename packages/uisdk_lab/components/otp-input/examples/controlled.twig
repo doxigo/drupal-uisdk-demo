@@ -1,0 +1,23 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          One-time password
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:otp-input' only %}
+        {% block content %}
+        {% embed 'uisdk:otp-input-group' only %}
+          {% block content %}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,11 @@
+{%- for key in sdk_options -%}
+  {%- if options[key] is defined and options[key] is not null -%}
+    {%- set option = options[key] -%}
+    {%- if option is same as(false) and key in ['disabled', 'required', 'as-child', 'checkable'] -%}
+      {%- set attributes = attributes.removeAttribute(key) -%}
+    {%- else -%}
+      {%- set attributes = attributes.setAttribute(key, option is same as(false) ? 'false' : option) -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+<{{ sdk_tag }}{{ attributes }}>{% block children %}{% block content %}{{ content ?? '' }}{% endblock %}{% endblock %}</{{ sdk_tag }}>

@@ -1,0 +1,72 @@
+{% embed 'uisdk:autocomplete' with { options: {"filter":"startsWith"} } only %}
+  {% block content %}
+      <div data-slot="stack">
+        {% embed 'uisdk:autocomplete-label' only %}
+          {% block content -%}
+            Tag
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:autocomplete-input' only %}
+          {% block content %}
+          <input placeholder="Try “bug”" />
+          {% endblock %}
+        {% endembed %}
+      </div>
+      {% embed 'uisdk:autocomplete-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        {% embed 'uisdk:autocomplete-empty' only %}
+          {% block content -%}
+            No tags found.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:autocomplete-list' only %}
+          {% block content %}
+          
+                {% embed 'uisdk:autocomplete-item' with { options: {"value":"feature","label":"feature","keywords":"enhancement,request"} } only %}
+                  {% block content %}
+                  feature
+                  <span data-slot="hint">enhancement</span>
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:autocomplete-item' with { options: {"value":"fix","label":"fix","keywords":"bug,patch"} } only %}
+                  {% block content %}
+                  fix
+                  <span data-slot="hint">bug</span>
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:autocomplete-item' with { options: {"value":"docs","label":"docs","keywords":"documentation,readme"} } only %}
+                  {% block content %}
+                  docs
+                  <span data-slot="hint">documentation</span>
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:autocomplete-item' with { options: {"value":"performance","label":"performance","keywords":"speed,slow"} } only %}
+                  {% block content %}
+                  performance
+                  <span data-slot="hint">speed</span>
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:autocomplete-item' with { options: {"value":"security","label":"security","keywords":"vulnerability"} } only %}
+                  {% block content %}
+                  security
+                  <span data-slot="hint">vulnerability</span>
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:autocomplete-item' with { options: {"value":"refactor","label":"refactor","keywords":"cleanup"} } only %}
+                  {% block content %}
+                  refactor
+                  <span data-slot="hint">cleanup</span>
+                  {% endblock %}
+                {% endembed %}
+              
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

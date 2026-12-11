@@ -1,0 +1,40 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <label data-slot="label">
+          {% embed 'uisdk:checkbox' only %}
+            {% block content %}
+            {% embed 'uisdk:checkbox-indicator' only %}
+              {% block content %}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          Lock layout
+        </label>
+      </div>
+      {% embed 'uisdk:resizable' only %}
+        {% block content %}
+        {% embed 'uisdk:resizable-panel' with { options: {"min-size":15} } only %}
+          {% block content %}
+          <h3>Pinned</h3>
+          <span data-slot="hint">2 notes</span>
+          {% endblock %}
+        {% endembed %}
+        {{ include('uisdk:resizable-handle', { options: {"disabled":true}, attributes: create_attribute({"aria-label":"Resize pinned"}) }, with_context = false) }}
+        {% embed 'uisdk:resizable-panel' with { options: {"min-size":15} } only %}
+          {% block content %}
+          <h3>Inbox</h3>
+          <span data-slot="hint">3 unread</span>
+          {% endblock %}
+        {% endembed %}
+        {{ include('uisdk:resizable-handle', { attributes: create_attribute({"aria-label":"Resize inbox"}) }, with_context = false) }}
+        {% embed 'uisdk:resizable-panel' with { options: {"min-size":15} } only %}
+          {% block content %}
+          <h3>Message</h3>
+          <span data-slot="hint">From Kofi Mensah</span>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

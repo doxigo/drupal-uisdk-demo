@@ -1,0 +1,35 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Message
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:token-input' only %}
+        {% block content %}
+        {{ include('uisdk:token-input-editor', { options: {"placeholder":"Type @ to mention someone…"} }, with_context = false) }}
+        <template>
+          {% embed 'uisdk:token-input-token' only %}
+            {% block content %}
+            <span data-token-label></span>
+            {% embed 'uisdk:token-input-token-remove' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+        </template>
+        {% embed 'uisdk:trigger-menu' only %}
+          {% block content %}
+          {% embed 'uisdk:trigger-menu-content' only %}
+            {% block content %}
+            {{ include('uisdk:trigger-menu-list', {}, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

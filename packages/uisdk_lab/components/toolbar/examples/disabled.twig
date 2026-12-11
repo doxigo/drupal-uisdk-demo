@@ -1,0 +1,19 @@
+{% embed 'uisdk:toolbar' with { attributes: create_attribute({"aria-label":"Message"}) } only %}
+  {% block content %}
+      {% embed 'uisdk:toolbar-button' only %}
+        {% block content %}
+        <button>Reply</button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:toolbar-button' with { options: {"disabled":true} } only %}
+        {% block content %}
+        <button>Archive</button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:toolbar-button' with { options: {"disabled":true,"focusable-when-disabled":false} } only %}
+        {% block content %}
+        <button>Delete</button>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

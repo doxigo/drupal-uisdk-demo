@@ -1,0 +1,35 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Tree"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        mode: {"enum":["multiple","none","single"]}
+        value: {"type":"string"}
+        default-value: {"type":"string"}
+        activation: {"enum":["automatic","manual"]}
+        expanded: {"type":"string"}
+        default-expanded: {"type":"string"}
+        expand-on-press: {"type":"boolean"}
+        checkable: {"type":"boolean"}
+        checked: {"type":"string"}
+        default-checked: {"type":"string"}
+        check-strategy: {"enum":["branch","leaf","trunk","independent"]}
+        pending-announcement: {"type":"string"}
+        current: {"type":"string"}
+        disabled: {"type":"boolean"}
+        focusable-when-disabled: {"type":"boolean"}
+        keep-mounted: {"type":"boolean"}
+        hidden-until-found: {"type":"boolean"}
+        debug: {"type":"boolean"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/tree

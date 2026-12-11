@@ -1,0 +1,80 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Email notifications
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:radio-group' with { options: {"default-value":"daily"} } only %}
+        {% block content %}
+        
+              {% embed 'uisdk:field' only %}
+                {% block content %}
+                {% embed 'uisdk:radio' with { options: {"value":"instant"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+                <div data-slot="stack">
+                  {% embed 'uisdk:field-label' only %}
+                    {% block content -%}
+                      Instantly
+                    {%- endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:field-description' only %}
+                    {% block content -%}
+                      An email right away.
+                    {%- endblock %}
+                  {% endembed %}
+                </div>
+                {% endblock %}
+              {% endembed %}
+            
+              {% embed 'uisdk:field' only %}
+                {% block content %}
+                {% embed 'uisdk:radio' with { options: {"value":"daily"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+                <div data-slot="stack">
+                  {% embed 'uisdk:field-label' only %}
+                    {% block content -%}
+                      Daily digest
+                    {%- endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:field-description' only %}
+                    {% block content -%}
+                      One email each morning.
+                    {%- endblock %}
+                  {% endembed %}
+                </div>
+                {% endblock %}
+              {% endembed %}
+            
+              {% embed 'uisdk:field' only %}
+                {% block content %}
+                {% embed 'uisdk:radio' with { options: {"value":"weekly"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+                <div data-slot="stack">
+                  {% embed 'uisdk:field-label' only %}
+                    {% block content -%}
+                      Weekly digest
+                    {%- endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:field-description' only %}
+                    {% block content -%}
+                      A summary every Monday.
+                    {%- endblock %}
+                  {% endembed %}
+                </div>
+                {% endblock %}
+              {% endembed %}
+            
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

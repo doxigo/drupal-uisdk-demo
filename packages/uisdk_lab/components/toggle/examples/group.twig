@@ -1,0 +1,37 @@
+{% embed 'uisdk:toggle-group' with { options: {"multiple":true}, attributes: create_attribute({"aria-label":"Text formatting"}) } only %}
+  {% block content %}
+      {% embed 'uisdk:toggle' with { options: {"value":"bold"} } only %}
+        {% block content %}
+        <button aria-label="Bold">
+          {% embed 'uisdk:toggle-icon' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12h9a4 4 0 0 1 0 8H7a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h7a4 4 0 0 1 0 8"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+        </button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:toggle' with { options: {"value":"italic"} } only %}
+        {% block content %}
+        <button aria-label="Italic">
+          {% embed 'uisdk:toggle-icon' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" x2="10" y1="4" y2="4"></line><line x1="14" x2="5" y1="20" y2="20"></line><line x1="15" x2="9" y1="4" y2="20"></line></svg>
+            {%- endblock %}
+          {% endembed %}
+        </button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:toggle' with { options: {"value":"underline"} } only %}
+        {% block content %}
+        <button aria-label="Underline">
+          {% embed 'uisdk:toggle-icon' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4v6a6 6 0 0 0 12 0V4"></path><line x1="4" x2="20" y1="20" y2="20"></line></svg>
+            {%- endblock %}
+          {% endembed %}
+        </button>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,10 @@
+{
+  "name": "drupal/uisdk",
+  "description": "A Drupal base theme for composing UI SDK Web Components in Twig.",
+  "type": "drupal-theme",
+  "license": "GPL-2.0-or-later",
+  "homepage": "https://www.drupal.org/project/uisdk",
+  "require": {
+    "drupal/core": "^11.5"
+  }
+}

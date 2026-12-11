@@ -1,0 +1,20 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Autocomplete item icon"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        mirror: {"type":"boolean"}
+        for: {"type":"string"}
+        as-child: {"type":"boolean"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/autocomplete

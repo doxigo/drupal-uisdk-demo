@@ -1,0 +1,66 @@
+{% embed 'uisdk:autocomplete' only %}
+  {% block content %}
+      <div data-slot="stack">
+        {% embed 'uisdk:autocomplete-label' only %}
+          {% block content -%}
+            Jump to
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:autocomplete-input' only %}
+          {% block content %}
+          <input placeholder="e.g. Styling" />
+          {% endblock %}
+        {% endembed %}
+      </div>
+      {% embed 'uisdk:autocomplete-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        {% embed 'uisdk:autocomplete-empty' only %}
+          {% block content -%}
+            No sections found.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:autocomplete-list' only %}
+          {% block content %}
+          
+                {% embed 'uisdk:autocomplete-item' with { options: {"value":"Installation","label":"Installation","as-child":true} } only %}
+                  {% block content %}
+                  <a href="#installation">Installation<span data-slot="hint">Get Started</span></a>
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:autocomplete-item' with { options: {"value":"Composition","label":"Composition","as-child":true} } only %}
+                  {% block content %}
+                  <a href="#composition">Composition<span data-slot="hint">Concepts</span></a>
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:autocomplete-item' with { options: {"value":"Build Your Own","label":"Build Your Own","as-child":true} } only %}
+                  {% block content %}
+                  <a href="#build-your-own">Build Your Own<span data-slot="hint">Concepts</span></a>
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:autocomplete-item' with { options: {"value":"Styling","label":"Styling","as-child":true} } only %}
+                  {% block content %}
+                  <a href="#styling">Styling<span data-slot="hint">Guides</span></a>
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:autocomplete-item' with { options: {"value":"API Reference","label":"API Reference","as-child":true} } only %}
+                  {% block content %}
+                  <a href="#api-reference">API Reference<span data-slot="hint">Reference</span></a>
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:autocomplete-item' with { options: {"value":"Accessibility","label":"Accessibility","as-child":true} } only %}
+                  {% block content %}
+                  <a href="#accessibility">Accessibility<span data-slot="hint">Reference</span></a>
+                  {% endblock %}
+                {% endembed %}
+              
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

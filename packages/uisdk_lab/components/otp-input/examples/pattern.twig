@@ -1,0 +1,23 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Device code
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:otp-input' with { options: {"max-length":6,"pattern":"[0-9A-Fa-f]","input-mode":"text"} } only %}
+        {% block content %}
+        {% embed 'uisdk:otp-input-group' only %}
+          {% block content %}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,38 @@
+{% embed 'uisdk:dialog' only %}
+  {% block content %}
+      {% embed 'uisdk:dialog-trigger' with { options: {"shortcut":"mod+i"} } only %}
+        {% block content %}
+        <button><span>View Details</span>{{ include('uisdk:dialog-shortcut', {}, with_context = false) }}</button>
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:dialog-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+      {% embed 'uisdk:dialog-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        <div data-slot="stack">
+          {% embed 'uisdk:dialog-title' with { options: {"as-child":true} } only %}
+            {% block content -%}
+              <h3>Details</h3>
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:dialog-description' only %}
+            {% block content -%}
+              Quarterly report, updated today.
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        <div data-slot="row">
+          {% embed 'uisdk:dialog-close' only %}
+            {% block content %}
+            <button>Close</button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:dialog-close' only %}
+            {% block content %}
+            <a data-variant="solid" href="https://example.com/details">Open the Full Page</a>
+            {% endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

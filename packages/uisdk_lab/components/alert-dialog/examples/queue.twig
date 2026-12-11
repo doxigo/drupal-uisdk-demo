@@ -1,0 +1,32 @@
+<div data-slot="stack">
+      <button type="button">Review Two Projects</button>
+      {% embed 'uisdk:alert-dialog' only %}
+        {% block content %}
+        {{ include('uisdk:alert-dialog-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+        {% embed 'uisdk:alert-dialog-content' with { attributes: create_attribute({"hidden":""}) } only %}
+          {% block content %}
+          <div data-slot="stack">
+            {{ include('uisdk:alert-dialog-title', {}, with_context = false) }}
+            {% embed 'uisdk:alert-dialog-description' only %}
+              {% block content %}
+              Archived projects leave the active list. You can restore them later.
+              {% endblock %}
+            {% endembed %}
+          </div>
+          <div data-slot="row">
+            {% embed 'uisdk:alert-dialog-close' only %}
+              {% block content %}
+              <button>Cancel</button>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:alert-dialog-close' with { options: {"value":"confirm"} } only %}
+              {% block content %}
+              <button data-variant="solid">Archive</button>
+              {% endblock %}
+            {% endembed %}
+          </div>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

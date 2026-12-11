@@ -1,0 +1,12 @@
+<div data-slot="row">
+      {% embed 'uisdk:avatar' only %}
+        {% block content %}
+        <img src="https://github.com/shadcn.png" alt="shadcn" />
+        {% embed 'uisdk:avatar-fallback' only %}
+          {% block content -%}
+            <span aria-hidden="true">CN</span><span data-slot="visually-hidden">shadcn</span>
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

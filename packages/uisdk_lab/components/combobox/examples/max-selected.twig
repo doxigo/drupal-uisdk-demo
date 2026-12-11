@@ -1,0 +1,124 @@
+{% embed 'uisdk:combobox' with { options: {"multiple":true,"max-selected":3,"default-value":"Bug, Design"} } only %}
+  {% block content %}
+      <div data-slot="stack">
+        {% embed 'uisdk:combobox-label' only %}
+          {% block content -%}
+            Labels (up to 3)
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:combobox-chips' only %}
+          {% block content %}
+          {% embed 'uisdk:combobox-input' only %}
+            {% block content %}
+            <input placeholder="Add labels…" />
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </div>
+      {% embed 'uisdk:combobox-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        {% embed 'uisdk:combobox-list' only %}
+          {% block content %}
+          
+                {% embed 'uisdk:combobox-item' with { options: {"value":"Bug","label":"Bug"} } only %}
+                  {% block content %}
+                  Bug
+                  <span data-slot="hint" data-show="disabled">Limit reached</span>
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"Feature","label":"Feature"} } only %}
+                  {% block content %}
+                  Feature
+                  <span data-slot="hint" data-show="disabled">Limit reached</span>
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"Documentation","label":"Documentation"} } only %}
+                  {% block content %}
+                  Documentation
+                  <span data-slot="hint" data-show="disabled">Limit reached</span>
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"Design","label":"Design"} } only %}
+                  {% block content %}
+                  Design
+                  <span data-slot="hint" data-show="disabled">Limit reached</span>
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"Performance","label":"Performance"} } only %}
+                  {% block content %}
+                  Performance
+                  <span data-slot="hint" data-show="disabled">Limit reached</span>
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"Security","label":"Security"} } only %}
+                  {% block content %}
+                  Security
+                  <span data-slot="hint" data-show="disabled">Limit reached</span>
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"Testing","label":"Testing"} } only %}
+                  {% block content %}
+                  Testing
+                  <span data-slot="hint" data-show="disabled">Limit reached</span>
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <template>
+        {% embed 'uisdk:combobox-chip' only %}
+          {% block content %}
+          {% embed 'uisdk:combobox-chip-remove' only %}
+            {% block content -%}
+              <button type="button">×</button>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </template>
+      {% endblock %}
+{% endembed %}

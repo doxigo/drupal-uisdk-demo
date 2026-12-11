@@ -1,0 +1,65 @@
+{% embed 'uisdk:dialog' with { options: {"presentation":"sheet"} } only %}
+  {% block content %}
+      {% embed 'uisdk:dialog-trigger' only %}
+        {% block content %}
+        <button>Edit Profile</button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:dialog-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        <div data-slot="stack">
+          {% embed 'uisdk:dialog-title' only %}
+            {% block content -%}
+              Edit profile
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:dialog-description' only %}
+            {% block content -%}
+              Make changes to your profile here. Save when you're done.
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        {% embed 'uisdk:field' only %}
+          {% block content %}
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Name
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:input' only %}
+            {% block content %}
+            <input value="Hollis Grant" />
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field' only %}
+          {% block content %}
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Username
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:input' only %}
+            {% block content %}
+            <input value="@hollis" />
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        <div data-slot="row">
+          {% embed 'uisdk:dialog-close' only %}
+            {% block content %}
+            <button>Cancel</button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:dialog-close' with { options: {"value":"save"} } only %}
+            {% block content %}
+            <button data-variant="solid">Save Changes</button>
+            {% endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

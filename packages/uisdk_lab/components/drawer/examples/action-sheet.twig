@@ -1,0 +1,46 @@
+<div data-slot="row">
+      <button type="button">Photo Options</button>
+      {% embed 'uisdk:drawer' only %}
+        {% block content %}
+        {{ include('uisdk:drawer-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+        {% embed 'uisdk:drawer-content' with { attributes: create_attribute({"hidden":""}) } only %}
+          {% block content %}
+          <div data-slot="stack">
+            {% embed 'uisdk:drawer-title' only %}
+              {% block content -%}
+                Beach.jpg
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:drawer-description' only %}
+              {% block content -%}
+                Taken today at 9:41.
+              {%- endblock %}
+            {% endembed %}
+          </div>
+          <div data-slot="stack">
+            {% embed 'uisdk:drawer-close' with { options: {"value":"share"} } only %}
+              {% block content -%}
+                <button>Share</button>
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:drawer-close' with { options: {"value":"duplicate"} } only %}
+              {% block content -%}
+                <button>Duplicate</button>
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:drawer-close' with { options: {"value":"delete"} } only %}
+              {% block content -%}
+                <button>Delete</button>
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:drawer-close' with { options: {"value":"cancel"} } only %}
+              {% block content -%}
+                <button>Cancel</button>
+              {%- endblock %}
+            {% endembed %}
+          </div>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

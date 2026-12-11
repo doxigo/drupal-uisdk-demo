@@ -1,0 +1,72 @@
+{% embed 'uisdk:drawer' with { options: {"snap-points":"0.25,0.5,1","default-snap-point":0.5,"expand-on-scroll":true} } only %}
+  {% block content %}
+      {% embed 'uisdk:drawer-trigger' only %}
+        {% block content -%}
+          <button>Find a Place</button>
+        {%- endblock %}
+      {% endembed %}
+      {{ include('uisdk:drawer-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+      {% embed 'uisdk:drawer-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        {% embed 'uisdk:drawer-handle' only %}
+          {% block content -%}
+            <button aria-label="Resize"></button>
+          {%- endblock %}
+        {% endembed %}
+        <div data-slot="stack">
+          {% embed 'uisdk:drawer-title' only %}
+            {% block content -%}
+              Places nearby
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:drawer-description' only %}
+            {% block content -%}
+              Drag the drawer, or press the handle, to see more.
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        <div data-slot="scroll">
+          <ul data-slot="list">
+            <li>
+                  <div>Blue Bottle Coffee</div>
+                  <div data-slot="hint">Coffee · 0.2 mi</div>
+                </li><li>
+                  <div>Tartine Bakery</div>
+                  <div data-slot="hint">Bakery · 0.4 mi</div>
+                </li><li>
+                  <div>Dolores Park</div>
+                  <div data-slot="hint">Park · 0.5 mi</div>
+                </li><li>
+                  <div>Mission Dolores</div>
+                  <div data-slot="hint">Landmark · 0.6 mi</div>
+                </li><li>
+                  <div>Ritual Coffee Roasters</div>
+                  <div data-slot="hint">Coffee · 0.7 mi</div>
+                </li><li>
+                  <div>Bi-Rite Creamery</div>
+                  <div data-slot="hint">Ice cream · 0.7 mi</div>
+                </li><li>
+                  <div>Alamo Square</div>
+                  <div data-slot="hint">Park · 1.1 mi</div>
+                </li><li>
+                  <div>The Castro Theatre</div>
+                  <div data-slot="hint">Cinema · 1.2 mi</div>
+                </li><li>
+                  <div>Ferry Building</div>
+                  <div data-slot="hint">Market · 2.3 mi</div>
+                </li><li>
+                  <div>Coit Tower</div>
+                  <div data-slot="hint">Landmark · 2.9 mi</div>
+                </li><li>
+                  <div>Golden Gate Park</div>
+                  <div data-slot="hint">Park · 3.0 mi</div>
+                </li><li>
+                  <div>Lands End</div>
+                  <div data-slot="hint">Trail · 5.4 mi</div>
+                </li>
+          </ul>
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,13 @@
+<div data-slot="row">
+      <code>npm install @ui-sdk/web</code>
+      {% embed 'uisdk:tooltip' with { options: {"close-on-press":false} } only %}
+        {% block content %}
+        {% embed 'uisdk:tooltip-trigger' only %}
+          {% block content -%}
+            <button></button>
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:tooltip-content', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+    </div>

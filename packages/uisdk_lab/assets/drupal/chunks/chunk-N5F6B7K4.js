@@ -1,0 +1,1 @@
+var n=typeof window<"u"&&typeof document<"u";function e(){return n&&(/iP(hone|ad|od)/.test(navigator.platform)||navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1)}function r(t){return!!t&&n&&getComputedStyle(t).direction==="rtl"}function i(t,o){return typeof CSS<"u"&&typeof CSS.supports=="function"&&CSS.supports(t,o)}export{n as a,e as b,r as c,i as d};

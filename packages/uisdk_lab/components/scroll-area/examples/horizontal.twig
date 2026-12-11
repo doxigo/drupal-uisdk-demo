@@ -1,0 +1,52 @@
+{% embed 'uisdk:scroll-area' with { options: {"type":"auto"} } only %}
+  {% block content %}
+      {% embed 'uisdk:scroll-area-viewport' with { attributes: create_attribute({"role":"region","aria-label":"Palette"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:scroll-area-content' only %}
+          {% block content %}
+          <ul>
+            
+                  <li>
+                    <div data-slot="swatch" style="background: #e6d8bf"></div>
+                    Sand
+                  </li>
+                  <li>
+                    <div data-slot="swatch" style="background: #c98b6b"></div>
+                    Clay
+                  </li>
+                  <li>
+                    <div data-slot="swatch" style="background: #a4502f"></div>
+                    Rust
+                  </li>
+                  <li>
+                    <div data-slot="swatch" style="background: #7d8b5a"></div>
+                    Moss
+                  </li>
+                  <li>
+                    <div data-slot="swatch" style="background: #b5c2a3"></div>
+                    Sage
+                  </li>
+                  <li>
+                    <div data-slot="swatch" style="background: #c9d1d6"></div>
+                    Fog
+                  </li>
+                  <li>
+                    <div data-slot="swatch" style="background: #5b6b78"></div>
+                    Slate
+                  </li>
+                  <li>
+                    <div data-slot="swatch" style="background: #2b2f36"></div>
+                    Ink
+                  </li>
+          </ul>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:scroll-area-scrollbar' with { options: {"orientation":"horizontal"} } only %}
+        {% block content %}
+        {{ include('uisdk:scroll-area-thumb', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

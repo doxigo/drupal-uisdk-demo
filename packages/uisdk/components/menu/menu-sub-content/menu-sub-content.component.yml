@@ -1,0 +1,28 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Menu sub content"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        side: {"enum":["top","bottom","left","right","start","end","inline-start","inline-end"]}
+        align: {"enum":["center","start","end"]}
+        side-offset: {"type":"number"}
+        align-offset: {"type":"number"}
+        collision-padding: {"type":"number"}
+        arrow-padding: {"type":"number"}
+        anchor: {"type":"string"}
+        final-focus: {"type":"string"}
+        keep-mounted: {"type":"boolean"}
+        for: {"type":"string"}
+        as-child: {"type":"boolean"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/menu

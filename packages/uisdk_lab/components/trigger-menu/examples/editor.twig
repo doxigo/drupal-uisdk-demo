@@ -1,0 +1,19 @@
+{% embed 'uisdk:trigger-menu' only %}
+  {% block content %}
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Notes
+          {%- endblock %}
+        {% endembed %}
+        <textarea placeholder="Type @ to mention someone…"></textarea>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:trigger-menu-content' only %}
+        {% block content %}
+        {{ include('uisdk:trigger-menu-list', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

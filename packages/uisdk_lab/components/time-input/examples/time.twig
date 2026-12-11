@@ -1,0 +1,10 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Meeting time
+        {%- endblock %}
+      {% endembed %}
+      {{ include('uisdk:time-input', { options: {"default-value":"09:30"} }, with_context = false) }}
+      {% endblock %}
+{% endembed %}

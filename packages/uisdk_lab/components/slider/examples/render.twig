@@ -1,0 +1,34 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:slider' with { options: {"default-value":60} } only %}
+        {% block content %}
+        <div data-slot="row">
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Brightness
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:slider-value' only %}
+            {% block content -%}
+              60%
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        {% embed 'uisdk:slider-control' only %}
+          {% block content %}
+          {% embed 'uisdk:slider-track' only %}
+            {% block content %}
+            {{ include('uisdk:slider-indicator', {}, with_context = false) }}
+            {% embed 'uisdk:slider-thumb' only %}
+              {% block content -%}
+                <span data-slot="output">60</span>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

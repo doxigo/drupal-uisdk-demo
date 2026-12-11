@@ -1,0 +1,33 @@
+{% embed 'uisdk:dialog' only %}
+  {% block content %}
+      {% embed 'uisdk:dialog-trigger' only %}
+        {% block content %}
+        <button>Slide In</button>
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:dialog-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+      {% embed 'uisdk:dialog-content' with { options: {"keep-mounted":true}, attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        <div data-slot="stack">
+          {% embed 'uisdk:dialog-title' only %}
+            {% block content -%}
+              Slide and fade
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:dialog-description' only %}
+            {% block content -%}
+              300ms in and out. Focus returns as soon as it starts closing.
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        <div data-slot="row">
+          {% embed 'uisdk:dialog-close' only %}
+            {% block content %}
+            <button data-variant="solid">Close</button>
+            {% endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

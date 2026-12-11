@@ -1,0 +1,27 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button type="button" data-layout="50,50">Split Evenly</button>
+        <button type="button" data-layout="30,70">Reset</button>
+      </div>
+      {% embed 'uisdk:resizable' with { options: {"default-layout":"30,70"} } only %}
+        {% block content %}
+        {% embed 'uisdk:resizable-panel' with { options: {"min-size":20} } only %}
+          {% block content %}
+          <h3>Files</h3>
+          <ul>
+            <li>page.tsx</li>
+            <li>layout.tsx</li>
+            <li>globals.css</li>
+          </ul>
+          {% endblock %}
+        {% endembed %}
+        {{ include('uisdk:resizable-handle', { attributes: create_attribute({"aria-label":"Resize files"}) }, with_context = false) }}
+        {% embed 'uisdk:resizable-panel' with { options: {"min-size":20} } only %}
+          {% block content %}
+          <h3>page.tsx</h3>
+          <span data-slot="hint">Saved just now</span>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

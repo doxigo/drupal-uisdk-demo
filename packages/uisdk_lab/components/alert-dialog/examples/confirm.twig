@@ -1,0 +1,35 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button type="button">Reset Projects</button>
+      </div>
+      <ul data-slot="list" aria-label="Projects"></ul>
+      {% embed 'uisdk:alert-dialog' only %}
+        {% block content %}
+        {{ include('uisdk:alert-dialog-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+        {% embed 'uisdk:alert-dialog-content' with { attributes: create_attribute({"hidden":""}) } only %}
+          {% block content %}
+          <div data-slot="stack">
+            {{ include('uisdk:alert-dialog-title', {}, with_context = false) }}
+            {% embed 'uisdk:alert-dialog-description' only %}
+              {% block content %}
+              The project and its files will be deleted for everyone on your team.
+              {% endblock %}
+            {% endembed %}
+          </div>
+          <div data-slot="row">
+            {% embed 'uisdk:alert-dialog-close' only %}
+              {% block content %}
+              <button>Cancel</button>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:alert-dialog-close' with { options: {"value":"confirm"} } only %}
+              {% block content %}
+              <button data-variant="solid">Delete</button>
+              {% endblock %}
+            {% endembed %}
+          </div>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

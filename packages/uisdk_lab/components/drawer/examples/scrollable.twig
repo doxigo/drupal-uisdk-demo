@@ -1,0 +1,37 @@
+{% embed 'uisdk:drawer' only %}
+  {% block content %}
+      {% embed 'uisdk:drawer-trigger' only %}
+        {% block content -%}
+          <button>Scrollable Content</button>
+        {%- endblock %}
+      {% endembed %}
+      {{ include('uisdk:drawer-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+      {% embed 'uisdk:drawer-content' with { options: {"initial-focus":"content"}, attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        <div data-slot="grip" aria-hidden="true"></div>
+        <div data-slot="stack">
+          {% embed 'uisdk:drawer-title' only %}
+            {% block content -%}
+              Release notes
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:drawer-description' only %}
+            {% block content -%}
+              Everything new in the drawer.
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        <div data-slot="scroll">
+          <p data-slot="hint">The drawer rises from any edge, rests on snap points and follows your finger with the same spring as a system sheet.</p><p data-slot="hint">Snap points take fractions of the screen, pixels, rem, percentages or the content's own size. Points that land within a pixel of each other merge into one.</p><p data-slot="hint">Dragging a list scrolls it until it reaches the top, and then the same gesture moves the drawer, so closing a long sheet never needs two tries.</p><p data-slot="hint">The handle steps through the snap points with a press, the arrow keys, Home and End. Screen readers on phones adjust it like a slider.</p><p data-slot="hint">Below a snap point you choose, the page behind stays usable and undimmed, like a map with a sheet of results.</p><p data-slot="hint">Drawers opened from inside each other stack, and the one beneath steps back while the new one rises.</p><p data-slot="hint">The on-screen keyboard pushes the drawer up, and the focused field scrolls into view inside it, never the page.</p><p data-slot="hint">With reduced motion, drawers fade in and out instead of sliding.</p><p data-slot="hint">The drawer rises from any edge, rests on snap points and follows your finger with the same spring as a system sheet.</p><p data-slot="hint">Snap points take fractions of the screen, pixels, rem, percentages or the content's own size. Points that land within a pixel of each other merge into one.</p><p data-slot="hint">Dragging a list scrolls it until it reaches the top, and then the same gesture moves the drawer, so closing a long sheet never needs two tries.</p><p data-slot="hint">The handle steps through the snap points with a press, the arrow keys, Home and End. Screen readers on phones adjust it like a slider.</p><p data-slot="hint">Below a snap point you choose, the page behind stays usable and undimmed, like a map with a sheet of results.</p><p data-slot="hint">Drawers opened from inside each other stack, and the one beneath steps back while the new one rises.</p><p data-slot="hint">The on-screen keyboard pushes the drawer up, and the focused field scrolls into view inside it, never the page.</p><p data-slot="hint">With reduced motion, drawers fade in and out instead of sliding.</p>
+        </div>
+        <div data-slot="stack">
+          {% embed 'uisdk:drawer-close' only %}
+            {% block content -%}
+              <button data-variant="solid">Got It</button>
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

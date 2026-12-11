@@ -1,0 +1,23 @@
+{% embed 'uisdk:trigger-menu' with { options: {"auto-highlight":false,"loop":false} } only %}
+  {% block content %}
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Task
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:trigger-menu-input' only %}
+          {% block content %}
+          <input placeholder="Type @ to assign someone…" />
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:trigger-menu-content' only %}
+        {% block content %}
+        {{ include('uisdk:trigger-menu-list', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,9 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Message
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

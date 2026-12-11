@@ -1,0 +1,8 @@
+{
+  "name": "drupal-uisdk-pages-export",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "parse5": "8.0.1"
+  }
+}

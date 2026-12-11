@@ -1,0 +1,76 @@
+<div data-slot="stack">
+      {% embed 'uisdk:carousel' with { attributes: create_attribute({"aria-label":"Photos"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:carousel-viewport' only %}
+          {% block content %}
+          {% embed 'uisdk:carousel-content' only %}
+            {% block content %}
+            {% embed 'uisdk:carousel-item' only %}
+              {% block content -%}
+                <div data-slot="tile">Dunes</div>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' only %}
+              {% block content -%}
+                <div data-slot="tile">Forest</div>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' only %}
+              {% block content -%}
+                <div data-slot="tile">Glacier</div>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' only %}
+              {% block content -%}
+                <div data-slot="tile">Canyon</div>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' only %}
+              {% block content -%}
+                <div data-slot="tile">Meadow</div>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' only %}
+              {% block content -%}
+                <div data-slot="tile">Harbor</div>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:carousel' with { options: {"drag-free":true,"slides-per-page":"auto"}, attributes: create_attribute({"aria-label":"Thumbnails"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:carousel-viewport' only %}
+          {% block content %}
+          {% embed 'uisdk:carousel-content' only %}
+            {% block content %}
+            {% embed 'uisdk:carousel-item' with { attributes: create_attribute({"aria-label":"Dunes"}) } only %}
+              {% block content -%}
+                <button type="button" data-page="1" aria-pressed="true">Dunes</button>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' with { attributes: create_attribute({"aria-label":"Forest"}) } only %}
+              {% block content -%}
+                <button type="button" data-page="2" aria-pressed="false">Forest</button>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' with { attributes: create_attribute({"aria-label":"Glacier"}) } only %}
+              {% block content -%}
+                <button type="button" data-page="3" aria-pressed="false">Glacier</button>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' with { attributes: create_attribute({"aria-label":"Canyon"}) } only %}
+              {% block content -%}
+                <button type="button" data-page="4" aria-pressed="false">Canyon</button>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' with { attributes: create_attribute({"aria-label":"Meadow"}) } only %}
+              {% block content -%}
+                <button type="button" data-page="5" aria-pressed="false">Meadow</button>
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:carousel-item' with { attributes: create_attribute({"aria-label":"Harbor"}) } only %}
+              {% block content -%}
+                <button type="button" data-page="6" aria-pressed="false">Harbor</button>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

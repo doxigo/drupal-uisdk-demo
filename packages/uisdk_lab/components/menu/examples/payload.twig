@@ -1,0 +1,40 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button>Open Roadmap.pdf Actions</button>
+      </div>
+      <ul data-slot="list"></ul>
+      {% embed 'uisdk:menu' with { attributes: create_attribute({"id":"file-actions-1"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:menu-content' with { options: {"align":"end"} } only %}
+          {% block content %}
+          {% embed 'uisdk:menu-group' only %}
+            {% block content %}
+            {{ include('uisdk:menu-group-label', {}, with_context = false) }}
+            {% embed 'uisdk:menu-item' with { options: {"value":"open"} } only %}
+              {% block content -%}
+                Open
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:menu-item' with { options: {"value":"rename"} } only %}
+              {% block content -%}
+                Rename
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:menu-item' with { options: {"value":"duplicate"} } only %}
+              {% block content -%}
+                Duplicate
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {{ include('uisdk:menu-separator', {}, with_context = false) }}
+          {% embed 'uisdk:menu-item' with { options: {"value":"delete"} } only %}
+            {% block content -%}
+              Delete
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

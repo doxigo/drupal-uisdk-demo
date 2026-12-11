@@ -1,0 +1,32 @@
+<div data-slot="stack">
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Date (en-GB)
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:date-input', { options: {"locale":"en-GB","default-value":"2026-11-02"} }, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Datum (de-DE)
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:date-input', { options: {"locale":"de-DE","default-value":"2026-11-02"} }, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            日付 (ja-JP)
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:date-input', { options: {"locale":"ja-JP","default-value":"2026-11-02"} }, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+    </div>

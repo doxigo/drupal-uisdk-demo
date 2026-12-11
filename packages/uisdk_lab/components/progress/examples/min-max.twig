@@ -1,0 +1,15 @@
+{% embed 'uisdk:progress' with { options: {"value":3,"min":1,"max":5} } only %}
+  {% block content %}
+      {% embed 'uisdk:progress-label' only %}
+        {% block content -%}
+          Account setup, step 3 of 5
+        {%- endblock %}
+      {% endembed %}
+      {{ include('uisdk:progress-value', {}, with_context = false) }}
+      {% embed 'uisdk:progress-track' only %}
+        {% block content %}
+        {{ include('uisdk:progress-indicator', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

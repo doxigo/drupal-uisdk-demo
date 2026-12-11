@@ -1,0 +1,216 @@
+{% embed 'uisdk:combobox' only %}
+  {% block content %}
+      <div data-slot="stack">
+        {% embed 'uisdk:combobox-label' only %}
+          {% block content -%}
+            Timezone
+          {%- endblock %}
+        {% endembed %}
+        <div data-slot="row">
+          {% embed 'uisdk:combobox-input' only %}
+            {% block content %}
+            <input placeholder="Search cities…" />
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:combobox-trigger' only %}
+            {% block content %}
+            <button aria-label="Show timezones"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+            {% endblock %}
+          {% endembed %}
+        </div>
+      </div>
+      {% embed 'uisdk:combobox-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        {% embed 'uisdk:combobox-empty' only %}
+          {% block content -%}
+            No cities found.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:combobox-list' only %}
+          {% block content %}
+          
+                
+                {% embed 'uisdk:combobox-group' only %}
+                  {% block content %}
+                  {% embed 'uisdk:combobox-group-label' only %}
+                    {% block content -%}
+                      Americas
+                    {%- endblock %}
+                  {% endembed %}
+                  
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"America/New_York","label":"New York"} } only %}
+                          {% block content %}
+                          New York
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"America/Chicago","label":"Chicago"} } only %}
+                          {% block content %}
+                          Chicago
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"America/Denver","label":"Denver"} } only %}
+                          {% block content %}
+                          Denver
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"America/Los_Angeles","label":"Los Angeles"} } only %}
+                          {% block content %}
+                          Los Angeles
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"America/Sao_Paulo","label":"São Paulo"} } only %}
+                          {% block content %}
+                          São Paulo
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                  {% endblock %}
+                {% endembed %}
+              
+                {{ include('uisdk:combobox-separator', {}, with_context = false) }}
+                {% embed 'uisdk:combobox-group' only %}
+                  {% block content %}
+                  {% embed 'uisdk:combobox-group-label' only %}
+                    {% block content -%}
+                      Europe
+                    {%- endblock %}
+                  {% endembed %}
+                  
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"Europe/London","label":"London"} } only %}
+                          {% block content %}
+                          London
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"Europe/Paris","label":"Paris"} } only %}
+                          {% block content %}
+                          Paris
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"Europe/Berlin","label":"Berlin"} } only %}
+                          {% block content %}
+                          Berlin
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"Europe/Madrid","label":"Madrid"} } only %}
+                          {% block content %}
+                          Madrid
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                  {% endblock %}
+                {% endembed %}
+              
+                {{ include('uisdk:combobox-separator', {}, with_context = false) }}
+                {% embed 'uisdk:combobox-group' only %}
+                  {% block content %}
+                  {% embed 'uisdk:combobox-group-label' only %}
+                    {% block content -%}
+                      Asia & Pacific
+                    {%- endblock %}
+                  {% endembed %}
+                  
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"Asia/Tokyo","label":"Tokyo"} } only %}
+                          {% block content %}
+                          Tokyo
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"Asia/Singapore","label":"Singapore"} } only %}
+                          {% block content %}
+                          Singapore
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"Asia/Kolkata","label":"Kolkata"} } only %}
+                          {% block content %}
+                          Kolkata
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"Australia/Sydney","label":"Sydney"} } only %}
+                          {% block content %}
+                          Sydney
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                  {% endblock %}
+                {% endembed %}
+              
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

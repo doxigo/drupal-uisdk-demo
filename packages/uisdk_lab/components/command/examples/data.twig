@@ -1,0 +1,33 @@
+<div data-slot="stack">
+      {% embed 'uisdk:command' only %}
+        {% block content %}
+        {% embed 'uisdk:command-input' only %}
+          {% block content %}
+          <input aria-label="Search commands" placeholder="Type a command…" />
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:command-empty' only %}
+          {% block content -%}
+            No results found.
+          {%- endblock %}
+        {% endembed %}
+        <template>
+          {% embed 'uisdk:command-list' only %}
+            {% block content %}
+            {% embed 'uisdk:command-group' only %}
+              {% block content %}
+              {{ include('uisdk:command-group-label', {}, with_context = false) }}
+              {% embed 'uisdk:command-item' only %}
+                {% block content %}
+                {{ include('uisdk:command-shortcut', {}, with_context = false) }}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {{ include('uisdk:command-separator', {}, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+        </template>
+        {% endblock %}
+      {% endembed %}
+    </div>

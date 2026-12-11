@@ -1,0 +1,14 @@
+{% embed 'uisdk:progress' only %}
+  {% block content %}
+      {% embed 'uisdk:progress-label' only %}
+        {% block content -%}
+          Connecting to server
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:progress-track' only %}
+        {% block content %}
+        {{ include('uisdk:progress-indicator', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

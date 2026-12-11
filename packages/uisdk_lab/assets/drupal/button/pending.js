@@ -1,0 +1,1 @@
+var e=n=>new Promise(t=>setTimeout(t,n));function i(n){n.hasChildNodes()||(n.innerHTML='<ui-button pending-announcement="Saving"><button>Save</button></ui-button>'),n.querySelector("ui-button").addEventListener("action",t=>t.detail.waitUntil(e(1500)))}export{i as mount};

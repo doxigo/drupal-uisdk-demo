@@ -1,0 +1,172 @@
+{% embed 'uisdk:tree' with { options: {"hidden-until-found":true}, attributes: create_attribute({"aria-label":"Solar system"}) } only %}
+  {% block content %}
+      
+      {% embed 'uisdk:tree-item' with { options: {"value":"planets"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          {% embed 'uisdk:tree-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          Planets
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tree-group' only %}
+          {% block content %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"mercury"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          Mercury
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"venus"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          Venus
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"earth"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          {% embed 'uisdk:tree-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          Earth
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tree-group' only %}
+          {% block content %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"moon"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          The Moon
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"mars"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          {% embed 'uisdk:tree-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          Mars
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tree-group' only %}
+          {% block content %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"phobos"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          Phobos
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"deimos"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          Deimos
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"dwarf-planets"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          {% embed 'uisdk:tree-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          Dwarf planets
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tree-group' only %}
+          {% block content %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"ceres"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          Ceres
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"pluto"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          {% embed 'uisdk:tree-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          Pluto
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tree-group' only %}
+          {% block content %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"charon"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          Charon
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

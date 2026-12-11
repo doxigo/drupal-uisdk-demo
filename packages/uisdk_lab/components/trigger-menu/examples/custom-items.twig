@@ -1,0 +1,77 @@
+{% embed 'uisdk:trigger-menu' only %}
+  {% block content %}
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Message
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:trigger-menu-input' only %}
+          {% block content %}
+          <textarea placeholder="Type @ and a first name…"></textarea>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:trigger-menu-content' only %}
+        {% block content %}
+        {% embed 'uisdk:trigger-menu-list' only %}
+          {% block content %}
+          {% embed 'uisdk:trigger-menu-group' only %}
+            {% block content %}
+            {% embed 'uisdk:trigger-menu-group-label' only %}
+              {% block content -%}
+                People
+              {%- endblock %}
+            {% endembed %}
+            
+                  {% embed 'uisdk:trigger-menu-item' with { options: {"value":"hollis","label":"Hollis Grant"} } only %}
+                    {% block content %}
+                    Hollis Grant
+                    <span data-slot="hint">@hollis</span>
+                    {% endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:trigger-menu-item' with { options: {"value":"ines","label":"Inès Moreau"} } only %}
+                    {% block content %}
+                    Inès Moreau
+                    <span data-slot="hint">@ines</span>
+                    {% endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:trigger-menu-item' with { options: {"value":"kofi","label":"Kofi Mensah"} } only %}
+                    {% block content %}
+                    Kofi Mensah
+                    <span data-slot="hint">@kofi</span>
+                    {% endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:trigger-menu-item' with { options: {"value":"wren","label":"Wren Takahashi"} } only %}
+                    {% block content %}
+                    Wren Takahashi
+                    <span data-slot="hint">@wren</span>
+                    {% endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:trigger-menu-item' with { options: {"value":"tomasz","label":"Tomasz Wójcik","disabled":true} } only %}
+                    {% block content %}
+                    Tomasz Wójcik
+                    <span data-slot="hint">Deactivated</span>
+                    {% endblock %}
+                  {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {{ include('uisdk:trigger-menu-separator', {}, with_context = false) }}
+          {% embed 'uisdk:trigger-menu-item' with { options: {"value":"here","label":"here","keywords":"everyone,channel"} } only %}
+            {% block content %}
+            {% embed 'uisdk:trigger-menu-item-icon' only %}
+              {% block content %}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg>
+              {% endblock %}
+            {% endembed %}
+            Notify everyone here
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

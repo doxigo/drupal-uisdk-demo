@@ -1,0 +1,145 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        {% embed 'uisdk:select' with { options: {"default-value":"fuzzy"} } only %}
+          {% block content %}
+          {% embed 'uisdk:select-label' only %}
+            {% block content -%}
+              Filter
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select-trigger' only %}
+            {% block content %}
+            <button>
+              {{ include('uisdk:select-value', {}, with_context = false) }}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select-content' with { attributes: create_attribute({"hidden":""}) } only %}
+            {% block content %}
+            
+                  {% embed 'uisdk:select-item' with { options: {"value":"fuzzy"} } only %}
+                    {% block content %}
+                    Fuzzy
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-item' with { options: {"value":"contains"} } only %}
+                    {% block content %}
+                    Contains
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-item' with { options: {"value":"startsWith"} } only %}
+                    {% block content %}
+                    Starts with
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-item' with { options: {"value":"words"} } only %}
+                    {% block content %}
+                    Words
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </div>
+      {% embed 'uisdk:command' only %}
+        {% block content %}
+        {% embed 'uisdk:command-input' only %}
+          {% block content %}
+          <input aria-label="Search commands" placeholder="Try “nf”, “zo in” or “smiley”" />
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:command-empty' only %}
+          {% block content -%}
+            No results found.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:command-list' only %}
+          {% block content %}
+          {% embed 'uisdk:command-item' with { options: {"value":"Home"} } only %}
+            {% block content -%}
+              Home
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"Inbox","keywords":"mail,messages"} } only %}
+            {% block content -%}
+              Inbox
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"Documents"} } only %}
+            {% block content -%}
+              Documents
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"Downloads"} } only %}
+            {% block content -%}
+              Downloads
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"New file"} } only %}
+            {% block content -%}
+              New file
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"New folder"} } only %}
+            {% block content -%}
+              New folder
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"Copy"} } only %}
+            {% block content -%}
+              Copy
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"Paste"} } only %}
+            {% block content -%}
+              Paste
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"Delete","keywords":"remove,trash"} } only %}
+            {% block content -%}
+              Delete
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"Zoom in"} } only %}
+            {% block content -%}
+              Zoom in
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"Zoom out"} } only %}
+            {% block content -%}
+              Zoom out
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"Search emoji","keywords":"smiley,face"} } only %}
+            {% block content -%}
+              Search emoji
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"Keyboard shortcuts","keywords":"hotkeys"} } only %}
+            {% block content -%}
+              Keyboard shortcuts
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"Settings","keywords":"preferences"} } only %}
+            {% block content -%}
+              Settings
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

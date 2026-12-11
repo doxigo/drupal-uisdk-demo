@@ -1,0 +1,19 @@
+<form data-slot="stack">
+      {% embed 'uisdk:field' with { options: {"name":"message"} } only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Message
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:textarea' only %}
+          {% block content %}
+          <textarea required placeholder="Write a reply to Hollis Grant…"></textarea>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <div data-slot="row">
+        <button type="submit" data-variant="solid">Send Message</button>
+      </div>
+    </form>

@@ -1,0 +1,25 @@
+<div>
+      <div data-slot="controls">
+        <button type="button">Show Month</button>
+      </div>
+      {% embed 'uisdk:segmented-control' with { options: {"default-value":"week"}, attributes: create_attribute({"aria-label":"Range"}) } only %}
+        {% block content %}
+        {{ include('uisdk:segmented-control-indicator', {}, with_context = false) }}
+        {% embed 'uisdk:segmented-control-item' with { options: {"value":"day"} } only %}
+          {% block content -%}
+            Day
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:segmented-control-item' with { options: {"value":"week"} } only %}
+          {% block content -%}
+            Week
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:segmented-control-item' with { options: {"value":"month"} } only %}
+          {% block content -%}
+            Month
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

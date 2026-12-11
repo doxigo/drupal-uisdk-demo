@@ -1,0 +1,43 @@
+{% embed 'uisdk:pagination' with { options: {"page-count":10}, attributes: create_attribute({"aria-label":"Pagination"}) } only %}
+  {% block content %}
+      {% embed 'uisdk:pagination-list' only %}
+        {% block content %}
+        {% embed 'uisdk:pagination-item' only %}
+          {% block content %}
+          {% embed 'uisdk:pagination-previous' only %}
+            {% block content %}
+            <button aria-label="Previous page">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+              <span aria-hidden="true"></span>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        <template>
+          {% embed 'uisdk:pagination-item' only %}
+            {% block content %}
+            {% embed 'uisdk:pagination-link' only %}
+              {% block content %}
+              <button></button>
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+        </template>
+        {% embed 'uisdk:pagination-item' only %}
+          {% block content %}
+          {% embed 'uisdk:pagination-next' only %}
+            {% block content %}
+            <button aria-label="Next page">
+              <span aria-hidden="true"></span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

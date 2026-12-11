@@ -1,0 +1,96 @@
+{% embed 'uisdk:menu' only %}
+  {% block content %}
+      {% embed 'uisdk:menu-trigger' only %}
+        {% block content %}
+        <button>Edit</button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:menu-content' only %}
+        {% block content %}
+        {% embed 'uisdk:menu-item' with { options: {"value":"undo","shortcut":"mod+z"} } only %}
+          {% block content -%}
+            Undo
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:menu-item' with { options: {"value":"redo","shortcut":"mod+shift+z"} } only %}
+          {% block content -%}
+            Redo
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:menu-separator', {}, with_context = false) }}
+        {% embed 'uisdk:menu-sub' only %}
+          {% block content %}
+          {% embed 'uisdk:menu-sub-trigger' only %}
+            {% block content %}
+            Find
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:menu-sub-content' only %}
+            {% block content %}
+            {% embed 'uisdk:menu-item' with { options: {"value":"find","shortcut":"mod+f"} } only %}
+              {% block content -%}
+                Find…
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:menu-item' with { options: {"value":"find-next","shortcut":"mod+g"} } only %}
+              {% block content -%}
+                Find next
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:menu-item' with { options: {"value":"find-previous","shortcut":"mod+shift+g"} } only %}
+              {% block content -%}
+                Find previous
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:menu-sub' only %}
+          {% block content %}
+          {% embed 'uisdk:menu-sub-trigger' only %}
+            {% block content %}
+            Transform
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:menu-sub-content' only %}
+            {% block content %}
+            {% embed 'uisdk:menu-sub' only %}
+              {% block content %}
+              {% embed 'uisdk:menu-sub-trigger' only %}
+                {% block content %}
+                Case
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:menu-sub-content' only %}
+                {% block content %}
+                {% embed 'uisdk:menu-item' with { options: {"value":"uppercase"} } only %}
+                  {% block content -%}
+                    Uppercase
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:menu-item' with { options: {"value":"lowercase"} } only %}
+                  {% block content -%}
+                    Lowercase
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:menu-item' with { options: {"value":"trim"} } only %}
+              {% block content -%}
+                Trim whitespace
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

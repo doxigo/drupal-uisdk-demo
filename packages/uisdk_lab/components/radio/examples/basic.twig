@@ -1,0 +1,41 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Shipping speed
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:radio-group' with { options: {"default-value":"standard"} } only %}
+        {% block content %}
+        
+              <label data-slot="label">
+                {% embed 'uisdk:radio' with { options: {"value":"standard"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+                Standard
+              </label>
+            
+              <label data-slot="label">
+                {% embed 'uisdk:radio' with { options: {"value":"express"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+                Express
+              </label>
+            
+              <label data-slot="label">
+                {% embed 'uisdk:radio' with { options: {"value":"overnight"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+                Overnight
+              </label>
+            
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,13 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button type="button">Toggle</button>
+      </div>
+      <label data-slot="label">
+        Wi-Fi
+        {% embed 'uisdk:switch' with { options: {"default-checked":true} } only %}
+          {% block content %}
+          {{ include('uisdk:switch-thumb', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+      </label>
+    </div>

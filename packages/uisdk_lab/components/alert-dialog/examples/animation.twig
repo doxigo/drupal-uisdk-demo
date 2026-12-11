@@ -1,0 +1,38 @@
+{% embed 'uisdk:alert-dialog' only %}
+  {% block content %}
+      {% embed 'uisdk:alert-dialog-trigger' only %}
+        {% block content %}
+        <button>Leave Workspace</button>
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:alert-dialog-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+      {% embed 'uisdk:alert-dialog-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        <div data-slot="stack">
+          {% embed 'uisdk:alert-dialog-title' only %}
+            {% block content -%}
+              Leave this workspace?
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:alert-dialog-description' only %}
+            {% block content %}
+            You'll lose access to its projects until someone invites you again.
+            {% endblock %}
+          {% endembed %}
+        </div>
+        <div data-slot="row">
+          {% embed 'uisdk:alert-dialog-close' only %}
+            {% block content %}
+            <button>Cancel</button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:alert-dialog-close' with { options: {"value":"confirm"} } only %}
+            {% block content %}
+            <button data-variant="solid">Leave</button>
+            {% endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,86 @@
+{% embed 'uisdk:drawer' only %}
+  {% block content %}
+      <div>
+        {% embed 'uisdk:drawer-outlet' only %}
+          {% block content %}
+          <div data-slot="row">
+            <span>Inbox</span>
+            {% embed 'uisdk:drawer-trigger' only %}
+              {% block content -%}
+                <button data-variant="solid">Compose</button>
+              {%- endblock %}
+            {% endembed %}
+          </div>
+          <ul data-slot="list">
+            <li>
+                  <div>Inès</div>
+                  <div data-slot="hint">The proofs are back from the printer.</div>
+                </li><li>
+                  <div>Kofi</div>
+                  <div data-slot="hint">Lunch on Thursday?</div>
+                </li><li>
+                  <div>Wren</div>
+                  <div data-slot="hint">Pushed the fix for the release build.</div>
+                </li><li>
+                  <div>Tomasz</div>
+                  <div data-slot="hint">Can you review the launch checklist?</div>
+                </li>
+          </ul>
+          {% endblock %}
+        {% endembed %}
+      </div>
+      {{ include('uisdk:drawer-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+      {% embed 'uisdk:drawer-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        <div data-slot="grip" aria-hidden="true"></div>
+        <div data-slot="stack">
+          {% embed 'uisdk:drawer-title' only %}
+            {% block content -%}
+              New message
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:drawer-description' only %}
+            {% block content -%}
+              Write a quick note to the team.
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        {% embed 'uisdk:field' only %}
+          {% block content %}
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              To
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:input' only %}
+            {% block content %}
+            <input value="Design team" />
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field' only %}
+          {% block content %}
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Message
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:textarea' only %}
+            {% block content %}
+            <textarea placeholder="What's new?"></textarea>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        <div data-slot="stack">
+          {% embed 'uisdk:drawer-close' with { options: {"value":"send"} } only %}
+            {% block content -%}
+              <button data-variant="solid">Send</button>
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

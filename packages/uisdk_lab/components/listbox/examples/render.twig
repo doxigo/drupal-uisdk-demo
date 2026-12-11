@@ -1,0 +1,40 @@
+{% embed 'uisdk:listbox' with { options: {"default-value":"next","activation":"manual"}, attributes: create_attribute({"aria-label":"Framework docs"}) } only %}
+  {% block content %}
+      
+            {% embed 'uisdk:listbox-item' with { options: {"value":"next","label":"Next.js","as-child":true} } only %}
+              {% block content %}
+              <a href="#next">
+                <span>Next.js</span>
+              </a>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:listbox-item' with { options: {"value":"remix","label":"Remix","as-child":true} } only %}
+              {% block content %}
+              <a href="#remix">
+                <span>Remix</span>
+              </a>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:listbox-item' with { options: {"value":"astro","label":"Astro","as-child":true} } only %}
+              {% block content %}
+              <a href="#astro">
+                <span>Astro</span>
+              </a>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:listbox-item' with { options: {"value":"nuxt","label":"Nuxt","as-child":true} } only %}
+              {% block content %}
+              <a href="#nuxt">
+                <span>Nuxt</span>
+              </a>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:listbox-item' with { options: {"value":"sveltekit","label":"SvelteKit","as-child":true} } only %}
+              {% block content %}
+              <a href="#sveltekit">
+                <span>SvelteKit</span>
+              </a>
+              {% endblock %}
+            {% endembed %}
+      {% endblock %}
+{% endembed %}

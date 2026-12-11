@@ -1,0 +1,17 @@
+{% embed 'uisdk:resizable' with { options: {"step":5,"large-step":25} } only %}
+  {% block content %}
+      {% embed 'uisdk:resizable-panel' with { options: {"default-size":50,"min-size":20} } only %}
+        {% block content %}
+        <h3>Original</h3>
+        <span data-slot="hint">v1.2.0</span>
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:resizable-handle', { attributes: create_attribute({"aria-label":"Resize original"}) }, with_context = false) }}
+      {% embed 'uisdk:resizable-panel' with { options: {"default-size":50,"min-size":20} } only %}
+        {% block content %}
+        <h3>Changes</h3>
+        <span data-slot="hint">v1.3.0</span>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

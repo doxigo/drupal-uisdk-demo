@@ -1,0 +1,29 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Accordion"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        value: {"type":"string"}
+        default-value: {"type":"string"}
+        multiple: {"type":"boolean"}
+        collapsible: {"type":"boolean"}
+        disabled: {"type":"boolean"}
+        keep-mounted: {"type":"boolean"}
+        hidden-until-found: {"type":"boolean"}
+        debug: {"type":"boolean"}
+    open_item: { type: string, title: Initially open item }
+    multiple: { type: boolean, title: Allow several open panels }
+slots:
+  content:
+    title: Content
+  items:
+    title: Accordion items
+libraryOverrides:
+  dependencies:
+    - uisdk/accordion

@@ -1,0 +1,19 @@
+{% embed 'uisdk:progress' with { options: {"value":3,"max":12} } only %}
+  {% block content %}
+      {% embed 'uisdk:progress-label' only %}
+        {% block content -%}
+          Copying files
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:progress-value' only %}
+        {% block content -%}
+          3 of 12
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:progress-track' only %}
+        {% block content %}
+        {{ include('uisdk:progress-indicator', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

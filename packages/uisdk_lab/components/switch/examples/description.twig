@@ -1,0 +1,21 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      <div data-slot="stack">
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Weekly digest
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field-description' only %}
+          {% block content -%}
+            A summary of your week, every Monday.
+          {%- endblock %}
+        {% endembed %}
+      </div>
+      {% embed 'uisdk:switch' only %}
+        {% block content %}
+        {{ include('uisdk:switch-thumb', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,32 @@
+{% embed 'uisdk:resizable' with { options: {"default-layout":"25,35,40"} } only %}
+  {% block content %}
+      {% embed 'uisdk:resizable-panel' with { options: {"min-size":15} } only %}
+        {% block content %}
+        <h3>Mail</h3>
+        <ul>
+          <li>Inbox</li>
+          <li>Drafts</li>
+          <li>Sent</li>
+        </ul>
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:resizable-handle', { attributes: create_attribute({"aria-label":"Resize folders"}) }, with_context = false) }}
+      {% embed 'uisdk:resizable-panel' with { options: {"min-size":15} } only %}
+        {% block content %}
+        <h3>Inbox</h3>
+        <ul>
+          <li>Hollis Grant</li>
+          <li>Inès Moreau</li>
+          <li>Kofi Mensah</li>
+        </ul>
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:resizable-handle', { attributes: create_attribute({"aria-label":"Resize inbox"}) }, with_context = false) }}
+      {% embed 'uisdk:resizable-panel' with { options: {"min-size":15} } only %}
+        {% block content %}
+        <h3>Quarterly report</h3>
+        <span data-slot="hint">From Hollis Grant</span>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,5 @@
+info:
+  core_version_requirement: ^11.5
+ignore:
+  - '/*.starterkit.yml'
+  - '/node_modules/**'

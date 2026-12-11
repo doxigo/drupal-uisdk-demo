@@ -1,0 +1,50 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Plan
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:radio-group' with { options: {"default-value":"hobby"} } only %}
+        {% block content %}
+        
+              <label data-slot="card">
+                <span data-slot="stack">
+                  <span>Hobby</span>
+                  <span data-slot="hint">Free for personal projects.</span>
+                </span>
+                {% embed 'uisdk:radio' with { options: {"value":"hobby"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+              </label>
+            
+              <label data-slot="card">
+                <span data-slot="stack">
+                  <span>Pro</span>
+                  <span data-slot="hint">$20 per month for growing teams.</span>
+                </span>
+                {% embed 'uisdk:radio' with { options: {"value":"pro"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+              </label>
+            
+              <label data-slot="card">
+                <span data-slot="stack">
+                  <span>Enterprise</span>
+                  <span data-slot="hint">Custom pricing and support.</span>
+                </span>
+                {% embed 'uisdk:radio' with { options: {"value":"enterprise"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+              </label>
+            
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

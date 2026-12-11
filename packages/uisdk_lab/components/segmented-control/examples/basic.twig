@@ -1,0 +1,29 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          View
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:segmented-control' with { options: {"default-value":"list"} } only %}
+        {% block content %}
+        {{ include('uisdk:segmented-control-indicator', {}, with_context = false) }}
+        {% embed 'uisdk:segmented-control-item' with { options: {"value":"list"} } only %}
+          {% block content -%}
+            List
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:segmented-control-item' with { options: {"value":"grid"} } only %}
+          {% block content -%}
+            Grid
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:segmented-control-item' with { options: {"value":"board"} } only %}
+          {% block content -%}
+            Board
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

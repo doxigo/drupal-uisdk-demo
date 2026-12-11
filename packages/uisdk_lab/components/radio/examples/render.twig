@@ -1,0 +1,45 @@
+{% set instance_id = 'uisdk-radio-render'|clean_unique_id %}
+{% embed 'uisdk:field' with { instance_id: instance_id } only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Notify me about
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:radio-group' with { options: {"default-value":"mentions"}, instance_id: instance_id } only %}
+        {% block content %}
+        
+              {% embed 'uisdk:radio' with { options: {"value":"all"}, attributes: create_attribute({"aria-labelledby":instance_id ~ "-all-label","aria-describedby":instance_id ~ "-all-description"}), instance_id: instance_id } only %}
+                {% block content %}
+                <span data-slot="stack">
+                  <span id="{{ instance_id }}-all-label">Everything</span>
+                  <span data-slot="hint" id="{{ instance_id }}-all-description">Every message and update.</span>
+                </span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                {% endblock %}
+              {% endembed %}
+            
+              {% embed 'uisdk:radio' with { options: {"value":"mentions"}, attributes: create_attribute({"aria-labelledby":instance_id ~ "-mentions-label","aria-describedby":instance_id ~ "-mentions-description"}), instance_id: instance_id } only %}
+                {% block content %}
+                <span data-slot="stack">
+                  <span id="{{ instance_id }}-mentions-label">Mentions</span>
+                  <span data-slot="hint" id="{{ instance_id }}-mentions-description">Only when someone mentions you.</span>
+                </span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                {% endblock %}
+              {% endembed %}
+            
+              {% embed 'uisdk:radio' with { options: {"value":"none"}, attributes: create_attribute({"aria-labelledby":instance_id ~ "-none-label","aria-describedby":instance_id ~ "-none-description"}), instance_id: instance_id } only %}
+                {% block content %}
+                <span data-slot="stack">
+                  <span id="{{ instance_id }}-none-label">Nothing</span>
+                  <span data-slot="hint" id="{{ instance_id }}-none-description">Turn notifications off.</span>
+                </span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                {% endblock %}
+              {% endembed %}
+            
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

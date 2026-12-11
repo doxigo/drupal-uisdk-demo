@@ -1,0 +1,113 @@
+{% embed 'uisdk:combobox' only %}
+  {% block content %}
+      <div data-slot="stack">
+        {% embed 'uisdk:combobox-label' only %}
+          {% block content -%}
+            Status
+          {%- endblock %}
+        {% endembed %}
+        <div id="combobox-icons-field" data-slot="row">
+          {{ include('uisdk:combobox-value-icon', {}, with_context = false) }}
+          {% embed 'uisdk:combobox-input' only %}
+            {% block content %}
+            <input placeholder="Select a status" />
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:combobox-trigger' only %}
+            {% block content %}
+            <button aria-label="Show statuses"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+            {% endblock %}
+          {% endembed %}
+        </div>
+      </div>
+      {% embed 'uisdk:combobox-content' with { options: {"anchor":"#combobox-icons-field"}, attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        {% embed 'uisdk:combobox-empty' only %}
+          {% block content -%}
+            No statuses found.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:combobox-list' only %}
+          {% block content %}
+          {% embed 'uisdk:combobox-item' with { options: {"value":"backlog","label":"Backlog"} } only %}
+            {% block content %}
+            {% embed 'uisdk:combobox-item-icon' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle></svg>
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:combobox-item-text' only %}
+              {% block content -%}
+                Backlog
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:combobox-item-indicator' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:combobox-item' with { options: {"value":"in-progress","label":"In progress"} } only %}
+            {% block content %}
+            {% embed 'uisdk:combobox-item-icon' with { options: {"mirror":true} } only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:combobox-item-text' only %}
+              {% block content -%}
+                In progress
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:combobox-item-indicator' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:combobox-item' with { options: {"value":"done","label":"Done"} } only %}
+            {% block content %}
+            {% embed 'uisdk:combobox-item-icon' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m16 9-5.5 5.5L8 12"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:combobox-item-text' only %}
+              {% block content -%}
+                Done
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:combobox-item-indicator' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:combobox-item' with { options: {"value":"canceled","label":"Canceled"} } only %}
+            {% block content %}
+            {% embed 'uisdk:combobox-item-icon' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6"></path><path d="m9 9 6 6"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:combobox-item-text' only %}
+              {% block content -%}
+                Canceled
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:combobox-item-indicator' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

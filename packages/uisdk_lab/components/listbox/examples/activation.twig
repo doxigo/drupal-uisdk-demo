@@ -1,0 +1,65 @@
+{% embed 'uisdk:listbox' with { options: {"multiple":true,"activation":"automatic","default-value":"readme"}, attributes: create_attribute({"aria-label":"Files"}) } only %}
+  {% block content %}
+      
+            {% embed 'uisdk:listbox-item' with { options: {"value":"readme"} } only %}
+              {% block content %}
+              {% embed 'uisdk:listbox-item-icon' only %}
+                {% block content -%}
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path></svg>
+                {%- endblock %}
+              {% endembed %}
+              README.md
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:listbox-item' with { options: {"value":"package"} } only %}
+              {% block content %}
+              {% embed 'uisdk:listbox-item-icon' only %}
+                {% block content -%}
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path></svg>
+                {%- endblock %}
+              {% endembed %}
+              package.json
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:listbox-item' with { options: {"value":"tsconfig"} } only %}
+              {% block content %}
+              {% embed 'uisdk:listbox-item-icon' only %}
+                {% block content -%}
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path></svg>
+                {%- endblock %}
+              {% endembed %}
+              tsconfig.json
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:listbox-item' with { options: {"value":"index"} } only %}
+              {% block content %}
+              {% embed 'uisdk:listbox-item-icon' only %}
+                {% block content -%}
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path></svg>
+                {%- endblock %}
+              {% endembed %}
+              index.ts
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:listbox-item' with { options: {"value":"styles"} } only %}
+              {% block content %}
+              {% embed 'uisdk:listbox-item-icon' only %}
+                {% block content -%}
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path></svg>
+                {%- endblock %}
+              {% endembed %}
+              styles.css
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:listbox-item' with { options: {"value":"logo"} } only %}
+              {% block content %}
+              {% embed 'uisdk:listbox-item-icon' only %}
+                {% block content -%}
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path></svg>
+                {%- endblock %}
+              {% endembed %}
+              logo.svg
+              {% endblock %}
+            {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,23 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button type="button" data-action="attach">Attach File</button>
+        <button type="button" data-action="path">Show Path</button>
+        <button type="button" data-action="remove">Remove First</button>
+        <button type="button" data-action="undo">Undo</button>
+        <button type="button" data-action="clear">Clear</button>
+      </div>
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Prompt
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:token-input' with { options: {"value":"Compare [@routes.ts](file:src/routes.ts) with "} } only %}
+          {% block content %}
+          {{ include('uisdk:token-input-editor', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

@@ -1,0 +1,29 @@
+{% embed 'uisdk:toolbar' with { options: {"loop":false}, attributes: create_attribute({"aria-label":"Pages"}) } only %}
+  {% block content %}
+      
+            {% embed 'uisdk:toolbar-button' only %}
+              {% block content %}
+              <button>First</button>
+              {% endblock %}
+            {% endembed %}
+          
+            {% embed 'uisdk:toolbar-button' only %}
+              {% block content %}
+              <button>Previous</button>
+              {% endblock %}
+            {% endembed %}
+          
+            {% embed 'uisdk:toolbar-button' only %}
+              {% block content %}
+              <button>Next</button>
+              {% endblock %}
+            {% endembed %}
+          
+            {% embed 'uisdk:toolbar-button' only %}
+              {% block content %}
+              <button>Last</button>
+              {% endblock %}
+            {% endembed %}
+          
+      {% endblock %}
+{% endembed %}

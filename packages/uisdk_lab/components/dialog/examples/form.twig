@@ -1,0 +1,46 @@
+{% embed 'uisdk:dialog' only %}
+  {% block content %}
+      {% embed 'uisdk:dialog-trigger' only %}
+        {% block content %}
+        <button>New Article</button>
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:dialog-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+      {% embed 'uisdk:dialog-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        <div data-slot="stack">
+          {% embed 'uisdk:dialog-title' only %}
+            {% block content -%}
+              New article
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:dialog-description' only %}
+            {% block content -%}
+              Save it as a draft or publish it now.
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        <form data-slot="stack" method="dialog">
+          {% embed 'uisdk:field' only %}
+            {% block content %}
+            {% embed 'uisdk:field-label' only %}
+              {% block content -%}
+                Title
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:input' only %}
+              {% block content %}
+              <input required value="Shipping updates for spring" />
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          <div data-slot="row">
+            <button type="submit" value="draft">Save Draft</button>
+            <button data-variant="solid" type="submit" value="published">Publish</button>
+          </div>
+        </form>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

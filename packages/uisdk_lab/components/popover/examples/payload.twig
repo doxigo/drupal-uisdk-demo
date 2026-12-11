@@ -1,0 +1,38 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button type="button">Edit Newest Member</button>
+      </div>
+      <ul data-slot="list"></ul>
+      {% embed 'uisdk:popover' with { attributes: create_attribute({"id":"member-editor-1"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:popover-content' with { options: {"align":"end","side-offset":8} } only %}
+          {% block content %}
+          {{ include('uisdk:popover-title', {}, with_context = false) }}
+          {% embed 'uisdk:popover-description' only %}
+            {% block content -%}
+              Roles decide what they can change.
+            {%- endblock %}
+          {% endembed %}
+          <form data-slot="stack" method="dialog">
+            {% embed 'uisdk:field' only %}
+              {% block content %}
+              {% embed 'uisdk:field-label' only %}
+                {% block content -%}
+                  Role
+                {%- endblock %}
+              {% endembed %}
+              <select name="role">
+                <option>Admin</option><option>Editor</option><option>Viewer</option>
+              </select>
+              {% endblock %}
+            {% endembed %}
+            <div data-slot="row">
+              <button type="submit" value="cancel" formnovalidate>Cancel</button>
+              <button type="submit" value="save" data-variant="solid">Save</button>
+            </div>
+          </form>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

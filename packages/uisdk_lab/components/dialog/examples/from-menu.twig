@@ -1,0 +1,72 @@
+{% embed 'uisdk:menu' only %}
+  {% block content %}
+      {% embed 'uisdk:menu-trigger' only %}
+        {% block content %}
+        <button aria-label="File actions"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></svg></button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:menu-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        {% embed 'uisdk:menu-item' with { options: {"value":"rename"} } only %}
+          {% block content %}
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path><path d="m15 5 4 4"></path></svg>
+          Rename…
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:menu-item' with { options: {"value":"duplicate"} } only %}
+          {% block content %}
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>
+          Duplicate
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}
+    {% embed 'uisdk:dialog' only %}
+      {% block content %}
+      {{ include('uisdk:dialog-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+      {% embed 'uisdk:dialog-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        <div data-slot="stack">
+          {% embed 'uisdk:dialog-title' only %}
+            {% block content -%}
+              Rename file
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:dialog-description' only %}
+            {% block content -%}
+              Names must be unique in a folder.
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        {% embed 'uisdk:field' only %}
+          {% block content %}
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Name
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:input' only %}
+            {% block content %}
+            <input value="report.pdf" />
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        <div data-slot="row">
+          {% embed 'uisdk:dialog-close' only %}
+            {% block content %}
+            <button>Cancel</button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:dialog-close' with { options: {"value":"rename"} } only %}
+            {% block content %}
+            <button data-variant="solid">Rename</button>
+            {% endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+    {% endembed %}

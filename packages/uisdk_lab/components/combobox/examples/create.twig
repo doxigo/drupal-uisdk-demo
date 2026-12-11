@@ -1,0 +1,128 @@
+{% embed 'uisdk:combobox' with { options: {"multiple":true,"default-value":"Bug"} } only %}
+  {% block content %}
+      <div data-slot="stack">
+        {% embed 'uisdk:combobox-label' only %}
+          {% block content -%}
+            Labels
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:combobox-chips' only %}
+          {% block content %}
+          {% embed 'uisdk:combobox-input' only %}
+            {% block content %}
+            <input placeholder="Add or create a label…" />
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </div>
+      {% embed 'uisdk:combobox-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        {% embed 'uisdk:combobox-list' only %}
+          {% block content %}
+          
+  {% embed 'uisdk:combobox-item' with { options: {"value":"Bug"} } only %}
+    {% block content %}
+    Bug
+    {% embed 'uisdk:combobox-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:combobox-item' with { options: {"value":"Feature"} } only %}
+    {% block content %}
+    Feature
+    {% embed 'uisdk:combobox-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:combobox-item' with { options: {"value":"Documentation"} } only %}
+    {% block content %}
+    Documentation
+    {% embed 'uisdk:combobox-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:combobox-item' with { options: {"value":"Design"} } only %}
+    {% block content %}
+    Design
+    {% embed 'uisdk:combobox-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:combobox-item' with { options: {"value":"Performance"} } only %}
+    {% block content %}
+    Performance
+    {% embed 'uisdk:combobox-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:combobox-item' with { options: {"value":"Security"} } only %}
+    {% block content %}
+    Security
+    {% embed 'uisdk:combobox-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+  {% embed 'uisdk:combobox-item' with { options: {"value":"Testing"} } only %}
+    {% block content %}
+    Testing
+    {% embed 'uisdk:combobox-item-indicator' only %}
+      {% block content -%}
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+
+          {% embed 'uisdk:combobox-create' with { options: {"min-length":2} } only %}
+            {% block content %}
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-slot="spinner" data-show="pending" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56"></path></svg>
+            <span data-show="pending">Creating “<span data-query></span>”…</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-hide="pending" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>
+            <span data-slot="stack" data-hide="pending">
+              <span>Create “<span data-query></span>”</span>
+              <span data-error data-slot="hint"></span>
+            </span>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <template>
+        {% embed 'uisdk:combobox-chip' only %}
+          {% block content %}
+          {% embed 'uisdk:combobox-chip-remove' only %}
+            {% block content -%}
+              <button type="button">×</button>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </template>
+      {% endblock %}
+{% endembed %}

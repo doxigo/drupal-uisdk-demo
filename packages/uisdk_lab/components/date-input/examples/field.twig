@@ -1,0 +1,15 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Birthday
+        {%- endblock %}
+      {% endembed %}
+      {{ include('uisdk:date-input', { options: {"name":"birthday"} }, with_context = false) }}
+      {% embed 'uisdk:field-description' only %}
+        {% block content -%}
+          We send a card on the day.
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

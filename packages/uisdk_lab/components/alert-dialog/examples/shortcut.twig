@@ -1,0 +1,41 @@
+{% embed 'uisdk:alert-dialog' only %}
+  {% block content %}
+      {% embed 'uisdk:alert-dialog-trigger' with { options: {"shortcut":"mod+shift+h"} } only %}
+        {% block content %}
+        <button>
+          Clear History
+          {{ include('uisdk:alert-dialog-shortcut', {}, with_context = false) }}
+        </button>
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:alert-dialog-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+      {% embed 'uisdk:alert-dialog-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        <div data-slot="stack">
+          {% embed 'uisdk:alert-dialog-title' only %}
+            {% block content -%}
+              Clear your history?
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:alert-dialog-description' only %}
+            {% block content %}
+            Recent searches and visited pages are removed from this device.
+            {% endblock %}
+          {% endembed %}
+        </div>
+        <div data-slot="row">
+          {% embed 'uisdk:alert-dialog-close' only %}
+            {% block content %}
+            <button>Cancel</button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:alert-dialog-close' with { options: {"value":"confirm"} } only %}
+            {% block content %}
+            <button data-variant="solid">Clear</button>
+            {% endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

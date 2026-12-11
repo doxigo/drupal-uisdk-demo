@@ -1,0 +1,29 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "File input"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        accept: {"type":"string"}
+        max-files: {"type":"number"}
+        max-size: {"type":"number"}
+        min-size: {"type":"number"}
+        multiple: {"type":"boolean"}
+        directory: {"type":"boolean"}
+        capture: {"enum":[false,true,"user","environment"]}
+        name: {"type":"string"}
+        form: {"type":"string"}
+        required: {"type":"boolean"}
+        disabled: {"type":"boolean"}
+        debug: {"type":"boolean"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/file-input

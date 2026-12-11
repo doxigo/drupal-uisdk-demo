@@ -1,0 +1,23 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Prompt
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:token-input' with { options: {"value":"Explain [@routes.ts](file:src/routes.ts) in two sentences."} } only %}
+        {% block content %}
+        {{ include('uisdk:token-input-editor', {}, with_context = false) }}
+        {% embed 'uisdk:trigger-menu' only %}
+          {% block content %}
+          {% embed 'uisdk:trigger-menu-content' only %}
+            {% block content %}
+            {{ include('uisdk:trigger-menu-list', {}, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

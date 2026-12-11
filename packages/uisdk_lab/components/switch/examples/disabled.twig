@@ -1,0 +1,18 @@
+<div data-slot="stack">
+      <label data-slot="label">
+        Product updates
+        {% embed 'uisdk:switch' only %}
+          {% block content %}
+          {{ include('uisdk:switch-thumb', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+      </label>
+      <label data-slot="label">
+        Security alerts
+        {% embed 'uisdk:switch' with { options: {"default-checked":true,"disabled":true} } only %}
+          {% block content %}
+          {{ include('uisdk:switch-thumb', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+      </label>
+    </div>

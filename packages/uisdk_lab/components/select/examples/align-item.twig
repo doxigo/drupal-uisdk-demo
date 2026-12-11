@@ -1,0 +1,97 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <label data-slot="label">
+          {% embed 'uisdk:checkbox' with { options: {"default-checked":true} } only %}
+            {% block content %}
+            {% embed 'uisdk:checkbox-indicator' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          Align item with trigger
+        </label>
+      </div>
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Priority
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:select' with { options: {"default-value":"medium"} } only %}
+          {% block content %}
+          {% embed 'uisdk:select-trigger' only %}
+            {% block content %}
+            <button>
+              {{ include('uisdk:select-value', {}, with_context = false) }}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select-content' with { options: {"align-item-with-trigger":true} } only %}
+            {% block content %}
+            
+                  {% embed 'uisdk:select-item' with { options: {"value":"urgent"} } only %}
+                    {% block content %}
+                    Urgent
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-item' with { options: {"value":"high"} } only %}
+                    {% block content %}
+                    High
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-item' with { options: {"value":"medium"} } only %}
+                    {% block content %}
+                    Medium
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-item' with { options: {"value":"low"} } only %}
+                    {% block content %}
+                    Low
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-item' with { options: {"value":"none"} } only %}
+                    {% block content %}
+                    No priority
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

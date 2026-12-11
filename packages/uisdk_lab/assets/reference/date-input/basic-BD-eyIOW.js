@@ -1,0 +1,6 @@
+import"../chunks/field-Kum7hauH.js";import"../chunks/date-input-DB8396yX.js";function e(e){e.innerHTML=`
+    <ui-field>
+      <ui-field-label>Start date</ui-field-label>
+      <ui-date-input></ui-date-input>
+    </ui-field>
+  `}export{e as mount};

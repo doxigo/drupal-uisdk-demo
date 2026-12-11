@@ -1,0 +1,69 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Email me about
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:listbox' with { options: {"multiple":true,"activation":"automatic","default-value":"mentions"} } only %}
+        {% block content %}
+        
+              {% embed 'uisdk:listbox-item' with { options: {"value":"comments"} } only %}
+                {% block content %}
+                Comments
+                {% embed 'uisdk:listbox-item-indicator' only %}
+                  {% block content -%}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:listbox-item' with { options: {"value":"mentions"} } only %}
+                {% block content %}
+                Mentions
+                {% embed 'uisdk:listbox-item-indicator' only %}
+                  {% block content -%}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:listbox-item' with { options: {"value":"reactions"} } only %}
+                {% block content %}
+                Reactions
+                {% embed 'uisdk:listbox-item-indicator' only %}
+                  {% block content -%}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:listbox-item' with { options: {"value":"sign-ins"} } only %}
+                {% block content %}
+                New sign-ins
+                {% embed 'uisdk:listbox-item-indicator' only %}
+                  {% block content -%}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:listbox-item' with { options: {"value":"billing"} } only %}
+                {% block content %}
+                Billing
+                {% embed 'uisdk:listbox-item-indicator' only %}
+                  {% block content -%}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field-description' only %}
+        {% block content -%}
+          Hold Shift to select a range, or Ctrl or ⌘ to add one.
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

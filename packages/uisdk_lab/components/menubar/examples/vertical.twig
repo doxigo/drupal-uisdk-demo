@@ -1,0 +1,77 @@
+{% embed 'uisdk:menubar' with { options: {"orientation":"vertical"} } only %}
+  {% block content %}
+      
+            {% embed 'uisdk:menu' only %}
+              {% block content %}
+              {% embed 'uisdk:menu-trigger' only %}
+                {% block content %}
+                <button>Inbox</button>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:menu-content' only %}
+                {% block content %}
+                {% embed 'uisdk:menu-item' only %}
+                  {% block content -%}
+                    Open Inbox
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:menu-item' only %}
+                  {% block content -%}
+                    Mark all as read
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+          
+            {% embed 'uisdk:menu' only %}
+              {% block content %}
+              {% embed 'uisdk:menu-trigger' only %}
+                {% block content %}
+                <button>Drafts</button>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:menu-content' only %}
+                {% block content %}
+                {% embed 'uisdk:menu-item' only %}
+                  {% block content -%}
+                    Open Drafts
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:menu-item' only %}
+                  {% block content -%}
+                    Mark all as read
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+          
+            {% embed 'uisdk:menu' only %}
+              {% block content %}
+              {% embed 'uisdk:menu-trigger' only %}
+                {% block content %}
+                <button>Archive</button>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:menu-content' only %}
+                {% block content %}
+                {% embed 'uisdk:menu-item' only %}
+                  {% block content -%}
+                    Open Archive
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:menu-item' only %}
+                  {% block content -%}
+                    Mark all as read
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+          
+      {% endblock %}
+{% endembed %}

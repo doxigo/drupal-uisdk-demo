@@ -1,0 +1,13 @@
+{% extends '@uisdk/sdk-element.html.twig' %}
+{% if items is defined or block('items') is defined or open_item is defined or multiple is defined %}
+  {% set attributes = attributes.setAttribute('keep-mounted', true) %}
+{% endif %}
+{% if open_item is defined %}
+  {% set attributes = attributes.setAttribute('default-value', open_item|trim) %}
+{% endif %}
+{% if multiple|default(false) %}
+  {% set attributes = attributes.setAttribute('multiple', true) %}
+{% endif %}
+{% block children %}
+  {% if block('items') is defined %}{{ block('items') }}{% elseif items is defined %}{{ items }}{% else %}{{ parent() }}{% endif %}
+{% endblock %}

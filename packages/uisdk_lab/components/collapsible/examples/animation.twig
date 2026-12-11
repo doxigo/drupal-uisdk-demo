@@ -1,0 +1,22 @@
+{% embed 'uisdk:collapsible' with { attributes: create_attribute({"data-variant":"card"}) } only %}
+  {% block content %}
+      {% embed 'uisdk:collapsible-trigger' only %}
+        {% block content %}
+        <button type="button" aria-expanded="false">
+          <span data-slot="stack">
+            <span>Release notes</span>
+            <span data-slot="hint">Version 2.4, released October 28</span>
+          </span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+        </button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:collapsible-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        <ul>
+          <li>Search now matches file contents, not only names.</li><li>Shared links remember the folder they were opened from.</li><li>Uploads resume after the connection drops.</li>
+        </ul>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

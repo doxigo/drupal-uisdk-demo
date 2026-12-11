@@ -1,0 +1,151 @@
+{% embed 'uisdk:navigation-menu' with { attributes: create_attribute({"aria-label":"Main"}) } only %}
+  {% block content %}
+      {% embed 'uisdk:navigation-menu-list' only %}
+        {% block content %}
+        
+        {% embed 'uisdk:navigation-menu-item' with { options: {"value":"guides"} } only %}
+          {% block content %}
+          {% embed 'uisdk:navigation-menu-trigger' only %}
+            {% block content %}
+            <button>
+              Guides
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:navigation-menu-content' with { options: {"as-child":true} } only %}
+            {% block content %}
+            <section aria-label="Guides">
+              <p data-slot="hint">
+                <span data-hide="motion">Opened</span>
+                <span data-show="from-end">Moved in from-end</span>
+                <span data-show="from-start">Moved in from-start</span>
+              </p>
+              <ul>
+                
+                <li>
+                  {% embed 'uisdk:navigation-menu-link' with { options: {"current":true} } only %}
+                    {% block content %}
+                    <a href="#">
+                      <span>Introduction</span>
+                      <span data-slot="hint" data-show="current">You're here</span>
+                    </a>
+                    {% endblock %}
+                  {% endembed %}
+                </li>
+                <li>
+                  {% embed 'uisdk:navigation-menu-link' only %}
+                    {% block content %}
+                    <a href="#">
+                      <span>Installation</span>
+                      <span data-slot="hint" data-show="current">You're here</span>
+                    </a>
+                    {% endblock %}
+                  {% endembed %}
+                </li>
+                <li>
+                  {% embed 'uisdk:navigation-menu-link' only %}
+                    {% block content %}
+                    <a href="#">
+                      <span>Styling</span>
+                      <span data-slot="hint" data-show="current">You're here</span>
+                    </a>
+                    {% endblock %}
+                  {% endembed %}
+                </li>
+              </ul>
+            </section>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:navigation-menu-item' with { options: {"value":"components"} } only %}
+          {% block content %}
+          {% embed 'uisdk:navigation-menu-trigger' only %}
+            {% block content %}
+            <button>
+              Components
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:navigation-menu-content' with { options: {"as-child":true} } only %}
+            {% block content %}
+            <section aria-label="Components">
+              <p data-slot="hint">
+                <span data-hide="motion">Opened</span>
+                <span data-show="from-end">Moved in from-end</span>
+                <span data-show="from-start">Moved in from-start</span>
+              </p>
+              <ul>
+                
+                <li>
+                  {% embed 'uisdk:navigation-menu-link' with { options: {"current":true} } only %}
+                    {% block content %}
+                    <a href="#">
+                      <span>Alert Dialog</span>
+                      <span data-slot="hint" data-show="current">You're here</span>
+                    </a>
+                    {% endblock %}
+                  {% endembed %}
+                </li>
+                <li>
+                  {% embed 'uisdk:navigation-menu-link' only %}
+                    {% block content %}
+                    <a href="#">
+                      <span>Hover Card</span>
+                      <span data-slot="hint" data-show="current">You're here</span>
+                    </a>
+                    {% endblock %}
+                  {% endembed %}
+                </li>
+                <li>
+                  {% embed 'uisdk:navigation-menu-link' only %}
+                    {% block content %}
+                    <a href="#">
+                      <span>Progress</span>
+                      <span data-slot="hint" data-show="current">You're here</span>
+                    </a>
+                    {% endblock %}
+                  {% endembed %}
+                </li>
+                <li>
+                  {% embed 'uisdk:navigation-menu-link' only %}
+                    {% block content %}
+                    <a href="#">
+                      <span>Scroll Area</span>
+                      <span data-slot="hint" data-show="current">You're here</span>
+                    </a>
+                    {% endblock %}
+                  {% endembed %}
+                </li>
+              </ul>
+            </section>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:navigation-menu-item' with { options: {"value":"pricing"} } only %}
+          {% block content %}
+          {% embed 'uisdk:navigation-menu-trigger' with { options: {"disabled":true} } only %}
+            {% block content %}
+            <button>
+              Pricing
+              <span data-slot="badge" data-show="disabled">Soon</span>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:navigation-menu-content' only %}
+            {% block content -%}
+              Plans for teams.
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:navigation-menu-viewport', { options: {"side-offset":8} }, with_context = false) }}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,21 @@
+{% embed 'uisdk:preferences' only %}
+  {% block content %}
+      <div data-slot="stack">
+        <div data-slot="controls" role="group" aria-label="View">
+          {% embed 'uisdk:button' only %}
+            {% block content -%}
+              <button type="button" data-value="list">List</button>
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:button' only %}
+            {% block content -%}
+              <button type="button" data-value="grid">Grid</button>
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        <ul data-slot="files" aria-label="Files">
+          <li><span>Q3 roadmap.pdf</span><span data-slot="hint">2.4 MB</span></li><li><span>Launch checklist.md</span><span data-slot="hint">12 KB</span></li><li><span>Offsite photos</span><span data-slot="hint">24 items</span></li><li><span>Brand assets.zip</span><span data-slot="hint">18 MB</span></li>
+        </ul>
+      </div>
+      {% endblock %}
+{% endembed %}

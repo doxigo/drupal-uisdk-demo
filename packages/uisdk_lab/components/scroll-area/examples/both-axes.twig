@@ -1,0 +1,134 @@
+{% embed 'uisdk:scroll-area' with { options: {"type":"auto"} } only %}
+  {% block content %}
+      {% embed 'uisdk:scroll-area-viewport' with { attributes: create_attribute({"role":"region","aria-label":"Releases"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:scroll-area-content' only %}
+          {% block content %}
+          <table>
+            <thead>
+              <tr>
+                <th>Version</th>
+                <th>Released</th>
+                <th>Status</th>
+                <th>Downloads</th>
+                <th>Size</th>
+                <th>Node</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                    <tr>
+                      <th scope="row">v1.12.0</th>
+                      <td>Oct 28, 2026</td>
+                      <td>Latest</td>
+                      <td>18,204</td>
+                      <td>4.3 MB</td>
+                      <td>20+</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">v1.11.2</th>
+                      <td>Oct 14, 2026</td>
+                      <td>Stable</td>
+                      <td>26,931</td>
+                      <td>4.2 MB</td>
+                      <td>20+</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">v1.11.1</th>
+                      <td>Oct 2, 2026</td>
+                      <td>Stable</td>
+                      <td>9,412</td>
+                      <td>4.2 MB</td>
+                      <td>20+</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">v1.11.0</th>
+                      <td>Sep 23, 2026</td>
+                      <td>Stable</td>
+                      <td>31,077</td>
+                      <td>4.2 MB</td>
+                      <td>20+</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">v1.10.3</th>
+                      <td>Sep 9, 2026</td>
+                      <td>Stable</td>
+                      <td>12,640</td>
+                      <td>4.1 MB</td>
+                      <td>18+</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">v1.10.2</th>
+                      <td>Aug 27, 2026</td>
+                      <td>Stable</td>
+                      <td>8,315</td>
+                      <td>4.1 MB</td>
+                      <td>18+</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">v1.10.1</th>
+                      <td>Aug 18, 2026</td>
+                      <td>Stable</td>
+                      <td>5,902</td>
+                      <td>4.1 MB</td>
+                      <td>18+</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">v1.10.0</th>
+                      <td>Aug 5, 2026</td>
+                      <td>Stable</td>
+                      <td>22,486</td>
+                      <td>4.0 MB</td>
+                      <td>18+</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">v1.9.4</th>
+                      <td>Jul 21, 2026</td>
+                      <td>Deprecated</td>
+                      <td>3,118</td>
+                      <td>3.9 MB</td>
+                      <td>18+</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">v1.9.3</th>
+                      <td>Jul 8, 2026</td>
+                      <td>Deprecated</td>
+                      <td>2,764</td>
+                      <td>3.9 MB</td>
+                      <td>18+</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">v1.9.2</th>
+                      <td>Jun 24, 2026</td>
+                      <td>Deprecated</td>
+                      <td>1,950</td>
+                      <td>3.9 MB</td>
+                      <td>18+</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">v1.9.1</th>
+                      <td>Jun 10, 2026</td>
+                      <td>Deprecated</td>
+                      <td>1,208</td>
+                      <td>3.8 MB</td>
+                      <td>18+</td>
+                    </tr>
+            </tbody>
+          </table>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:scroll-area-scrollbar' only %}
+        {% block content %}
+        {{ include('uisdk:scroll-area-thumb', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:scroll-area-scrollbar' with { options: {"orientation":"horizontal"} } only %}
+        {% block content %}
+        {{ include('uisdk:scroll-area-thumb', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:scroll-area-corner', {}, with_context = false) }}
+      {% endblock %}
+{% endembed %}

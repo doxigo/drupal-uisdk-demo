@@ -1,0 +1,54 @@
+{% embed 'uisdk:pagination' with { options: {"page-count":10}, attributes: create_attribute({"aria-label":"Pagination"}) } only %}
+  {% block content %}
+      {% embed 'uisdk:pagination-list' only %}
+        {% block content %}
+        {% embed 'uisdk:pagination-item' only %}
+          {% block content %}
+          {% embed 'uisdk:pagination-previous' only %}
+            {% block content %}
+            <button data-variant="ghost">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+              <span data-slot="visually-hidden">Previous</span>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        <template>
+          {% embed 'uisdk:pagination-item' only %}
+            {% block content %}
+            {% embed 'uisdk:pagination-link' only %}
+              {% block content %}
+              <button data-variant="ghost"></button>
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+        </template>
+        <template data-ellipsis>
+          {% embed 'uisdk:pagination-item' only %}
+            {% block content %}
+            {% embed 'uisdk:pagination-ellipsis' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></svg>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+        </template>
+        {% embed 'uisdk:pagination-item' only %}
+          {% block content %}
+          {% embed 'uisdk:pagination-next' only %}
+            {% block content %}
+            <button data-variant="ghost">
+              <span data-slot="visually-hidden">Next</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

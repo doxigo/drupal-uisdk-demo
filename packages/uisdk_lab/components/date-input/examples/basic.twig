@@ -1,0 +1,10 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Start date
+        {%- endblock %}
+      {% endembed %}
+      {{ include('uisdk:date-input', {}, with_context = false) }}
+      {% endblock %}
+{% endembed %}

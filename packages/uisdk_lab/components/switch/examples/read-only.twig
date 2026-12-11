@@ -1,0 +1,21 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      <div data-slot="stack">
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Encrypt backups
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field-description' only %}
+          {% block content -%}
+            Your organization manages this setting.
+          {%- endblock %}
+        {% endembed %}
+      </div>
+      {% embed 'uisdk:switch' with { options: {"name":"encrypt","default-checked":true,"read-only":true} } only %}
+        {% block content %}
+        {{ include('uisdk:switch-thumb', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

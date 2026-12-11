@@ -1,0 +1,28 @@
+<form data-slot="stack">
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Date
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:date-input', { options: {"name":"date","default-value":"2026-11-02","required":true} }, with_context = false) }}
+        {{ include('uisdk:field-error', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Time
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:time-input', { options: {"name":"time","default-value":"09:30","required":true} }, with_context = false) }}
+        {{ include('uisdk:field-error', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      <div data-slot="row">
+        <button type="reset">Reset</button>
+        <button type="submit" data-variant="solid">Book</button>
+      </div>
+    </form>

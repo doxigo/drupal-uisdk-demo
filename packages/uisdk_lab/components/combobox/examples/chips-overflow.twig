@@ -1,0 +1,234 @@
+{% embed 'uisdk:combobox' with { options: {"multiple":true,"default-value":"fr, jp, se, de, ch"} } only %}
+  {% block content %}
+      <div data-slot="stack">
+        {% embed 'uisdk:combobox-label' only %}
+          {% block content -%}
+            Countries
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:combobox-chips' only %}
+          {% block content %}
+          {{ include('uisdk:combobox-chips-overflow', {}, with_context = false) }}
+          {% embed 'uisdk:combobox-input' only %}
+            {% block content %}
+            <input placeholder="Add…" />
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        <p data-slot="hint"></p>
+      </div>
+      {% embed 'uisdk:combobox-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        {% embed 'uisdk:combobox-empty' only %}
+          {% block content -%}
+            No countries found.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:combobox-list' only %}
+          {% block content %}
+          
+                {% embed 'uisdk:combobox-item' with { options: {"value":"ar","label":"Argentina"} } only %}
+                  {% block content %}
+                  Argentina
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"au","label":"Australia"} } only %}
+                  {% block content %}
+                  Australia
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"at","label":"Austria"} } only %}
+                  {% block content %}
+                  Austria
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"be","label":"Belgium"} } only %}
+                  {% block content %}
+                  Belgium
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"br","label":"Brazil"} } only %}
+                  {% block content %}
+                  Brazil
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"ca","label":"Canada"} } only %}
+                  {% block content %}
+                  Canada
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"cl","label":"Chile"} } only %}
+                  {% block content %}
+                  Chile
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"dk","label":"Denmark"} } only %}
+                  {% block content %}
+                  Denmark
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"fi","label":"Finland"} } only %}
+                  {% block content %}
+                  Finland
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"fr","label":"France"} } only %}
+                  {% block content %}
+                  France
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"de","label":"Germany"} } only %}
+                  {% block content %}
+                  Germany
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"gr","label":"Greece"} } only %}
+                  {% block content %}
+                  Greece
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"jp","label":"Japan"} } only %}
+                  {% block content %}
+                  Japan
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"nl","label":"Netherlands"} } only %}
+                  {% block content %}
+                  Netherlands
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"es","label":"Spain"} } only %}
+                  {% block content %}
+                  Spain
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"se","label":"Sweden"} } only %}
+                  {% block content %}
+                  Sweden
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"ch","label":"Switzerland"} } only %}
+                  {% block content %}
+                  Switzerland
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <template>
+        {% embed 'uisdk:combobox-chip' only %}
+          {% block content %}
+          {% embed 'uisdk:combobox-chip-remove' only %}
+            {% block content -%}
+              <button type="button">×</button>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </template>
+      {% endblock %}
+{% endembed %}

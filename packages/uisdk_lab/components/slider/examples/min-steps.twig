@@ -1,0 +1,27 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:slider' with { options: {"default-value":"540/1020","min":0,"max":1440,"step":15,"min-steps-between-thumbs":16} } only %}
+        {% block content %}
+        <div data-slot="row">
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Opening hours
+            {%- endblock %}
+          {% endembed %}
+          {{ include('uisdk:slider-value', {}, with_context = false) }}
+        </div>
+        {% embed 'uisdk:slider-control' only %}
+          {% block content %}
+          {% embed 'uisdk:slider-track' only %}
+            {% block content %}
+            {{ include('uisdk:slider-indicator', {}, with_context = false) }}
+            {{ include('uisdk:slider-thumb', { attributes: create_attribute({"aria-label":"Opens"}) }, with_context = false) }}
+            {{ include('uisdk:slider-thumb', { attributes: create_attribute({"aria-label":"Closes"}) }, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

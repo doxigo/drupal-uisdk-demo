@@ -1,0 +1,32 @@
+<div data-slot="stack">
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            12-hour clock
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:time-input', { options: {"hour-cycle":12,"default-value":"18:45"} }, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            24-hour clock
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:time-input', { options: {"hour-cycle":24,"default-value":"18:45"} }, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            With seconds
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:time-input', { options: {"granularity":"second","hour-cycle":24,"default-value":"18:45:30"} }, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+    </div>

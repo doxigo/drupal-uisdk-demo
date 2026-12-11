@@ -1,0 +1,208 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Country
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:select' with { options: {"placeholder":"Select a country"} } only %}
+        {% block content %}
+        {% embed 'uisdk:select-trigger' only %}
+          {% block content %}
+          <button>
+            {{ include('uisdk:select-value', {}, with_context = false) }}
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:select-content' only %}
+          {% block content %}
+          {% embed 'uisdk:select-input' only %}
+            {% block content %}
+            <input aria-label="Search countries" placeholder="Search countries…" />
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select-empty' only %}
+            {% block content -%}
+              No countries found.
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select-list' only %}
+            {% block content %}
+            
+                  {% embed 'uisdk:select-group' only %}
+                    {% block content %}
+                    {% embed 'uisdk:select-group-label' only %}
+                      {% block content -%}
+                        Americas
+                      {%- endblock %}
+                    {% endembed %}
+                    
+                          {% embed 'uisdk:select-item' with { options: {"value":"br","label":"Brazil"} } only %}
+                            {% block content %}
+                            {% embed 'uisdk:select-item-text' only %}
+                              {% block content -%}
+                                Brazil
+                              {%- endblock %}
+                            {% endembed %}
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"ca","label":"Canada"} } only %}
+                            {% block content %}
+                            {% embed 'uisdk:select-item-text' only %}
+                              {% block content -%}
+                                Canada
+                              {%- endblock %}
+                            {% endembed %}
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"mx","label":"Mexico"} } only %}
+                            {% block content %}
+                            {% embed 'uisdk:select-item-text' only %}
+                              {% block content -%}
+                                Mexico
+                              {%- endblock %}
+                            {% endembed %}
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-group' only %}
+                    {% block content %}
+                    {% embed 'uisdk:select-group-label' only %}
+                      {% block content -%}
+                        Europe
+                      {%- endblock %}
+                    {% endembed %}
+                    
+                          {% embed 'uisdk:select-item' with { options: {"value":"fr","label":"France"} } only %}
+                            {% block content %}
+                            {% embed 'uisdk:select-item-text' only %}
+                              {% block content -%}
+                                France
+                              {%- endblock %}
+                            {% endembed %}
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"de","label":"Germany"} } only %}
+                            {% block content %}
+                            {% embed 'uisdk:select-item-text' only %}
+                              {% block content -%}
+                                Germany
+                              {%- endblock %}
+                            {% endembed %}
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"es","label":"Spain"} } only %}
+                            {% block content %}
+                            {% embed 'uisdk:select-item-text' only %}
+                              {% block content -%}
+                                Spain
+                              {%- endblock %}
+                            {% endembed %}
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-group' only %}
+                    {% block content %}
+                    {% embed 'uisdk:select-group-label' only %}
+                      {% block content -%}
+                        Asia Pacific
+                      {%- endblock %}
+                    {% endembed %}
+                    
+                          {% embed 'uisdk:select-item' with { options: {"value":"au","label":"Australia"} } only %}
+                            {% block content %}
+                            {% embed 'uisdk:select-item-text' only %}
+                              {% block content -%}
+                                Australia
+                              {%- endblock %}
+                            {% endembed %}
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"jp","label":"Japan"} } only %}
+                            {% block content %}
+                            {% embed 'uisdk:select-item-text' only %}
+                              {% block content -%}
+                                Japan
+                              {%- endblock %}
+                            {% endembed %}
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                          {% embed 'uisdk:select-item' with { options: {"value":"sg","label":"Singapore"} } only %}
+                            {% block content %}
+                            {% embed 'uisdk:select-item-text' only %}
+                              {% block content -%}
+                                Singapore
+                              {%- endblock %}
+                            {% endembed %}
+                            {% embed 'uisdk:select-item-indicator' only %}
+                              {% block content -%}
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                              {%- endblock %}
+                            {% endembed %}
+                            {% endblock %}
+                          {% endembed %}
+                        
+                    {% endblock %}
+                  {% endembed %}
+                
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

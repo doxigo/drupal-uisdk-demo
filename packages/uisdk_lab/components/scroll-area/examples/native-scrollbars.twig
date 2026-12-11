@@ -1,0 +1,55 @@
+{% embed 'uisdk:scroll-area' only %}
+  {% block content %}
+      {% embed 'uisdk:scroll-area-viewport' with { attributes: create_attribute({"role":"region","aria-label":"Inbox"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:scroll-area-content' only %}
+          {% block content %}
+          <ul>
+            
+                  <li>
+                    Hollis Grant
+                    <span data-slot="hint">Launch checklist for Thursday</span>
+                  </li>
+                  <li>
+                    Inès Moreau
+                    <span data-slot="hint">Updated pricing page copy</span>
+                  </li>
+                  <li>
+                    Kofi Mensah
+                    <span data-slot="hint">Design review notes</span>
+                  </li>
+                  <li>
+                    Wren Takahashi
+                    <span data-slot="hint">Q4 roadmap draft</span>
+                  </li>
+                  <li>
+                    Tomasz Wójcik
+                    <span data-slot="hint">Re: Staging deploy failed</span>
+                  </li>
+                  <li>
+                    Hollis Grant
+                    <span data-slot="hint">Invoices for October</span>
+                  </li>
+                  <li>
+                    Inès Moreau
+                    <span data-slot="hint">Customer interview recordings</span>
+                  </li>
+                  <li>
+                    Kofi Mensah
+                    <span data-slot="hint">New icons for the dashboard</span>
+                  </li>
+                  <li>
+                    Wren Takahashi
+                    <span data-slot="hint">Offsite agenda</span>
+                  </li>
+                  <li>
+                    Tomasz Wójcik
+                    <span data-slot="hint">Database migration plan</span>
+                  </li>
+          </ul>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

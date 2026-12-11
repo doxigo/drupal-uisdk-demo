@@ -1,0 +1,48 @@
+<form data-slot="stack">
+      {% embed 'uisdk:field' with { options: {"name":"email"} } only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Email
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:input' only %}
+          {% block content %}
+          <input type="email" required placeholder="hollis@example.com" />
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field-description' only %}
+          {% block content %}
+          <span data-hide="valid">We'll send you a confirmation link.</span>
+          <span data-show="valid">Looks good.</span>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field-error' with { options: {"match":"valueMissing"} } only %}
+          {% block content -%}
+            Enter your email address.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field-error' with { options: {"match":"typeMismatch"} } only %}
+          {% block content -%}
+            Enter an email address like hollis@example.com.
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field' with { options: {"name":"website"} } only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Website
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:input' only %}
+          {% block content %}
+          <input type="url" required placeholder="https://example.com" />
+          {% endblock %}
+        {% endembed %}
+        {{ include('uisdk:field-error', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      <button type="submit" data-variant="solid">Subscribe</button>
+    </form>

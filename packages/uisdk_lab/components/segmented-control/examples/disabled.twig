@@ -1,0 +1,42 @@
+<div data-slot="stack">
+      {% embed 'uisdk:segmented-control' with { options: {"default-value":"system","disabled":true}, attributes: create_attribute({"aria-label":"Theme"}) } only %}
+        {% block content %}
+        {{ include('uisdk:segmented-control-indicator', {}, with_context = false) }}
+        {% embed 'uisdk:segmented-control-item' with { options: {"value":"light"} } only %}
+          {% block content -%}
+            Light
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:segmented-control-item' with { options: {"value":"dark"} } only %}
+          {% block content -%}
+            Dark
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:segmented-control-item' with { options: {"value":"system"} } only %}
+          {% block content -%}
+            System
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:segmented-control' with { options: {"default-value":"monthly"}, attributes: create_attribute({"aria-label":"Billing period"}) } only %}
+        {% block content %}
+        {{ include('uisdk:segmented-control-indicator', {}, with_context = false) }}
+        {% embed 'uisdk:segmented-control-item' with { options: {"value":"monthly"} } only %}
+          {% block content -%}
+            Monthly
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:segmented-control-item' with { options: {"value":"yearly"} } only %}
+          {% block content -%}
+            Yearly
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:segmented-control-item' with { options: {"value":"lifetime","disabled":true} } only %}
+          {% block content -%}
+            Lifetime
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

@@ -1,0 +1,26 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:slider' with { options: {"default-value":100,"min":25,"max":400,"large-step":25} } only %}
+        {% block content %}
+        <div data-slot="row">
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Zoom
+            {%- endblock %}
+          {% endembed %}
+          {{ include('uisdk:slider-value', {}, with_context = false) }}
+        </div>
+        {% embed 'uisdk:slider-control' only %}
+          {% block content %}
+          {% embed 'uisdk:slider-track' only %}
+            {% block content %}
+            {{ include('uisdk:slider-indicator', {}, with_context = false) }}
+            {{ include('uisdk:slider-thumb', {}, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

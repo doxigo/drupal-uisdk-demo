@@ -1,0 +1,49 @@
+{% set instance_id = 'uisdk-token-input-form'|clean_unique_id %}
+<div data-slot="stack">
+      <div data-slot="controls">
+        <label data-slot="label">
+          {% embed 'uisdk:checkbox' only %}
+            {% block content %}
+            {% embed 'uisdk:checkbox-indicator' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          Disabled
+        </label>
+        <label data-slot="label">
+          {% embed 'uisdk:checkbox' only %}
+            {% block content %}
+            {% embed 'uisdk:checkbox-indicator' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          Read-only
+        </label>
+      </div>
+      <div data-slot="stack">
+        {% embed 'uisdk:field' with { instance_id: instance_id } only %}
+          {% block content %}
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Prompt
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:token-input' with { options: {"form":instance_id,"name":"prompt","required":true,"value":"Explain [@routes.ts](file:src/routes.ts) in two sentences."} } only %}
+            {% block content %}
+            {{ include('uisdk:token-input-editor', {}, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        <form id="{{ instance_id }}" data-slot="row">
+          <button type="submit" data-variant="solid">Submit</button>
+          <button type="reset">Reset</button>
+        </form>
+      </div>
+    </div>

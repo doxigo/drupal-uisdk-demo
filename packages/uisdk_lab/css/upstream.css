@@ -1,0 +1,9 @@
+.lab-canvas[data-example] :not([data-round]), .lab-canvas[data-example] :not([data-round])::before, .lab-canvas[data-example] :not([data-round])::after { border-radius: 0 !important; }
+@layer lab-reset {
+  :where([data-example] *) { margin: 0; padding: 0; border: 0 solid; }
+  :where([data-example] button, [data-example] input, [data-example] select, [data-example] textarea) { font: inherit; color: inherit; background-color: transparent; border-radius: 0; letter-spacing: inherit; }
+  :where([data-example] svg, [data-example] img) { display: block; vertical-align: middle; }
+  :where([data-example] h1, [data-example] h2, [data-example] h3) { font-size: inherit; font-weight: inherit; }
+  :where([data-example] ol, [data-example] ul) { list-style: none; }
+  :where([data-example] a) { color: inherit; text-decoration: inherit; }
+}

@@ -1,0 +1,1 @@
+import{log as e}from"../shared/log-DJU3a264.js";import"../chunks/button-BCnIAjrq.js";function t(t){t.innerHTML=`<ui-button><button>Button</button></ui-button>`,t.querySelector(`ui-button`).addEventListener(`action`,()=>e(t,`Pressed`))}export{t as mount};

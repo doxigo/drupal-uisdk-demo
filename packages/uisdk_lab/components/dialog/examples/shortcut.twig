@@ -1,0 +1,68 @@
+{% embed 'uisdk:dialog' only %}
+  {% block content %}
+      {% embed 'uisdk:dialog-trigger' with { options: {"shortcut":"mod+j"} } only %}
+        {% block content %}
+        <button>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>
+          New Contact
+          {{ include('uisdk:dialog-shortcut', {}, with_context = false) }}
+        </button>
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:dialog-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+      {% embed 'uisdk:dialog-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        <div data-slot="stack">
+          {% embed 'uisdk:dialog-title' only %}
+            {% block content -%}
+              New contact
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:dialog-description' only %}
+            {% block content -%}
+              Add someone to your address book.
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        <form data-slot="stack" method="dialog">
+          {% embed 'uisdk:field' only %}
+            {% block content %}
+            {% embed 'uisdk:field-label' only %}
+              {% block content -%}
+                Name
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:input' only %}
+              {% block content %}
+              <input name="name" required placeholder="Kofi Mensah" />
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:field' only %}
+            {% block content %}
+            {% embed 'uisdk:field-label' only %}
+              {% block content -%}
+                Email
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:input' only %}
+              {% block content %}
+              <input name="email" type="email" required placeholder="kofi@example.com" />
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          <div data-slot="row">
+            {% embed 'uisdk:dialog-close' only %}
+              {% block content %}
+              <button type="button">Cancel</button>
+              {% endblock %}
+            {% endembed %}
+            <button data-variant="solid" type="submit" value="save">Save Contact</button>
+          </div>
+        </form>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

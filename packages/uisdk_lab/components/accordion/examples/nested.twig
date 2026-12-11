@@ -1,0 +1,176 @@
+{% embed 'uisdk:accordion' with { options: {"default-value":"notifications"} } only %}
+  {% block content %}
+      
+            {% embed 'uisdk:accordion-item' with { options: {"value":"profile"} } only %}
+              {% block content %}
+              {% embed 'uisdk:accordion-header' only %}
+                {% block content %}
+                <h3>
+                  {% embed 'uisdk:accordion-trigger' only %}
+                    {% block content %}
+                    <button type="button" aria-expanded="false">
+                      Profile
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                    </button>
+                    {% endblock %}
+                  {% endembed %}
+                </h3>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                {% block content %}
+                <div>Your name, photo and the email address people see.</div>
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:accordion-item' with { options: {"value":"notifications"} } only %}
+              {% block content %}
+              {% embed 'uisdk:accordion-header' only %}
+                {% block content %}
+                <h3>
+                  {% embed 'uisdk:accordion-trigger' only %}
+                    {% block content %}
+                    <button type="button" aria-expanded="true">
+                      Notifications
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                    </button>
+                    {% endblock %}
+                  {% endembed %}
+                </h3>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-panel' only %}
+                {% block content %}
+                
+  {% embed 'uisdk:accordion' with { options: {"multiple":true} } only %}
+    {% block content %}
+    
+          {% embed 'uisdk:accordion-item' with { options: {"value":"email"} } only %}
+            {% block content %}
+            {% embed 'uisdk:accordion-header' only %}
+              {% block content %}
+              <h4>
+                {% embed 'uisdk:accordion-trigger' only %}
+                  {% block content %}
+                  <button type="button" aria-expanded="false">
+                    Email
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                  </button>
+                  {% endblock %}
+                {% endembed %}
+              </h4>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+              {% block content %}
+              A weekly digest, and mentions as they happen.
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:accordion-item' with { options: {"value":"push"} } only %}
+            {% block content %}
+            {% embed 'uisdk:accordion-header' only %}
+              {% block content %}
+              <h4>
+                {% embed 'uisdk:accordion-trigger' only %}
+                  {% block content %}
+                  <button type="button" aria-expanded="false">
+                    Push
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                  </button>
+                  {% endblock %}
+                {% endembed %}
+              </h4>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+              {% block content %}
+              Direct messages and replies to your comments.
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+    {% endblock %}
+  {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:accordion-item' with { options: {"value":"billing"} } only %}
+              {% block content %}
+              {% embed 'uisdk:accordion-header' only %}
+                {% block content %}
+                <h3>
+                  {% embed 'uisdk:accordion-trigger' only %}
+                    {% block content %}
+                    <button type="button" aria-expanded="false">
+                      Billing
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                    </button>
+                    {% endblock %}
+                  {% endembed %}
+                </h3>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                {% block content %}
+                
+  {% embed 'uisdk:accordion' with { options: {"multiple":true} } only %}
+    {% block content %}
+    
+          {% embed 'uisdk:accordion-item' with { options: {"value":"payment"} } only %}
+            {% block content %}
+            {% embed 'uisdk:accordion-header' only %}
+              {% block content %}
+              <h4>
+                {% embed 'uisdk:accordion-trigger' only %}
+                  {% block content %}
+                  <button type="button" aria-expanded="false">
+                    Payment methods
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                  </button>
+                  {% endblock %}
+                {% endembed %}
+              </h4>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+              {% block content %}
+              A Visa card ending in 4242, used for every renewal.
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:accordion-item' with { options: {"value":"invoices"} } only %}
+            {% block content %}
+            {% embed 'uisdk:accordion-header' only %}
+              {% block content %}
+              <h4>
+                {% embed 'uisdk:accordion-trigger' only %}
+                  {% block content %}
+                  <button type="button" aria-expanded="false">
+                    Invoices
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                  </button>
+                  {% endblock %}
+                {% endembed %}
+              </h4>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+              {% block content %}
+              Download a PDF of any invoice from the last two years.
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+    {% endblock %}
+  {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+      {% endblock %}
+{% endembed %}

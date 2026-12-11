@@ -1,0 +1,52 @@
+{% embed 'uisdk:scroll-area' only %}
+  {% block content %}
+      {% embed 'uisdk:scroll-area-viewport' with { attributes: create_attribute({"role":"region","aria-label":"Release notes"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:scroll-area-content' only %}
+          {% block content %}
+          
+                <article>
+                  <h3>v1.12.0 <span data-slot="hint">Oct 28</span></h3>
+                  <p>Scroll areas follow streamed content and stop when you scroll up.</p>
+                </article>
+                <article>
+                  <h3>v1.11.2 <span data-slot="hint">Oct 14</span></h3>
+                  <p>Focus returns to the right trigger when a nested dialog closes.</p>
+                </article>
+                <article>
+                  <h3>v1.11.1 <span data-slot="hint">Oct 2</span></h3>
+                  <p>Date pickers keep the selected month when the locale changes.</p>
+                </article>
+                <article>
+                  <h3>v1.11.0 <span data-slot="hint">Sep 23</span></h3>
+                  <p>Menus open on Arrow Down and skip disabled items while typing.</p>
+                </article>
+                <article>
+                  <h3>v1.10.3 <span data-slot="hint">Sep 9</span></h3>
+                  <p>Toasts pause their timers while the window is in the background.</p>
+                </article>
+                <article>
+                  <h3>v1.10.2 <span data-slot="hint">Aug 27</span></h3>
+                  <p>Sliders snap to the nearest step when dragged past either end.</p>
+                </article>
+                <article>
+                  <h3>v1.10.1 <span data-slot="hint">Aug 18</span></h3>
+                  <p>Tooltips wait for a short delay before moving to a new trigger.</p>
+                </article>
+                <article>
+                  <h3>v1.10.0 <span data-slot="hint">Aug 5</span></h3>
+                  <p>Comboboxes can load their options while you type.</p>
+                </article>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <div data-slot="top-fade"></div>
+      <div data-slot="bottom-fade"></div>
+      {% embed 'uisdk:scroll-area-scrollbar' only %}
+        {% block content %}
+        {{ include('uisdk:scroll-area-thumb', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

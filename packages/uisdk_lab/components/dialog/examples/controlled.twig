@@ -1,0 +1,91 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <label data-slot="label">
+          {% embed 'uisdk:checkbox' only %}
+            {% block content %}
+            {% embed 'uisdk:checkbox-indicator' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          Open
+        </label>
+      </div>
+      {% embed 'uisdk:dialog' only %}
+        {% block content %}
+        {% embed 'uisdk:dialog-trigger' only %}
+          {% block content %}
+          <button>Notification Settings</button>
+          {% endblock %}
+        {% endembed %}
+        {{ include('uisdk:dialog-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+        {% embed 'uisdk:dialog-content' with { attributes: create_attribute({"hidden":""}) } only %}
+          {% block content %}
+          <div data-slot="stack">
+            {% embed 'uisdk:dialog-title' only %}
+              {% block content -%}
+                Notification settings
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:dialog-description' only %}
+              {% block content -%}
+                Choose what we email you about.
+              {%- endblock %}
+            {% endembed %}
+          </div>
+          <div data-slot="stack">
+            
+                  <label data-slot="label">
+                    {% embed 'uisdk:checkbox' with { options: {"default-checked":true} } only %}
+                      {% block content %}
+                      {% embed 'uisdk:checkbox-indicator' only %}
+                        {% block content -%}
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {%- endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                    Product updates
+                  </label>
+                
+                  <label data-slot="label">
+                    {% embed 'uisdk:checkbox' with { options: {"default-checked":true} } only %}
+                      {% block content %}
+                      {% embed 'uisdk:checkbox-indicator' only %}
+                        {% block content -%}
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {%- endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                    Security alerts
+                  </label>
+                
+                  <label data-slot="label">
+                    {% embed 'uisdk:checkbox' only %}
+                      {% block content %}
+                      {% embed 'uisdk:checkbox-indicator' only %}
+                        {% block content -%}
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {%- endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                    Weekly digest
+                  </label>
+                
+          </div>
+          <div data-slot="row">
+            {% embed 'uisdk:dialog-close' only %}
+              {% block content %}
+              <button data-variant="solid">Done</button>
+              {% endblock %}
+            {% endembed %}
+          </div>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

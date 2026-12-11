@@ -1,0 +1,29 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Vertical alignment
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:segmented-control' with { options: {"orientation":"vertical","default-value":"middle"} } only %}
+        {% block content %}
+        {{ include('uisdk:segmented-control-indicator', {}, with_context = false) }}
+        {% embed 'uisdk:segmented-control-item' with { options: {"value":"top"} } only %}
+          {% block content -%}
+            Top
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:segmented-control-item' with { options: {"value":"middle"} } only %}
+          {% block content -%}
+            Middle
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:segmented-control-item' with { options: {"value":"bottom"} } only %}
+          {% block content -%}
+            Bottom
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

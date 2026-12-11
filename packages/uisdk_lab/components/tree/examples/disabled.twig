@@ -1,0 +1,108 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <label data-slot="label">
+          {% embed 'uisdk:switch' with { options: {"default-checked":true} } only %}
+            {% block content %}
+            {{ include('uisdk:switch-thumb', {}, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+          Focusable when disabled
+        </label>
+      </div>
+      {% embed 'uisdk:tree' with { options: {"default-expanded":"plans"}, attributes: create_attribute({"aria-label":"Plans"}) } only %}
+        {% block content %}
+        
+      {% embed 'uisdk:tree-item' with { options: {"value":"plans"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          {% embed 'uisdk:tree-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          Plans
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tree-group' only %}
+          {% block content %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"free"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          Free
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"pro"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          Pro
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"enterprise","disabled":true} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          Enterprise
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"legacy","disabled":true} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          {% embed 'uisdk:tree-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          Legacy plans
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tree-group' only %}
+          {% block content %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"starter"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          Starter
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"custom"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          Custom
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

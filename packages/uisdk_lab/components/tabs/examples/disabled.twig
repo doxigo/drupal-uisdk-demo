@@ -1,0 +1,38 @@
+{% embed 'uisdk:tabs' with { options: {"default-value":"overview"} } only %}
+  {% block content %}
+      {% embed 'uisdk:tabs-list' with { attributes: create_attribute({"aria-label":"Dashboard"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"overview"} } only %}
+          {% block content %}
+          <button type="button">Overview</button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"analytics"} } only %}
+          {% block content %}
+          <button type="button">Analytics</button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"reports","disabled":true} } only %}
+          {% block content %}
+          <button type="button">Reports</button>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"overview"} } only %}
+        {% block content -%}
+          Revenue, visitors and sign-ups for the last 30 days.
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"analytics"} } only %}
+        {% block content -%}
+          Where your visitors come from and the pages they read most.
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"reports"} } only %}
+        {% block content -%}
+          Monthly reports are available on the Pro plan.
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,20 @@
+<button>Save Changes</button>
+    {% embed 'uisdk:toast-region' only %}
+      {% block content %}
+      <template>
+        {% embed 'uisdk:toast' only %}
+          {% block content %}
+          <div data-slot="stack">
+            {{ include('uisdk:toast-title', {}, with_context = false) }}
+            {{ include('uisdk:toast-description', {}, with_context = false) }}
+          </div>
+          {% embed 'uisdk:toast-action' only %}
+            {% block content -%}
+              <button data-variant="solid"></button>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </template>
+      {% endblock %}
+    {% endembed %}

@@ -1,0 +1,6 @@
+name: UI SDK Theme
+type: theme
+base theme: false
+description: 'A base theme for composing UI SDK Web Components in Twig.'
+core_version_requirement: ^11.5
+enforce_prop_schemas: true

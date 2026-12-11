@@ -1,0 +1,18 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Calendar month select"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        for: {"type":"string"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/calendar

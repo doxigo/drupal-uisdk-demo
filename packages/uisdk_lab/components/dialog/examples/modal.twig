@@ -1,0 +1,104 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        {% embed 'uisdk:select' with { options: {"default-value":"false"} } only %}
+          {% block content %}
+          {% embed 'uisdk:select-label' only %}
+            {% block content -%}
+              Modal
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select-trigger' only %}
+            {% block content %}
+            <button>
+              {{ include('uisdk:select-value', {}, with_context = false) }}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select-content' with { attributes: create_attribute({"hidden":""}) } only %}
+            {% block content %}
+            
+                  {% embed 'uisdk:select-item' with { options: {"value":"true"} } only %}
+                    {% block content %}
+                    Modal
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-item' with { options: {"value":"trap-focus"} } only %}
+                    {% block content %}
+                    Trap focus
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-item' with { options: {"value":"false"} } only %}
+                    {% block content %}
+                    Non-modal
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        <label data-slot="label">
+          {% embed 'uisdk:checkbox' only %}
+            {% block content %}
+            {% embed 'uisdk:checkbox-indicator' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          Close on outside press
+        </label>
+      </div>
+      {% embed 'uisdk:dialog' with { options: {"modal":false} } only %}
+        {% block content %}
+        {% embed 'uisdk:dialog-trigger' only %}
+          {% block content %}
+          <button>Open Notes</button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:dialog-content' with { attributes: create_attribute({"hidden":""}) } only %}
+          {% block content %}
+          <div data-slot="stack">
+            {% embed 'uisdk:dialog-title' only %}
+              {% block content -%}
+                Notes
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:dialog-description' only %}
+              {% block content -%}
+                The page stays usable. Tab leaves the notes, and Escape closes them while focus is inside.
+              {%- endblock %}
+            {% endembed %}
+          </div>
+          <textarea aria-label="Notes">Call the printer about the proofs.</textarea>
+          <div data-slot="row">
+            {% embed 'uisdk:dialog-close' only %}
+              {% block content %}
+              <button data-variant="solid">Done</button>
+              {% endblock %}
+            {% endembed %}
+          </div>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

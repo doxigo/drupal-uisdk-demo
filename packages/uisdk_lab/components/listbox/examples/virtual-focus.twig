@@ -1,0 +1,55 @@
+{% embed 'uisdk:listbox' with { options: {"activation":"manual","virtual-focus":true}, attributes: create_attribute({"aria-label":"Framework"}) } only %}
+  {% block content %}
+      
+            {% embed 'uisdk:listbox-item' with { options: {"value":"next"} } only %}
+              {% block content %}
+              Next.js
+              {% embed 'uisdk:listbox-item-indicator' only %}
+                {% block content -%}
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:listbox-item' with { options: {"value":"remix"} } only %}
+              {% block content %}
+              Remix
+              {% embed 'uisdk:listbox-item-indicator' only %}
+                {% block content -%}
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:listbox-item' with { options: {"value":"astro"} } only %}
+              {% block content %}
+              Astro
+              {% embed 'uisdk:listbox-item-indicator' only %}
+                {% block content -%}
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:listbox-item' with { options: {"value":"nuxt"} } only %}
+              {% block content %}
+              Nuxt
+              {% embed 'uisdk:listbox-item-indicator' only %}
+                {% block content -%}
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:listbox-item' with { options: {"value":"sveltekit"} } only %}
+              {% block content %}
+              SvelteKit
+              {% embed 'uisdk:listbox-item-indicator' only %}
+                {% block content -%}
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+      {% endblock %}
+{% endembed %}

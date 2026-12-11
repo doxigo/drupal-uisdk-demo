@@ -1,0 +1,39 @@
+{% embed 'uisdk:command' with { options: {"default-value":"dark","default-pages":"theme"} } only %}
+  {% block content %}
+      {% embed 'uisdk:command-input' only %}
+        {% block content %}
+        <input aria-label="Search themes" placeholder="Search themes…" />
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:command-list' only %}
+        {% block content %}
+        {% embed 'uisdk:command-page' only %}
+          {% block content %}
+          {% embed 'uisdk:command-item' with { options: {"value":"theme","page":"theme"} } only %}
+            {% block content -%}
+              Change theme…
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:command-page' with { options: {"value":"theme"} } only %}
+          {% block content %}
+          {% embed 'uisdk:command-item' with { options: {"value":"light"} } only %}
+            {% block content -%}
+              Light
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"dark"} } only %}
+            {% block content -%}
+              Dark
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"system"} } only %}
+            {% block content -%}
+              System
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

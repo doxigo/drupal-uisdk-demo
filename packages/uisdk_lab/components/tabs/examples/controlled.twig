@@ -1,0 +1,44 @@
+<div>
+      <div data-slot="controls">
+        <button type="button">Show Sent Mail</button>
+      </div>
+      {% embed 'uisdk:tabs' with { options: {"default-value":"inbox"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tabs-list' with { attributes: create_attribute({"aria-label":"Mail"}) } only %}
+          {% block content %}
+          {% embed 'uisdk:tabs-tab' with { options: {"value":"inbox"} } only %}
+            {% block content %}
+            <button type="button">Inbox</button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:tabs-tab' with { options: {"value":"drafts"} } only %}
+            {% block content %}
+            <button type="button">Drafts</button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:tabs-tab' with { options: {"value":"sent"} } only %}
+            {% block content %}
+            <button type="button">Sent</button>
+            {% endblock %}
+          {% endembed %}
+          {{ include('uisdk:tabs-indicator', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-panel' with { options: {"value":"inbox"} } only %}
+          {% block content -%}
+            3 unread messages from Hollis Grant and Inès Moreau.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-panel' with { options: {"value":"drafts"} } only %}
+          {% block content -%}
+            2 drafts, the last one edited yesterday at 4:12 PM.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-panel' with { options: {"value":"sent"} } only %}
+          {% block content -%}
+            12 messages sent this week, all delivered.
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

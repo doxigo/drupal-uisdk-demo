@@ -1,0 +1,37 @@
+{% embed 'uisdk:collapsible' with { attributes: create_attribute({"data-variant":"card"}) } only %}
+  {% block content %}
+      <h3>
+        {% embed 'uisdk:collapsible-trigger' only %}
+          {% block content %}
+          <button type="button" aria-expanded="false">
+            <span data-slot="stack">
+              <span>Track parcel</span>
+              <span data-slot="hint" data-show="open">3 updates</span>
+              <span data-slot="hint" data-show="closed">Arrives Thursday</span>
+            </span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          {% endblock %}
+        {% endembed %}
+      </h3>
+      {% embed 'uisdk:collapsible-panel' with { options: {"as-child":true} } only %}
+        {% block content %}
+        <ol hidden>
+          
+                <li data-slot="row">
+                  <span>Out for delivery</span>
+                  <span>07:40</span>
+                </li>
+                <li data-slot="row">
+                  <span>Arrived at the local depot</span>
+                  <span>05:12</span>
+                </li>
+                <li data-slot="row">
+                  <span>Left the sorting center</span>
+                  <span>Wed 21:03</span>
+                </li>
+        </ol>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

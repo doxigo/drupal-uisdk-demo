@@ -1,0 +1,29 @@
+{% embed 'uisdk:toolbar' with { attributes: create_attribute({"aria-label":"Pull request"}) } only %}
+  {% block content %}
+      {% embed 'uisdk:toolbar-button' only %}
+        {% block content %}
+        <button aria-label="Approve">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+        </button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:toolbar-button' only %}
+        {% block content %}
+        <button aria-label="Comment">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"></path></svg>
+        </button>
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:toolbar-separator', {}, with_context = false) }}
+      {% embed 'uisdk:toolbar-link' only %}
+        {% block content %}
+        <a href="#files">Files Changed</a>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:toolbar-link' only %}
+        {% block content %}
+        <a href="#checks">Checks</a>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

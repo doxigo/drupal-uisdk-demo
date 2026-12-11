@@ -1,0 +1,15 @@
+name: UI SDK Lab
+description: Installs the UI SDK base theme and opens the interactive gallery on the front page.
+type: Site
+install:
+  - user
+  - uisdk
+  - uisdk_lab
+config:
+  actions:
+    system.theme:
+      simpleConfigUpdate:
+        default: uisdk_lab
+    system.site:
+      simpleConfigUpdate:
+        page.front: /user/login

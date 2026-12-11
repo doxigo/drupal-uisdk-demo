@@ -1,0 +1,238 @@
+{% embed 'uisdk:calendar' with { options: {"default-month":"2026-10","default-value":"2026-10-16","min":"2024-01-01","max":"2028-12-31"} } only %}
+  {% block content %}
+      <div data-slot="row">
+        {{ include('uisdk:calendar-heading', {}, with_context = false) }}
+        {% embed 'uisdk:select' with { options: {"default-value":"10"} } only %}
+          {% block content %}
+          {% embed 'uisdk:select-trigger' only %}
+            {% block content %}
+            <button aria-label="Month">
+              {{ include('uisdk:select-value', {}, with_context = false) }}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select-content' with { attributes: create_attribute({"hidden":""}) } only %}
+            {% block content %}
+        {% embed 'uisdk:select-item' with { options: {"value":"01"} } only %}
+          {% block content %}
+          January
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:select-item' with { options: {"value":"02"} } only %}
+          {% block content %}
+          February
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:select-item' with { options: {"value":"03"} } only %}
+          {% block content %}
+          March
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:select-item' with { options: {"value":"04"} } only %}
+          {% block content %}
+          April
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:select-item' with { options: {"value":"05"} } only %}
+          {% block content %}
+          May
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:select-item' with { options: {"value":"06"} } only %}
+          {% block content %}
+          June
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:select-item' with { options: {"value":"07"} } only %}
+          {% block content %}
+          July
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:select-item' with { options: {"value":"08"} } only %}
+          {% block content %}
+          August
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:select-item' with { options: {"value":"09"} } only %}
+          {% block content %}
+          September
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:select-item' with { options: {"value":"10"} } only %}
+          {% block content %}
+          October
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:select-item' with { options: {"value":"11"} } only %}
+          {% block content %}
+          November
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:select-item' with { options: {"value":"12"} } only %}
+          {% block content %}
+          December
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:select' with { options: {"default-value":"2026"} } only %}
+          {% block content %}
+          {% embed 'uisdk:select-trigger' only %}
+            {% block content %}
+            <button aria-label="Year">
+              {{ include('uisdk:select-value', {}, with_context = false) }}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select-content' with { attributes: create_attribute({"hidden":""}) } only %}
+            {% block content %}
+        {% embed 'uisdk:select-item' with { options: {"value":"2024"} } only %}
+          {% block content %}
+          2024
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:select-item' with { options: {"value":"2025"} } only %}
+          {% block content %}
+          2025
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:select-item' with { options: {"value":"2026"} } only %}
+          {% block content %}
+          2026
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:select-item' with { options: {"value":"2027"} } only %}
+          {% block content %}
+          2027
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:select-item' with { options: {"value":"2028"} } only %}
+          {% block content %}
+          2028
+          {% embed 'uisdk:select-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </div>
+      {% embed 'uisdk:calendar-grid' only %}
+        {% block content %}
+        {% embed 'uisdk:calendar-weekdays' only %}
+          {% block content %}
+          <template>{{ include('uisdk:calendar-weekday', {}, with_context = false) }}</template>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:calendar-weeks' only %}
+          {% block content %}
+          <template>{{ include('uisdk:calendar-day', {}, with_context = false) }}</template>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

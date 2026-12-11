@@ -1,0 +1,50 @@
+{% embed 'uisdk:drawer' only %}
+  {% block content %}
+      {% embed 'uisdk:drawer-trigger' only %}
+        {% block content -%}
+          <button>Open Drawer</button>
+        {%- endblock %}
+      {% endembed %}
+      {{ include('uisdk:drawer-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+      {% embed 'uisdk:drawer-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        <div data-slot="grip" aria-hidden="true"></div>
+
+        <div data-slot="stack">
+          {% embed 'uisdk:drawer-title' only %}
+            {% block content -%}
+              Move goal
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:drawer-description' only %}
+            {% block content -%}
+              Set your daily activity goal.
+            {%- endblock %}
+          {% endembed %}
+        </div>
+
+        <div data-slot="row">
+          <button type="button" aria-label="Decrease"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path></svg></button>
+          <div data-slot="stack">
+            <div aria-live="polite"></div>
+            <div data-slot="hint">Calories/day</div>
+          </div>
+          <button type="button" aria-label="Increase"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button>
+        </div>
+
+        <div data-slot="stack">
+          {% embed 'uisdk:drawer-close' with { options: {"value":"submit"} } only %}
+            {% block content -%}
+              <button data-variant="solid">Submit</button>
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:drawer-close' only %}
+            {% block content -%}
+              <button>Cancel</button>
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,123 @@
+<div data-slot="row">
+      {% embed 'uisdk:drawer' with { options: {"side":"top"} } only %}
+        {% block content %}
+            {% embed 'uisdk:drawer-trigger' only %}
+              {% block content -%}
+                <button>Top</button>
+              {%- endblock %}
+            {% endembed %}
+            {{ include('uisdk:drawer-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+            {% embed 'uisdk:drawer-content' with { attributes: create_attribute({"hidden":""}) } only %}
+              {% block content %}
+              <div data-slot="stack">
+                {% embed 'uisdk:drawer-title' only %}
+                  {% block content -%}
+                    Notifications
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:drawer-description' only %}
+                  {% block content -%}
+                    You're all caught up.
+                  {%- endblock %}
+                {% endembed %}
+              </div>
+              {% embed 'uisdk:drawer-close' only %}
+                {% block content -%}
+                  <button data-variant="solid">Close</button>
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+      {% endembed %}{% embed 'uisdk:drawer' with { options: {"side":"right","prevent-edge-swipe":true} } only %}
+            {% block content %}
+            {% embed 'uisdk:drawer-trigger' only %}
+              {% block content -%}
+                <button>Right</button>
+              {%- endblock %}
+            {% endembed %}
+            {{ include('uisdk:drawer-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+            {% embed 'uisdk:drawer-content' with { attributes: create_attribute({"hidden":""}) } only %}
+              {% block content %}
+              <div data-slot="stack">
+                {% embed 'uisdk:drawer-title' only %}
+                  {% block content -%}
+                    Cart
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:drawer-description' only %}
+                  {% block content -%}
+                    2 items, $84.00.
+                  {%- endblock %}
+                {% endembed %}
+              </div>
+              {% embed 'uisdk:drawer-close' only %}
+                {% block content -%}
+                  <button data-variant="solid">Close</button>
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}{% embed 'uisdk:drawer' with { options: {"side":"bottom"} } only %}
+            {% block content %}
+            {% embed 'uisdk:drawer-trigger' only %}
+              {% block content -%}
+                <button>Bottom</button>
+              {%- endblock %}
+            {% endembed %}
+            {{ include('uisdk:drawer-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+            {% embed 'uisdk:drawer-content' with { attributes: create_attribute({"hidden":""}) } only %}
+              {% block content %}
+              <div data-slot="stack">
+                {% embed 'uisdk:drawer-title' only %}
+                  {% block content -%}
+                    Share
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:drawer-description' only %}
+                  {% block content -%}
+                    Send this page to your team.
+                  {%- endblock %}
+                {% endembed %}
+              </div>
+              {% embed 'uisdk:drawer-close' only %}
+                {% block content -%}
+                  <button data-variant="solid">Close</button>
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}{% embed 'uisdk:drawer' with { options: {"side":"left","prevent-edge-swipe":true} } only %}
+            {% block content %}
+            {% embed 'uisdk:drawer-trigger' only %}
+              {% block content -%}
+                <button>Left</button>
+              {%- endblock %}
+            {% endembed %}
+            {{ include('uisdk:drawer-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+            {% embed 'uisdk:drawer-content' with { attributes: create_attribute({"hidden":""}) } only %}
+              {% block content %}
+              <div data-slot="stack">
+                {% embed 'uisdk:drawer-title' only %}
+                  {% block content -%}
+                    Menu
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:drawer-description' only %}
+                  {% block content -%}
+                    Jump to a section of the docs.
+                  {%- endblock %}
+                {% endembed %}
+              </div>
+              {% embed 'uisdk:drawer-close' only %}
+                {% block content -%}
+                  <button data-variant="solid">Close</button>
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+    </div>

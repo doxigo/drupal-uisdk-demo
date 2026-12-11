@@ -1,0 +1,103 @@
+{% set instance_id = 'uisdk-number-input-scrub'|clean_unique_id %}
+<div data-slot="card" role="group" aria-labelledby="frame-{{ instance_id }}">
+      <h3 id="frame-{{ instance_id }}">Frame</h3>
+      <div data-slot="grid">
+        
+              {% embed 'uisdk:number-input' with { options: {"default-value":120} } only %}
+                {% block content %}
+                {% embed 'uisdk:number-input-group' only %}
+                  {% block content %}
+                  {% embed 'uisdk:number-input-scrub-area' with { options: {"pixels-per-step":1} } only %}
+                    {% block content %}
+                    <span aria-hidden="true">X</span>
+                    {% embed 'uisdk:number-input-scrub-area-cursor' only %}
+                      {% block content %}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 8 4 4-4 4"></path><path d="M2 12h20"></path><path d="m6 8-4 4 4 4"></path></svg>
+                      {% endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:number-input-control' only %}
+                    {% block content %}
+                    <input aria-label="X position" />
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+            
+              {% embed 'uisdk:number-input' with { options: {"default-value":48} } only %}
+                {% block content %}
+                {% embed 'uisdk:number-input-group' only %}
+                  {% block content %}
+                  {% embed 'uisdk:number-input-scrub-area' with { options: {"pixels-per-step":1} } only %}
+                    {% block content %}
+                    <span aria-hidden="true">Y</span>
+                    {% embed 'uisdk:number-input-scrub-area-cursor' only %}
+                      {% block content %}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 8 4 4-4 4"></path><path d="M2 12h20"></path><path d="m6 8-4 4 4 4"></path></svg>
+                      {% endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:number-input-control' only %}
+                    {% block content %}
+                    <input aria-label="Y position" />
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+            
+              {% embed 'uisdk:number-input' with { options: {"default-value":320,"min":0} } only %}
+                {% block content %}
+                {% embed 'uisdk:number-input-group' only %}
+                  {% block content %}
+                  {% embed 'uisdk:number-input-scrub-area' with { options: {"pixels-per-step":1} } only %}
+                    {% block content %}
+                    <span aria-hidden="true">W</span>
+                    {% embed 'uisdk:number-input-scrub-area-cursor' only %}
+                      {% block content %}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 8 4 4-4 4"></path><path d="M2 12h20"></path><path d="m6 8-4 4 4 4"></path></svg>
+                      {% endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:number-input-control' only %}
+                    {% block content %}
+                    <input aria-label="Width" />
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+            
+              {% embed 'uisdk:number-input' with { options: {"default-value":240,"min":0} } only %}
+                {% block content %}
+                {% embed 'uisdk:number-input-group' only %}
+                  {% block content %}
+                  {% embed 'uisdk:number-input-scrub-area' with { options: {"pixels-per-step":1} } only %}
+                    {% block content %}
+                    <span aria-hidden="true">H</span>
+                    {% embed 'uisdk:number-input-scrub-area-cursor' only %}
+                      {% block content %}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 8 4 4-4 4"></path><path d="M2 12h20"></path><path d="m6 8-4 4 4 4"></path></svg>
+                      {% endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:number-input-control' only %}
+                    {% block content %}
+                    <input aria-label="Height" />
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+            
+      </div>
+    </div>

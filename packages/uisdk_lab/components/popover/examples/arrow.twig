@@ -1,0 +1,29 @@
+<div data-slot="stack">
+      <div data-slot="controls" role="group" aria-label="Side">
+        <button type="button" data-size="sm" value="top" aria-pressed="false">Top</button><button type="button" data-size="sm" value="right" aria-pressed="false">Right</button><button type="button" data-size="sm" value="bottom" aria-pressed="true">Bottom</button><button type="button" data-size="sm" value="left" aria-pressed="false">Left</button>
+      </div>
+      {% embed 'uisdk:popover' only %}
+        {% block content %}
+        {% embed 'uisdk:popover-trigger' only %}
+          {% block content %}
+          <button aria-label="Help"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg></button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:popover-content' with { options: {"side":"bottom","side-offset":10,"arrow-padding":12} } only %}
+          {% block content %}
+          {{ include('uisdk:popover-arrow', {}, with_context = false) }}
+          {% embed 'uisdk:popover-title' only %}
+            {% block content -%}
+              Keyboard shortcuts
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:popover-description' only %}
+            {% block content -%}
+              Press ? anywhere to see them all.
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

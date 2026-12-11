@@ -1,0 +1,69 @@
+{% embed 'uisdk:menu' only %}
+  {% block content %}
+      {% embed 'uisdk:menu-trigger' only %}
+        {% block content %}
+        <button>Panel</button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:menu-content' only %}
+        {% block content %}
+        {% embed 'uisdk:menu-radio-group' with { options: {"default-value":"bottom"}, attributes: create_attribute({"name":"position"}) } only %}
+          {% block content %}
+          {% embed 'uisdk:menu-group-label' only %}
+            {% block content -%}
+              Position
+            {%- endblock %}
+          {% endembed %}
+          
+                {% embed 'uisdk:menu-radio-item' with { options: {"value":"top"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:menu-item-indicator', {}, with_context = false) }}
+                  Top
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:menu-radio-item' with { options: {"value":"bottom"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:menu-item-indicator', {}, with_context = false) }}
+                  Bottom
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:menu-radio-item' with { options: {"value":"right"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:menu-item-indicator', {}, with_context = false) }}
+                  Right
+                  {% endblock %}
+                {% endembed %}
+              
+          {% endblock %}
+        {% endembed %}
+        {{ include('uisdk:menu-separator', {}, with_context = false) }}
+        {% embed 'uisdk:menu-radio-group' with { options: {"default-value":"comfortable"} } only %}
+          {% block content %}
+          {% embed 'uisdk:menu-group-label' only %}
+            {% block content -%}
+              Density
+            {%- endblock %}
+          {% endembed %}
+          
+                {% embed 'uisdk:menu-radio-item' with { options: {"value":"compact"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:menu-item-indicator', {}, with_context = false) }}
+                  Compact
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:menu-radio-item' with { options: {"value":"comfortable"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:menu-item-indicator', {}, with_context = false) }}
+                  Comfortable
+                  {% endblock %}
+                {% endembed %}
+              
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

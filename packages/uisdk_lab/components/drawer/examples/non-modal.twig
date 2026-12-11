@@ -1,0 +1,50 @@
+<div data-slot="stack">
+      <ul data-slot="list" aria-label="Places">
+        <li>
+              <button type="button" data-place="Blue Bottle Coffee">Blue Bottle Coffee<span data-slot="hint">Coffee · 0.2 mi</span></button>
+            </li><li>
+              <button type="button" data-place="Tartine Bakery">Tartine Bakery<span data-slot="hint">Bakery · 0.4 mi</span></button>
+            </li><li>
+              <button type="button" data-place="Dolores Park">Dolores Park<span data-slot="hint">Park · 0.5 mi</span></button>
+            </li><li>
+              <button type="button" data-place="Mission Dolores">Mission Dolores<span data-slot="hint">Landmark · 0.6 mi</span></button>
+            </li><li>
+              <button type="button" data-place="Ritual Coffee Roasters">Ritual Coffee Roasters<span data-slot="hint">Coffee · 0.7 mi</span></button>
+            </li>
+      </ul>
+      {% embed 'uisdk:drawer' with { options: {"snap-points":"0.2,0.6","modal-above":0.2} } only %}
+        {% block content %}
+        {% embed 'uisdk:drawer-trigger' only %}
+          {% block content -%}
+            <button>Get Directions</button>
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:drawer-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+        {% embed 'uisdk:drawer-content' with { attributes: create_attribute({"hidden":""}) } only %}
+          {% block content %}
+          {% embed 'uisdk:drawer-handle' only %}
+            {% block content -%}
+              <button aria-label="Resize"></button>
+            {%- endblock %}
+          {% endembed %}
+          <div data-slot="row">
+            <div data-slot="stack">
+              {{ include('uisdk:drawer-title', {}, with_context = false) }}
+              {{ include('uisdk:drawer-description', {}, with_context = false) }}
+            </div>
+            {% embed 'uisdk:drawer-close' only %}
+              {% block content -%}
+                <button>Done</button>
+              {%- endblock %}
+            {% endembed %}
+          </div>
+          <ol data-slot="stack">
+            <li>Head north on Valencia St.</li>
+            <li>Turn left onto 18th St.</li>
+            <li></li>
+          </ol>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

@@ -1,0 +1,113 @@
+{% embed 'uisdk:tree' with { options: {"mode":"none","current":"tree"}, attributes: create_attribute({"aria-label":"Docs"}) } only %}
+  {% block content %}
+      
+      {% embed 'uisdk:tree-item' with { options: {"value":"getting-started"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+      {% embed 'uisdk:tree-item-indicator' only %}
+        {% block content -%}
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+        {%- endblock %}
+      {% endembed %}
+      Getting started
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tree-group' only %}
+          {% block content %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"introduction"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' with { options: {"as-child":true} } only %}
+          {% block content -%}
+            <a href="#introduction">
+      
+      Introduction</a>
+          {%- endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"installation"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' with { options: {"as-child":true} } only %}
+          {% block content -%}
+            <a href="#installation">
+      
+      Installation</a>
+          {%- endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"components"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+      {% embed 'uisdk:tree-item-indicator' only %}
+        {% block content -%}
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+        {%- endblock %}
+      {% endembed %}
+      Components
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tree-group' only %}
+          {% block content %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"accordion"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' with { options: {"as-child":true} } only %}
+          {% block content -%}
+            <a href="#accordion">
+      
+      Accordion</a>
+          {%- endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"dialog"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' with { options: {"as-child":true} } only %}
+          {% block content -%}
+            <a href="#dialog">
+      
+      Dialog</a>
+          {%- endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"tree"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' with { options: {"as-child":true} } only %}
+          {% block content -%}
+            <a href="#tree">
+      
+      Tree</a>
+          {%- endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"changelog"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' with { options: {"as-child":true} } only %}
+          {% block content -%}
+            <a href="#changelog">
+      
+      Changelog</a>
+          {%- endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

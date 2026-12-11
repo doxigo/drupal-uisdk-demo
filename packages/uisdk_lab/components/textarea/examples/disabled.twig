@@ -1,0 +1,14 @@
+{% embed 'uisdk:field' with { options: {"disabled":true} } only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Reply
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:textarea' only %}
+        {% block content %}
+        <textarea>Replies are closed for this thread.</textarea>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,45 @@
+{% embed 'uisdk:menu' only %}
+  {% block content %}
+      {% embed 'uisdk:menu-trigger' only %}
+        {% block content %}
+        <button>File</button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:menu-content' only %}
+        {% block content %}
+        {% embed 'uisdk:menu-item' with { options: {"value":"new-tab","shortcut":"mod+t"} } only %}
+          {% block content -%}
+            New tab
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:menu-item' with { options: {"value":"new-window","shortcut":"mod+n"} } only %}
+          {% block content -%}
+            New window
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:menu-item' with { options: {"value":"open","shortcut":"mod+o"} } only %}
+          {% block content -%}
+            Open…
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:menu-separator', {}, with_context = false) }}
+        {% embed 'uisdk:menu-item' with { options: {"value":"save","shortcut":"mod+s"} } only %}
+          {% block content -%}
+            Save
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:menu-item' with { options: {"value":"save-as","shortcut":"mod+shift+s"} } only %}
+          {% block content -%}
+            Save as…
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:menu-separator', {}, with_context = false) }}
+        {% embed 'uisdk:menu-item' with { options: {"value":"print","shortcut":"mod+p"} } only %}
+          {% block content -%}
+            Print…
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,9 @@
+site:
+  css:
+    base:
+      css/site.css: {}
+      # css/tailwind.css: {}
+
+appearance:
+  dependencies:
+    - uisdk/layered-appearance

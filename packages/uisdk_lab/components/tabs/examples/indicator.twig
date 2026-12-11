@@ -1,0 +1,50 @@
+<div>
+      <div data-slot="controls" role="group" aria-label="Orientation">
+        
+              <button type="button" data-size="sm" value="horizontal" aria-pressed="true">
+                Horizontal
+              </button>
+              <button type="button" data-size="sm" value="vertical" aria-pressed="false">
+                Vertical
+              </button>
+      </div>
+      {% embed 'uisdk:tabs' with { options: {"default-value":"music","orientation":"horizontal"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tabs-list' with { attributes: create_attribute({"aria-label":"Library"}) } only %}
+          {% block content %}
+          {% embed 'uisdk:tabs-tab' with { options: {"value":"music"} } only %}
+            {% block content %}
+            <button type="button">Music</button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:tabs-tab' with { options: {"value":"podcasts"} } only %}
+            {% block content %}
+            <button type="button">Podcasts</button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:tabs-tab' with { options: {"value":"audiobooks"} } only %}
+            {% block content %}
+            <button type="button">Audiobooks</button>
+            {% endblock %}
+          {% endembed %}
+          {{ include('uisdk:tabs-indicator', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-panel' with { options: {"value":"music"} } only %}
+          {% block content -%}
+            312 songs in 24 albums, synced to this device.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-panel' with { options: {"value":"podcasts"} } only %}
+          {% block content -%}
+            8 shows you follow, with 3 new episodes.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-panel' with { options: {"value":"audiobooks"} } only %}
+          {% block content -%}
+            2 books in progress, 6 hours left in total.
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

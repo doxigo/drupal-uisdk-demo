@@ -1,0 +1,128 @@
+<div>
+      <div data-slot="controls">
+        <button type="button" data-action="expand">Expand all</button>
+        <button type="button" data-action="collapse">Collapse all</button>
+      </div>
+      <div data-slot="scroll">
+        {% embed 'uisdk:accordion' with { options: {"multiple":true} } only %}
+          {% block content %}
+          
+                {% embed 'uisdk:accordion-item' with { options: {"value":"week-1"} } only %}
+                  {% block content %}
+                  {% embed 'uisdk:accordion-header' only %}
+                    {% block content %}
+                    <h3>
+                      {% embed 'uisdk:accordion-trigger' only %}
+                        {% block content %}
+                        <button type="button" aria-expanded="false">
+                          Week 1: Foundations
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                        </button>
+                        {% endblock %}
+                      {% endembed %}
+                    </h3>
+                    {% endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                    {% block content %}
+                    Set up your editor, meet the command line and write your first script.
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:accordion-item' with { options: {"value":"week-2"} } only %}
+                  {% block content %}
+                  {% embed 'uisdk:accordion-header' only %}
+                    {% block content %}
+                    <h3>
+                      {% embed 'uisdk:accordion-trigger' only %}
+                        {% block content %}
+                        <button type="button" aria-expanded="false">
+                          Week 2: Data and types
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                        </button>
+                        {% endblock %}
+                      {% endembed %}
+                    </h3>
+                    {% endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                    {% block content %}
+                    Strings, numbers, lists and objects, and how to tell them apart when a program runs.
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:accordion-item' with { options: {"value":"week-3"} } only %}
+                  {% block content %}
+                  {% embed 'uisdk:accordion-header' only %}
+                    {% block content %}
+                    <h3>
+                      {% embed 'uisdk:accordion-trigger' only %}
+                        {% block content %}
+                        <button type="button" aria-expanded="false">
+                          Week 3: Control flow
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                        </button>
+                        {% endblock %}
+                      {% endembed %}
+                    </h3>
+                    {% endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                    {% block content %}
+                    Conditions, loops and functions. The project this week is a small text adventure.
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:accordion-item' with { options: {"value":"week-4"} } only %}
+                  {% block content %}
+                  {% embed 'uisdk:accordion-header' only %}
+                    {% block content %}
+                    <h3>
+                      {% embed 'uisdk:accordion-trigger' only %}
+                        {% block content %}
+                        <button type="button" aria-expanded="false">
+                          Week 4: Working with files
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                        </button>
+                        {% endblock %}
+                      {% endembed %}
+                    </h3>
+                    {% endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                    {% block content %}
+                    Read and write files, parse CSV and JSON, and handle the errors that come with them.
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:accordion-item' with { options: {"value":"week-5"} } only %}
+                  {% block content %}
+                  {% embed 'uisdk:accordion-header' only %}
+                    {% block content %}
+                    <h3>
+                      {% embed 'uisdk:accordion-trigger' only %}
+                        {% block content %}
+                        <button type="button" aria-expanded="false">
+                          Week 5: Final project
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                        </button>
+                        {% endblock %}
+                      {% endembed %}
+                    </h3>
+                    {% endblock %}
+                  {% endembed %}
+                  {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                    {% block content %}
+                    Build a tool you'll use yourself, then present it to the group in a five-minute demo.
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </div>
+    </div>

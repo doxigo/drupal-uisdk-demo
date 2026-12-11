@@ -1,0 +1,19 @@
+{% embed 'uisdk:field' with { options: {"name":"bio"} } only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Bio
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:textarea' only %}
+        {% block content %}
+        <textarea maxlength="160">Product designer in Lisbon. I write about type and interfaces.</textarea>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field-description' only %}
+        {% block content -%}
+          62 / 160 characters
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

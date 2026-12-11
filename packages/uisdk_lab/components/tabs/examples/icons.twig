@@ -1,0 +1,59 @@
+{% embed 'uisdk:tabs' with { options: {"default-value":"inbox"} } only %}
+  {% block content %}
+      {% embed 'uisdk:tabs-list' with { attributes: create_attribute({"aria-label":"Mail"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"inbox"} } only %}
+          {% block content %}
+          <button type="button">
+            {% embed 'uisdk:tabs-tab-icon' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+              {%- endblock %}
+            {% endembed %}
+            Inbox
+          </button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"replies"} } only %}
+          {% block content %}
+          <button type="button">
+            {% embed 'uisdk:tabs-tab-icon' with { options: {"mirror":true} } only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 18v-2a4 4 0 0 0-4-4H4"></path><path d="m9 17-5-5 5-5"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            Replies
+          </button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"archive"} } only %}
+          {% block content %}
+          <button type="button">
+            {% embed 'uisdk:tabs-tab-icon' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="5" x="2" y="3" rx="1"></rect><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"></path><path d="M10 12h4"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            Archive
+          </button>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"inbox"} } only %}
+        {% block content -%}
+          3 new messages from Inès Moreau and Kofi Mensah.
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"replies"} } only %}
+        {% block content -%}
+          Wren Takahashi replied to your message about the launch.
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"archive"} } only %}
+        {% block content -%}
+          Messages you archived stay here and in search.
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,25 @@
+{% embed 'uisdk:resizable' only %}
+  {% block content %}
+      {% embed 'uisdk:resizable-panel' with { options: {"default-size":35,"min-size":20} } only %}
+        {% block content %}
+        <h3>Channels</h3>
+        <ul>
+          <li>general</li>
+          <li>design</li>
+          <li>releases</li>
+        </ul>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:resizable-handle' with { attributes: create_attribute({"aria-label":"Resize channels"}) } only %}
+        {% block content -%}
+          <div></div>
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:resizable-panel' with { options: {"default-size":65,"min-size":20} } only %}
+        {% block content %}
+        <h3>general</h3>
+        <span data-slot="hint">Kofi Mensah: The release notes are ready.</span>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

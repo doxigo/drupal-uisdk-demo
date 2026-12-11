@@ -1,0 +1,96 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Languages
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:select' with { options: {"multiple":true,"default-value":"en, ja","placeholder":"Select languages"} } only %}
+        {% block content %}
+        {% embed 'uisdk:select-trigger' only %}
+          {% block content %}
+          <button>
+            {% embed 'uisdk:select-value' only %}
+              {% block content -%}
+                English, Japanese
+              {%- endblock %}
+            {% endembed %}
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:select-content' only %}
+          {% block content %}
+          
+                {% embed 'uisdk:select-item' with { options: {"value":"en"} } only %}
+                  {% block content %}
+                  English
+                  {% embed 'uisdk:select-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:select-item' with { options: {"value":"fr"} } only %}
+                  {% block content %}
+                  French
+                  {% embed 'uisdk:select-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:select-item' with { options: {"value":"de"} } only %}
+                  {% block content %}
+                  German
+                  {% embed 'uisdk:select-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:select-item' with { options: {"value":"ja"} } only %}
+                  {% block content %}
+                  Japanese
+                  {% embed 'uisdk:select-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:select-item' with { options: {"value":"pt"} } only %}
+                  {% block content %}
+                  Portuguese
+                  {% embed 'uisdk:select-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:select-item' with { options: {"value":"es"} } only %}
+                  {% block content %}
+                  Spanish
+                  {% embed 'uisdk:select-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

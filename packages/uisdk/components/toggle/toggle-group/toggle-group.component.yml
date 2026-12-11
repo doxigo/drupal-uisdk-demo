@@ -1,0 +1,25 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Toggle group"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        value: {"type":"string"}
+        default-value: {"type":"string"}
+        multiple: {"type":"boolean"}
+        deselectable: {"type":"boolean"}
+        disabled: {"type":"boolean"}
+        orientation: {"enum":["horizontal","vertical"]}
+        loop: {"type":"boolean"}
+        debug: {"type":"boolean"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/toggle

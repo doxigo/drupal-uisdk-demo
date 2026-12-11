@@ -1,0 +1,26 @@
+{
+  "name": "uisdk-drupal-lab",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/catalog.test.cjs",
+    "build": "node scripts/build-demo-styles.mjs && npm run build:highlight && npm run build:sink",
+    "build:css": "tailwindcss -i src/site.css -o css/tailwind.css --minify",
+    "watch": "tailwindcss -i src/site.css -o css/tailwind.css --watch",
+    "build:highlight": "esbuild js/highlight-twig.js --bundle --format=esm --minify --outfile=assets/highlight-twig.js",
+    "sync:demos": "node scripts/sync-demos.mjs && npm run build",
+    "build:sink": "esbuild components/sink/reference.tsx --bundle --jsx=automatic --format=esm --minify --legal-comments=linked --outfile=assets/sink-reference.js"
+  },
+  "devDependencies": {
+    "@phosphor-icons/react": "^2.1.10",
+    "@tailwindcss/cli": "4.3.5",
+    "@ui-sdk/react": "latest",
+    "esbuild": "0.28.2",
+    "lucide": "1.54.0",
+    "parse5": "8.0.1",
+    "prismjs": "1.30.0",
+    "puppeteer-core": "25.19.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "4.3.5"
+  }
+}

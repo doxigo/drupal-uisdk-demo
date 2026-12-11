@@ -1,0 +1,56 @@
+<form data-slot="stack">
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Order updates
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field-description' only %}
+          {% block content -%}
+            Choose how we tell you about your orders.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:radio-group' with { options: {"name":"updates","required":true} } only %}
+          {% block content %}
+          
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"email"} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  Email only
+                </label>
+              
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"sms"} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  SMS only
+                </label>
+              
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"both"} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  Email and SMS
+                </label>
+              
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field-error' only %}
+          {% block content -%}
+            Choose how to get order updates.
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <div data-slot="row">
+        <button type="submit" data-variant="solid">Save</button>
+      </div>
+    </form>

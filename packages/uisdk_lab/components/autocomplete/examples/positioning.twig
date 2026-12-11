@@ -1,0 +1,56 @@
+<div id="autocomplete-positioning-box" data-slot="card">
+      {% embed 'uisdk:autocomplete' with { options: {"modal":"pointer","container":"#autocomplete-positioning-box"} } only %}
+        {% block content %}
+        <div data-slot="stack">
+          {% embed 'uisdk:autocomplete-label' only %}
+            {% block content -%}
+              Fruit
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:autocomplete-input' only %}
+            {% block content %}
+            <input />
+            {% endblock %}
+          {% endembed %}
+        </div>
+        {% embed 'uisdk:autocomplete-content' with { options: {"side":"top","align":"end","side-offset":10,"align-offset":-4,"collision-padding":8,"anchor":"#autocomplete-positioning-box","keep-mounted":true}, attributes: create_attribute({"hidden":""}) } only %}
+          {% block content %}
+          {% embed 'uisdk:autocomplete-empty' only %}
+            {% block content -%}
+              No fruits found.
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:autocomplete-list' only %}
+            {% block content %}
+            {% embed 'uisdk:autocomplete-item' with { options: {"value":"Apple"} } only %}
+              {% block content -%}
+                Apple
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Apricot"} } only %}
+              {% block content -%}
+                Apricot
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Avocado"} } only %}
+              {% block content -%}
+                Avocado
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Banana"} } only %}
+              {% block content -%}
+                Banana
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Blackberry"} } only %}
+              {% block content -%}
+                Blackberry
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"Blueberry"} } only %}
+              {% block content -%}
+                Blueberry
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

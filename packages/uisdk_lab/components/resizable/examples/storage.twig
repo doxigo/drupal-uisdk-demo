@@ -1,0 +1,21 @@
+{% embed 'uisdk:resizable' with { options: {"auto-save-id":"docs-storage"} } only %}
+  {% block content %}
+    {% embed 'uisdk:resizable-panel' with { options: {"id":"session-chats","default-size":35,"min-size":20} } only %}
+      {% block content %}
+      <h3>Messages</h3>
+      <ul>
+        <li>Inès Moreau</li>
+        <li>Kofi Mensah</li>
+        <li>Wren Takahashi</li>
+      </ul>
+      {% endblock %}
+    {% endembed %}
+    {{ include('uisdk:resizable-handle', { attributes: create_attribute({"aria-label":"Resize messages"}) }, with_context = false) }}
+    {% embed 'uisdk:resizable-panel' with { options: {"id":"session-thread","min-size":20} } only %}
+      {% block content %}
+      <h3>Inès Moreau</h3>
+      <span data-slot="hint">Can we move the review to Friday?</span>
+      {% endblock %}
+    {% endembed %}
+    {% endblock %}
+{% endembed %}

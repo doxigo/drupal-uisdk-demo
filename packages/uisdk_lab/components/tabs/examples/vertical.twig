@@ -1,0 +1,38 @@
+{% embed 'uisdk:tabs' with { options: {"default-value":"general","orientation":"vertical"} } only %}
+  {% block content %}
+      {% embed 'uisdk:tabs-list' with { attributes: create_attribute({"aria-label":"Preferences"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"general"} } only %}
+          {% block content %}
+          <button type="button">General</button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"security"} } only %}
+          {% block content %}
+          <button type="button">Security</button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"integrations"} } only %}
+          {% block content %}
+          <button type="button">Integrations</button>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"general"} } only %}
+        {% block content -%}
+          Choose your language, time zone and the page you start on.
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"security"} } only %}
+        {% block content -%}
+          Manage passkeys, signed-in sessions and recovery codes.
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"integrations"} } only %}
+        {% block content -%}
+          Connect your calendar and chat apps to get reminders.
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

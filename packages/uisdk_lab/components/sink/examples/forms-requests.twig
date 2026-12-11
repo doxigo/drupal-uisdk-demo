@@ -1,0 +1,31 @@
+{{ attach_library('uisdk_lab/sink-requests') }}
+<div class="sink-stage">
+  {% embed 'uisdk:field' with {
+    options: {name: 'requests'}, attributes: create_attribute({class: ['fm-req']}),
+  } only %}
+    {% block content %}
+      {% from '@uisdk_lab/components/sink/icons.twig' import icon %}
+      {% set note = 'Arriving on the 23:40 train from Milan.' %}
+      <div class="fm-field-head">
+        {{ include('uisdk:field-label', {
+          attributes: create_attribute({class: ['b-label']}), content: 'Special requests',
+        }, with_context = false) }}
+        {{ include('uisdk:field-description', {
+          attributes: create_attribute({class: ['fm-req-count']}), content: note|length ~ '/200',
+        }, with_context = false) }}
+      </div>
+      {% embed 'uisdk:textarea' with {options: {'auto-resize': true}, note: note} only %}
+        {% block content %}
+          <textarea class="b-input fm-req-area" maxlength="200" placeholder="Anything that helps the hotel prepare">{{ note }}</textarea>
+        {% endblock %}
+      {% endembed %}
+      <div class="fm-req-chips">
+        {% for suggestion in ['Late check-in', 'Quiet room', 'Extra pillows'] %}
+          <button type="button" class="fm-chip" data-suggestion="{{ suggestion }}">
+            {{ icon('plus', 14, 'sink-add') }}{{ icon('check', 14, 'sink-added') }}{{ suggestion }}
+          </button>
+        {% endfor %}
+      </div>
+    {% endblock %}
+  {% endembed %}
+</div>

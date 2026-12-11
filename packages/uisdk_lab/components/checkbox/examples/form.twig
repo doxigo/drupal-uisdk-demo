@@ -1,0 +1,56 @@
+<form data-slot="stack">
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:checkbox' with { options: {"name":"terms","value":"yes","required":true} } only %}
+          {% block content %}
+          {% embed 'uisdk:checkbox-indicator' only %}
+            {% block content %}
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        <div data-slot="stack">
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Accept terms and conditions
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:field-description' only %}
+            {% block content -%}
+              You agree to our Terms of Service and Privacy Policy.
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:checkbox' with { options: {"name":"newsletter","value":"weekly","default-checked":true} } only %}
+          {% block content %}
+          {% embed 'uisdk:checkbox-indicator' only %}
+            {% block content %}
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        <div data-slot="stack">
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Send me the weekly newsletter
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:field-description' only %}
+            {% block content -%}
+              Product news and tips, once a week. Unsubscribe anytime.
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      <div data-slot="row">
+        <button type="submit">Create Account</button>
+        <button type="reset">Reset</button>
+      </div>
+    </form>

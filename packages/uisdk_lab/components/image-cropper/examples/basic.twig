@@ -1,0 +1,88 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        {% embed 'uisdk:select' with { options: {"default-value":"free"} } only %}
+          {% block content %}
+          {% embed 'uisdk:select-trigger' only %}
+            {% block content %}
+            <button aria-label="Aspect ratio">
+              {{ include('uisdk:select-value', {}, with_context = false) }}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:select-content' only %}
+            {% block content %}
+            
+                  {% embed 'uisdk:select-item' with { options: {"value":"free"} } only %}
+                    {% block content %}
+                    Free
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-item' with { options: {"value":"square"} } only %}
+                    {% block content %}
+                    Square
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-item' with { options: {"value":"landscape"} } only %}
+                    {% block content %}
+                    4:3
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+                  {% embed 'uisdk:select-item' with { options: {"value":"wide"} } only %}
+                    {% block content %}
+                    16:9
+                    {% embed 'uisdk:select-item-indicator' only %}
+                      {% block content -%}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {%- endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        <button type="button" data-variant="solid">Crop</button>
+      </div>
+      {% embed 'uisdk:image-cropper' with { options: {"src":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%3E%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22%23e5e5e5%22%2F%3E%3Ccircle%20cx%3D%22460%22%20cy%3D%22150%22%20r%3D%2256%22%20fill%3D%22%23fafafa%22%2F%3E%3Cpath%20d%3D%22M0%20280%20120%20170l110%20100%20120-130%20130%20125%2090-60%2070%2040v175H0z%22%20fill%3D%22%23a3a3a3%22%2F%3E%3Cpath%20d%3D%22M0%20330l160-80%20120%2070%20150-80%20210%2085v95H0z%22%20fill%3D%22%23525252%22%2F%3E%3Cpath%20d%3D%22M0%20380q160-35%20320-10t320-5v55H0z%22%20fill%3D%22%23262626%22%2F%3E%3C%2Fsvg%3E","min-width":64,"min-height":64}, attributes: create_attribute({"aria-label":"Photo"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:image-cropper-viewport' only %}
+          {% block content %}
+          {% embed 'uisdk:image-cropper-image' only %}
+            {% block content -%}
+              <img alt="Mountains at sunset" />
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:image-cropper-selection' only %}
+            {% block content %}
+            {{ include('uisdk:image-cropper-grid', {}, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+          {{ include('uisdk:image-cropper-handle', { options: {"position":"nw"} }, with_context = false) }}{{ include('uisdk:image-cropper-handle', { options: {"position":"n"} }, with_context = false) }}{{ include('uisdk:image-cropper-handle', { options: {"position":"ne"} }, with_context = false) }}{{ include('uisdk:image-cropper-handle', { options: {"position":"e"} }, with_context = false) }}{{ include('uisdk:image-cropper-handle', { options: {"position":"se"} }, with_context = false) }}{{ include('uisdk:image-cropper-handle', { options: {"position":"s"} }, with_context = false) }}{{ include('uisdk:image-cropper-handle', { options: {"position":"sw"} }, with_context = false) }}{{ include('uisdk:image-cropper-handle', { options: {"position":"w"} }, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <div data-slot="image-cropper-result">
+        <img alt="Your crop" hidden />
+      </div>
+    </div>

@@ -1,0 +1,47 @@
+<div data-slot="stack">
+      
+            {% embed 'uisdk:field' with { attributes: create_attribute({"data-variant":"card"}) } only %}
+              {% block content %}
+              <div data-slot="stack">
+                {% embed 'uisdk:field-label' only %}
+                  {% block content -%}
+                    Public profile
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:field-description' only %}
+                  {% block content -%}
+                    Anyone can see your name and photo.
+                  {%- endblock %}
+                {% endembed %}
+              </div>
+              {% embed 'uisdk:switch' only %}
+                {% block content %}
+                {{ include('uisdk:switch-thumb', {}, with_context = false) }}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+          
+            {% embed 'uisdk:field' with { attributes: create_attribute({"data-variant":"card"}) } only %}
+              {% block content %}
+              <div data-slot="stack">
+                {% embed 'uisdk:field-label' only %}
+                  {% block content -%}
+                    Show activity status
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:field-description' only %}
+                  {% block content -%}
+                    Teammates can see when you're online.
+                  {%- endblock %}
+                {% endembed %}
+              </div>
+              {% embed 'uisdk:switch' with { options: {"default-checked":true} } only %}
+                {% block content %}
+                {{ include('uisdk:switch-thumb', {}, with_context = false) }}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+          
+    </div>

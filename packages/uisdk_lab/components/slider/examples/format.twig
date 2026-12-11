@@ -1,0 +1,138 @@
+<div data-slot="stack">
+      
+            {% embed 'uisdk:field' only %}
+              {% block content %}
+              {% embed 'uisdk:slider' with { options: {"default-value":40,"max":100,"step":1} } only %}
+                {% block content %}
+                <div data-slot="row">
+                  {% embed 'uisdk:field-label' only %}
+                    {% block content -%}
+                      Budget
+                    {%- endblock %}
+                  {% endembed %}
+                  {{ include('uisdk:slider-value', {}, with_context = false) }}
+                </div>
+                {% embed 'uisdk:slider-control' only %}
+                  {% block content %}
+                  {% embed 'uisdk:slider-track' only %}
+                    {% block content %}
+                    {{ include('uisdk:slider-indicator', {}, with_context = false) }}
+                    {{ include('uisdk:slider-thumb', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+          
+            {% embed 'uisdk:field' only %}
+              {% block content %}
+              {% embed 'uisdk:slider' with { options: {"default-value":0.6,"max":1,"step":0.01} } only %}
+                {% block content %}
+                <div data-slot="row">
+                  {% embed 'uisdk:field-label' only %}
+                    {% block content -%}
+                      Opacity
+                    {%- endblock %}
+                  {% endembed %}
+                  {{ include('uisdk:slider-value', {}, with_context = false) }}
+                </div>
+                {% embed 'uisdk:slider-control' only %}
+                  {% block content %}
+                  {% embed 'uisdk:slider-track' only %}
+                    {% block content %}
+                    {{ include('uisdk:slider-indicator', {}, with_context = false) }}
+                    {{ include('uisdk:slider-thumb', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+          
+            {% embed 'uisdk:field' only %}
+              {% block content %}
+              {% embed 'uisdk:slider' with { options: {"default-value":20,"max":50,"step":0.5} } only %}
+                {% block content %}
+                <div data-slot="row">
+                  {% embed 'uisdk:field-label' only %}
+                    {% block content -%}
+                      Weight
+                    {%- endblock %}
+                  {% endembed %}
+                  {{ include('uisdk:slider-value', {}, with_context = false) }}
+                </div>
+                {% embed 'uisdk:slider-control' only %}
+                  {% block content %}
+                  {% embed 'uisdk:slider-track' only %}
+                    {% block content %}
+                    {{ include('uisdk:slider-indicator', {}, with_context = false) }}
+                    {{ include('uisdk:slider-thumb', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+          
+            {% embed 'uisdk:field' only %}
+              {% block content %}
+              {% embed 'uisdk:slider' with { options: {"default-value":90,"max":600,"step":15} } only %}
+                {% block content %}
+                <div data-slot="row">
+                  {% embed 'uisdk:field-label' only %}
+                    {% block content -%}
+                      Duration
+                    {%- endblock %}
+                  {% endembed %}
+                  {{ include('uisdk:slider-value', {}, with_context = false) }}
+                </div>
+                {% embed 'uisdk:slider-control' only %}
+                  {% block content %}
+                  {% embed 'uisdk:slider-track' only %}
+                    {% block content %}
+                    {{ include('uisdk:slider-indicator', {}, with_context = false) }}
+                    {{ include('uisdk:slider-thumb', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+          
+            {% embed 'uisdk:field' only %}
+              {% block content %}
+              {% embed 'uisdk:slider' with { options: {"default-value":40,"max":100,"step":1,"locale":"de-DE"} } only %}
+                {% block content %}
+                <div data-slot="row">
+                  {% embed 'uisdk:field-label' only %}
+                    {% block content -%}
+                      Preis
+                    {%- endblock %}
+                  {% endembed %}
+                  {{ include('uisdk:slider-value', {}, with_context = false) }}
+                </div>
+                {% embed 'uisdk:slider-control' only %}
+                  {% block content %}
+                  {% embed 'uisdk:slider-track' only %}
+                    {% block content %}
+                    {{ include('uisdk:slider-indicator', {}, with_context = false) }}
+                    {{ include('uisdk:slider-thumb', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+          
+    </div>

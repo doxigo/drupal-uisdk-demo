@@ -1,0 +1,20 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Toolbar input"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        disabled: {"type":"boolean"}
+        focusable-when-disabled: {"type":"boolean"}
+        for: {"type":"string"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/toolbar

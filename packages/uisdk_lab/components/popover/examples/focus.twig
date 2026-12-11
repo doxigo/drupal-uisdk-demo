@@ -1,0 +1,109 @@
+<div data-slot="row">
+      {% embed 'uisdk:popover' only %}
+        {% block content %}
+        {% embed 'uisdk:popover-trigger' only %}
+          {% block content %}
+          <button>Rename</button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:popover-content' only %}
+          {% block content %}
+          {% embed 'uisdk:popover-title' only %}
+            {% block content -%}
+              Rename file
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:popover-description' only %}
+            {% block content -%}
+              Focus starts in the first field.
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:field' only %}
+            {% block content %}
+            {% embed 'uisdk:field-label' only %}
+              {% block content -%}
+                Name
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:input' only %}
+              {% block content %}
+              <input value="Q3 roadmap.pdf" />
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          <div data-slot="row">
+            {% embed 'uisdk:popover-close' only %}
+              {% block content %}
+              <button>Cancel</button>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:popover-close' only %}
+              {% block content %}
+              <button data-variant="solid">Save</button>
+              {% endblock %}
+            {% endembed %}
+          </div>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:popover' only %}
+        {% block content %}
+        {% embed 'uisdk:popover-trigger' only %}
+          {% block content %}
+          <button>Publish</button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:popover-content' with { options: {"initial-focus":"[data-autofocus]"} } only %}
+          {% block content %}
+          {% embed 'uisdk:popover-title' only %}
+            {% block content -%}
+              Publish changes?
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:popover-description' only %}
+            {% block content -%}
+              Focus starts on Publish, not Cancel.
+            {%- endblock %}
+          {% endembed %}
+          <div data-slot="row">
+            {% embed 'uisdk:popover-close' only %}
+              {% block content %}
+              <button>Cancel</button>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:popover-close' only %}
+              {% block content %}
+              <button data-autofocus data-variant="solid">Publish</button>
+              {% endblock %}
+            {% endembed %}
+          </div>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:popover' only %}
+        {% block content %}
+        {% embed 'uisdk:popover-trigger' only %}
+          {% block content %}
+          <button>Status</button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:popover-content' with { options: {"initial-focus":"none","final-focus":"none"} } only %}
+          {% block content %}
+          {% embed 'uisdk:popover-title' only %}
+            {% block content -%}
+              All systems normal
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:popover-description' only %}
+            {% block content -%}
+              Focus stays on the trigger.
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

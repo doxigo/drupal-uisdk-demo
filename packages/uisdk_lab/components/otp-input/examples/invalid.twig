@@ -1,0 +1,28 @@
+{% embed 'uisdk:field' with { options: {"invalid":true} } only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Verification code
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:otp-input' with { options: {"default-value":"482913"} } only %}
+        {% block content %}
+        {% embed 'uisdk:otp-input-group' only %}
+          {% block content %}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field-error' only %}
+        {% block content -%}
+          That code has expired. Request a new one.
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

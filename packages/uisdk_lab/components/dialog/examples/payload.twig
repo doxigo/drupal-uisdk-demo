@@ -1,0 +1,31 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button type="button">Open from Code</button>
+      </div>
+      <ul data-slot="list"></ul>
+      {% embed 'uisdk:dialog' with { attributes: create_attribute({"id":"invoice-reminder"}) } only %}
+        {% block content %}
+        {{ include('uisdk:dialog-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+        {% embed 'uisdk:dialog-content' with { attributes: create_attribute({"hidden":""}) } only %}
+          {% block content %}
+          <div data-slot="stack">
+            {{ include('uisdk:dialog-title', {}, with_context = false) }}
+            {{ include('uisdk:dialog-description', {}, with_context = false) }}
+          </div>
+          <div data-slot="row">
+            {% embed 'uisdk:dialog-close' only %}
+              {% block content %}
+              <button>Cancel</button>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:dialog-close' with { options: {"value":"send"} } only %}
+              {% block content %}
+              <button data-variant="solid">Send reminder</button>
+              {% endblock %}
+            {% endembed %}
+          </div>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

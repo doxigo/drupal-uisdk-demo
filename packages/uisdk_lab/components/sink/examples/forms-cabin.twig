@@ -1,0 +1,31 @@
+{{ attach_library('uisdk_lab/sink') }}
+<div class="sink-stage">
+  {% embed 'uisdk:radio-group' with {
+    options: {'default-value': 'premium'},
+    attributes: create_attribute({class: ['fm-cabins'], 'aria-label': 'Cabin'}),
+  } only %}
+    {% block content %}
+      {% from '@uisdk_lab/components/sink/icons.twig' import icon %}
+      {% set cabins = [
+        {value: 'economy', label: 'Economy', price: '$412', icon: 'seat'},
+        {value: 'premium', label: 'Premium', price: '$689', icon: 'armchair'},
+        {value: 'business', label: 'Business', price: '$1,940', icon: 'bed'},
+      ] %}
+      {% for cabin in cabins %}
+        <label class="fm-cabin">
+          <span class="fm-cabin-top">
+            {{ icon(cabin.icon, 16) }}
+            {{ include('uisdk:radio', {
+              options: {value: cabin.value}, attributes: create_attribute({class: ['fm-dot']}),
+              content: include('uisdk:radio-indicator', {
+                attributes: create_attribute({class: ['fm-dot-in']}),
+              }, with_context = false),
+            }, with_context = false) }}
+          </span>
+          <span class="fm-cabin-name">{{ cabin.label }}</span>
+          <span class="fm-cabin-price">{{ cabin.price }}</span>
+        </label>
+      {% endfor %}
+    {% endblock %}
+  {% endembed %}
+</div>

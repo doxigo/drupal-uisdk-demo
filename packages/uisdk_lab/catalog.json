@@ -1,0 +1,4205 @@
+{
+    "accordion": {
+        "parts": [
+            {
+                "tag": "ui-accordion",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "multiple",
+                    "collapsible",
+                    "disabled",
+                    "keep-mounted",
+                    "hidden-until-found",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange"
+                ]
+            },
+            {
+                "tag": "ui-accordion-item",
+                "attributes": [
+                    "value",
+                    "disabled",
+                    "for",
+                    "as-child"
+                ],
+                "events": [
+                    "openchange",
+                    "openchangecomplete"
+                ]
+            },
+            {
+                "tag": "ui-accordion-header",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-accordion-trigger",
+                "attributes": [
+                    "disabled",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-accordion-panel",
+                "attributes": [
+                    "keep-mounted",
+                    "hidden-until-found",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Accordion",
+        "summary": "Show and hide sections of content from their headings.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/accordion"
+    },
+    "alert-dialog": {
+        "parts": [
+            {
+                "tag": "ui-alert-dialog",
+                "attributes": [
+                    "container",
+                    "open",
+                    "default-open",
+                    "dismissible",
+                    "persistent-elements",
+                    "pending-announcement",
+                    "debug"
+                ],
+                "events": [
+                    "openchangecomplete",
+                    "dismissattempt",
+                    "openchange",
+                    "payloadchange"
+                ]
+            },
+            {
+                "tag": "ui-alert-dialog-trigger",
+                "attributes": [
+                    "disabled",
+                    "focusable-when-disabled",
+                    "shortcut",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-alert-dialog-close",
+                "attributes": [
+                    "value",
+                    "for"
+                ],
+                "events": [
+                    "action"
+                ]
+            },
+            {
+                "tag": "ui-alert-dialog-shortcut",
+                "attributes": [
+                    "shortcut",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-alert-dialog-backdrop",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-alert-dialog-content",
+                "attributes": [
+                    "container",
+                    "initial-focus",
+                    "final-focus",
+                    "keep-mounted",
+                    "inline",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-alert-dialog-title",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-alert-dialog-description",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Alert Dialog",
+        "summary": "Ask someone to confirm an action before you continue.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/alert-dialog"
+    },
+    "autocomplete": {
+        "parts": [
+            {
+                "tag": "ui-autocomplete",
+                "attributes": [
+                    "container",
+                    "value",
+                    "default-value",
+                    "open",
+                    "default-open",
+                    "filter",
+                    "inline-complete",
+                    "auto-highlight",
+                    "open-on-focus",
+                    "submit-on-select",
+                    "status",
+                    "loop",
+                    "modal",
+                    "presentation",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "form",
+                    "dismissible",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange",
+                    "openchange",
+                    "openchangecomplete",
+                    "submit",
+                    "highlight",
+                    "loadmore",
+                    "dismissattempt"
+                ]
+            },
+            {
+                "tag": "ui-autocomplete-label",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-autocomplete-input",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-autocomplete-trigger",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-autocomplete-clear",
+                "attributes": [
+                    "keep-mounted",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-autocomplete-content",
+                "attributes": [
+                    "side",
+                    "align",
+                    "side-offset",
+                    "align-offset",
+                    "collision-padding",
+                    "arrow-padding",
+                    "container",
+                    "anchor",
+                    "keep-mounted",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-autocomplete-list",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-autocomplete-item",
+                "attributes": [
+                    "value",
+                    "label",
+                    "keywords",
+                    "disabled",
+                    "index",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-autocomplete-item-text",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-autocomplete-item-icon",
+                "attributes": [
+                    "mirror",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-autocomplete-group",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-autocomplete-group-label",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-autocomplete-separator",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-autocomplete-empty",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-autocomplete-status",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-autocomplete-arrow",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Autocomplete",
+        "summary": "Suggest text while someone types, without limiting what they can enter.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/autocomplete"
+    },
+    "avatar": {
+        "parts": [
+            {
+                "tag": "ui-avatar",
+                "attributes": [
+                    "debug"
+                ],
+                "events": [
+                    "loadingstatuschange"
+                ]
+            },
+            {
+                "tag": "ui-avatar-fallback",
+                "attributes": [
+                    "delay",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Avatar",
+        "summary": "Show an image with a fallback while it loads or if it fails.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/avatar"
+    },
+    "button": {
+        "parts": [
+            {
+                "tag": "ui-button",
+                "attributes": [
+                    "disabled",
+                    "focusable-when-disabled",
+                    "pending-announcement",
+                    "debug"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Button",
+        "summary": "Run an action, show that it's working, and keep it reachable when disabled.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/button"
+    },
+    "calendar": {
+        "parts": [
+            {
+                "tag": "ui-calendar",
+                "attributes": [
+                    "mode",
+                    "value",
+                    "default-value",
+                    "month",
+                    "default-month",
+                    "min",
+                    "max",
+                    "unavailable",
+                    "disabled",
+                    "read-only",
+                    "deselectable",
+                    "months",
+                    "page-by",
+                    "locale",
+                    "week-starts-on",
+                    "weekday-format",
+                    "month-format",
+                    "fixed-weeks",
+                    "show-outside-days",
+                    "today",
+                    "time-zone",
+                    "min-days",
+                    "max-days",
+                    "allow-unavailable",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange",
+                    "monthchange",
+                    "focusedchange",
+                    "anchorchange"
+                ]
+            },
+            {
+                "tag": "ui-calendar-heading",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-calendar-previous",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-calendar-next",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-calendar-month-select",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-calendar-year-select",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-calendar-grid",
+                "attributes": [
+                    "offset",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-calendar-weekdays",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-calendar-weekday",
+                "attributes": [
+                    "index",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-calendar-weeks",
+                "attributes": [],
+                "events": []
+            },
+            {
+                "tag": "ui-calendar-week",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-calendar-day",
+                "attributes": [
+                    "value",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Calendar",
+        "summary": "Choose one date, several dates, or a range from a month grid.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/calendar"
+    },
+    "carousel": {
+        "parts": [
+            {
+                "tag": "ui-carousel",
+                "attributes": [
+                    "page",
+                    "default-page",
+                    "playing",
+                    "default-playing",
+                    "interval",
+                    "orientation",
+                    "align",
+                    "slides-per-page",
+                    "loop",
+                    "skip-snaps",
+                    "drag-free",
+                    "drag",
+                    "disabled",
+                    "debug"
+                ],
+                "events": [
+                    "pagechange",
+                    "pagechangecomplete",
+                    "playingchange"
+                ]
+            },
+            {
+                "tag": "ui-carousel-viewport",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-carousel-content",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-carousel-item",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-carousel-previous",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-carousel-next",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-carousel-play-toggle",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-carousel-indicator-group",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-carousel-indicator",
+                "attributes": [
+                    "page",
+                    "for"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Carousel",
+        "summary": "Page through slides with native scrolling, keyboard controls, and optional rotation.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/carousel"
+    },
+    "checkbox": {
+        "parts": [
+            {
+                "tag": "ui-checkbox",
+                "attributes": [
+                    "checked",
+                    "default-checked",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "value",
+                    "form",
+                    "parent",
+                    "debug"
+                ],
+                "events": [
+                    "checkedchange"
+                ]
+            },
+            {
+                "tag": "ui-checkbox-indicator",
+                "attributes": [
+                    "keep-mounted",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-checkbox-group",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "all-values",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "form",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange"
+                ]
+            }
+        ],
+        "title": "Checkbox",
+        "summary": "Choose one or more options, individually or as a group.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/checkbox"
+    },
+    "collapsible": {
+        "parts": [
+            {
+                "tag": "ui-collapsible",
+                "attributes": [
+                    "open",
+                    "default-open",
+                    "disabled",
+                    "debug"
+                ],
+                "events": [
+                    "openchange",
+                    "openchangecomplete"
+                ]
+            },
+            {
+                "tag": "ui-collapsible-trigger",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-collapsible-panel",
+                "attributes": [
+                    "keep-mounted",
+                    "hidden-until-found",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Collapsible",
+        "summary": "Show and hide a panel, preserve its contents, and animate its height.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/collapsible"
+    },
+    "color-picker": {
+        "parts": [
+            {
+                "tag": "ui-color-picker",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "space",
+                    "format",
+                    "gamut",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "form",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange",
+                    "valuecommit"
+                ]
+            },
+            {
+                "tag": "ui-color-picker-area",
+                "attributes": [
+                    "x",
+                    "y",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-color-picker-area-thumb",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-color-picker-area-canvas",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-color-picker-slider",
+                "attributes": [
+                    "channel",
+                    "orientation",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-color-picker-slider-thumb",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-color-picker-input",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-color-picker-channel-input",
+                "attributes": [
+                    "channel",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-color-picker-swatch",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-color-picker-eye-dropper",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-color-picker-swatches",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-color-picker-swatch-item",
+                "attributes": [
+                    "value",
+                    "for"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Color Picker",
+        "summary": "Choose a color by dragging across an area and along sliders, typing any CSS color, or picking a preset.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/color-picker"
+    },
+    "combobox": {
+        "parts": [
+            {
+                "tag": "ui-combobox",
+                "attributes": [
+                    "container",
+                    "value",
+                    "default-value",
+                    "query",
+                    "default-query",
+                    "open",
+                    "default-open",
+                    "multiple",
+                    "max-selected",
+                    "pending-announcement",
+                    "filter",
+                    "auto-highlight",
+                    "keep-query",
+                    "allow-custom-value",
+                    "status",
+                    "loop",
+                    "modal",
+                    "presentation",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "form",
+                    "dismissible",
+                    "debug"
+                ],
+                "events": [
+                    "querychange",
+                    "openchange",
+                    "openchangecomplete",
+                    "highlight",
+                    "loadmore",
+                    "dismissattempt",
+                    "valuechange"
+                ]
+            },
+            {
+                "tag": "ui-combobox-label",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-input",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-trigger",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-clear",
+                "attributes": [
+                    "keep-mounted",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-content",
+                "attributes": [
+                    "side",
+                    "align",
+                    "side-offset",
+                    "align-offset",
+                    "collision-padding",
+                    "arrow-padding",
+                    "container",
+                    "anchor",
+                    "keep-mounted",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-list",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-item",
+                "attributes": [
+                    "label",
+                    "keywords",
+                    "disabled",
+                    "index",
+                    "value",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-item-indicator",
+                "attributes": [
+                    "keep-mounted",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-item-icon",
+                "attributes": [
+                    "mirror",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-value-icon",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-group",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-group-label",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-separator",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-create",
+                "attributes": [
+                    "min-length",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-empty",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-status",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-chips",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-chip",
+                "attributes": [
+                    "value",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-chips-overflow",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-item-text",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-select-all",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-chip-remove",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-combobox-arrow",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Combobox",
+        "summary": "Search a list of options and choose one or several values.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/combobox"
+    },
+    "command": {
+        "parts": [
+            {
+                "tag": "ui-command",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "query",
+                    "default-query",
+                    "pages",
+                    "default-pages",
+                    "pending-announcement",
+                    "filter",
+                    "auto-highlight",
+                    "loop",
+                    "status",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange",
+                    "querychange",
+                    "pageschange",
+                    "action",
+                    "loadmore"
+                ]
+            },
+            {
+                "tag": "ui-command-input",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-command-list",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-command-item-text",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-command-item",
+                "attributes": [
+                    "value",
+                    "label",
+                    "keywords",
+                    "disabled",
+                    "shortcut",
+                    "page",
+                    "index",
+                    "for",
+                    "as-child"
+                ],
+                "events": [
+                    "select"
+                ]
+            },
+            {
+                "tag": "ui-command-shortcut",
+                "attributes": [
+                    "shortcut",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-command-page",
+                "attributes": [
+                    "value",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-command-item-icon",
+                "attributes": [
+                    "mirror",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-command-group",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-command-group-label",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-command-separator",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-command-empty",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-command-status",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Command",
+        "summary": "Search commands, run actions, and open pages of more choices.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/command"
+    },
+    "date-input": {
+        "parts": [
+            {
+                "tag": "ui-date-input",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "granularity",
+                    "hour-cycle",
+                    "min",
+                    "max",
+                    "unavailable",
+                    "locale",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "form",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange"
+                ]
+            },
+            {
+                "tag": "ui-date-input-segment",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Date Input",
+        "summary": "Type a date one part at a time, in the order your user's language writes it.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/date-input"
+    },
+    "date-picker": {
+        "parts": [
+            {
+                "tag": "ui-date-picker",
+                "attributes": [
+                    "month",
+                    "default-month",
+                    "min",
+                    "max",
+                    "unavailable",
+                    "disabled",
+                    "read-only",
+                    "months",
+                    "page-by",
+                    "locale",
+                    "week-starts-on",
+                    "weekday-format",
+                    "month-format",
+                    "fixed-weeks",
+                    "show-outside-days",
+                    "today",
+                    "time-zone",
+                    "min-days",
+                    "max-days",
+                    "allow-unavailable",
+                    "container",
+                    "mode",
+                    "value",
+                    "default-value",
+                    "open",
+                    "default-open",
+                    "close-on-select",
+                    "presentation",
+                    "name",
+                    "start-name",
+                    "end-name",
+                    "form",
+                    "required",
+                    "dismissible",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange",
+                    "monthchange",
+                    "openchange",
+                    "openchangecomplete",
+                    "dismissattempt"
+                ]
+            },
+            {
+                "tag": "ui-date-picker-input",
+                "attributes": [
+                    "end",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-date-picker-trigger",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-date-picker-content",
+                "attributes": [
+                    "side",
+                    "align",
+                    "side-offset",
+                    "align-offset",
+                    "collision-padding",
+                    "arrow-padding",
+                    "container",
+                    "anchor",
+                    "final-focus",
+                    "keep-mounted",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-date-picker-hint",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-date-picker-clear",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-date-picker-preset",
+                "attributes": [
+                    "value",
+                    "for"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Date Picker",
+        "summary": "Type a date or choose one from a calendar, with support for ranges and forms.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/date-picker"
+    },
+    "dialog": {
+        "parts": [
+            {
+                "tag": "ui-dialog",
+                "attributes": [
+                    "container",
+                    "open",
+                    "default-open",
+                    "dismissible",
+                    "persistent-elements",
+                    "pending-announcement",
+                    "modal",
+                    "close-on-outside-press",
+                    "presentation",
+                    "debug"
+                ],
+                "events": [
+                    "openchangecomplete",
+                    "dismissattempt",
+                    "openchange",
+                    "payloadchange"
+                ]
+            },
+            {
+                "tag": "ui-dialog-viewport",
+                "attributes": [
+                    "keep-mounted",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-dialog-trigger",
+                "attributes": [
+                    "disabled",
+                    "focusable-when-disabled",
+                    "shortcut",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-dialog-close",
+                "attributes": [
+                    "value",
+                    "for"
+                ],
+                "events": [
+                    "action"
+                ]
+            },
+            {
+                "tag": "ui-dialog-shortcut",
+                "attributes": [
+                    "shortcut",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-dialog-backdrop",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-dialog-content",
+                "attributes": [
+                    "container",
+                    "initial-focus",
+                    "final-focus",
+                    "keep-mounted",
+                    "inline",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-dialog-title",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-dialog-description",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Dialog",
+        "summary": "Open a focused task over the page.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/dialog"
+    },
+    "drawer": {
+        "parts": [
+            {
+                "tag": "ui-drawer",
+                "attributes": [
+                    "container",
+                    "open",
+                    "default-open",
+                    "dismissible",
+                    "persistent-elements",
+                    "pending-announcement",
+                    "modal",
+                    "close-on-outside-press",
+                    "snap-points",
+                    "snap-point",
+                    "default-snap-point",
+                    "side",
+                    "modal-above",
+                    "driver",
+                    "expand-on-scroll",
+                    "theme-color",
+                    "prevent-edge-swipe",
+                    "debug"
+                ],
+                "events": [
+                    "openchangecomplete",
+                    "openchange",
+                    "payloadchange",
+                    "dismissattempt",
+                    "snappointchange"
+                ]
+            },
+            {
+                "tag": "ui-drawer-trigger",
+                "attributes": [
+                    "disabled",
+                    "focusable-when-disabled",
+                    "shortcut",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-drawer-close",
+                "attributes": [
+                    "value",
+                    "for"
+                ],
+                "events": [
+                    "action"
+                ]
+            },
+            {
+                "tag": "ui-drawer-shortcut",
+                "attributes": [
+                    "shortcut",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-drawer-backdrop",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-drawer-viewport",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-drawer-content",
+                "attributes": [
+                    "container",
+                    "initial-focus",
+                    "final-focus",
+                    "keep-mounted",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-drawer-handle",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-drawer-outlet",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-drawer-title",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-drawer-description",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Drawer",
+        "summary": "A sheet you can open, drag, and resize from an edge of the screen.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/drawer"
+    },
+    "field": {
+        "parts": [
+            {
+                "tag": "ui-field",
+                "attributes": [
+                    "name",
+                    "disabled",
+                    "invalid",
+                    "debug"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-field-label",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-field-description",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-field-error",
+                "attributes": [
+                    "match",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-field-set",
+                "attributes": [
+                    "disabled",
+                    "debug"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-field-legend",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-field-group",
+                "attributes": [
+                    "debug"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Field",
+        "summary": "Connect a form control to its label, description, and validation errors.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/field"
+    },
+    "file-input": {
+        "parts": [
+            {
+                "tag": "ui-file-input",
+                "attributes": [
+                    "accept",
+                    "max-files",
+                    "max-size",
+                    "min-size",
+                    "multiple",
+                    "directory",
+                    "capture",
+                    "name",
+                    "form",
+                    "required",
+                    "disabled",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange",
+                    "reject"
+                ]
+            },
+            {
+                "tag": "ui-file-input-trigger",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-file-input-dropzone",
+                "attributes": [
+                    "target",
+                    "paste-target",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-file-input-list",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-file-input-item",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-file-input-item-remove",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            }
+        ],
+        "title": "File Input",
+        "summary": "Choose, drop, or paste files, validate them, and submit them with a form.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/file-input"
+    },
+    "hover-card": {
+        "parts": [
+            {
+                "tag": "ui-hover-card",
+                "attributes": [
+                    "container",
+                    "open",
+                    "default-open",
+                    "delay",
+                    "close-delay",
+                    "disabled",
+                    "debug"
+                ],
+                "events": [
+                    "openchange",
+                    "openchangecomplete",
+                    "payloadchange"
+                ]
+            },
+            {
+                "tag": "ui-hover-card-trigger",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-hover-card-content",
+                "attributes": [
+                    "side",
+                    "align",
+                    "side-offset",
+                    "align-offset",
+                    "collision-padding",
+                    "container",
+                    "arrow-padding",
+                    "anchor",
+                    "keep-mounted",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-hover-card-arrow",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Hover Card",
+        "summary": "Preview a link on hover or keyboard focus while keeping its normal navigation.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/hover-card"
+    },
+    "image-cropper": {
+        "parts": [
+            {
+                "tag": "ui-image-cropper",
+                "attributes": [
+                    "src",
+                    "mode",
+                    "aspect-ratio",
+                    "shape",
+                    "min-width",
+                    "min-height",
+                    "max-zoom",
+                    "disabled",
+                    "debug"
+                ],
+                "events": [
+                    "cropchange",
+                    "cropcommit"
+                ]
+            },
+            {
+                "tag": "ui-image-cropper-viewport",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-image-cropper-image",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-image-cropper-selection",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-image-cropper-grid",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-image-cropper-handle",
+                "attributes": [
+                    "position",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-image-cropper-zoom",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-image-cropper-rotate",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-image-cropper-flip",
+                "attributes": [
+                    "direction",
+                    "for"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Image Cropper",
+        "summary": "Choose the part of an image to keep by moving and resizing a selection, or by panning and zooming the image under it.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/image-cropper"
+    },
+    "input": {
+        "parts": [
+            {
+                "tag": "ui-input",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange"
+                ]
+            },
+            {
+                "tag": "ui-input-group",
+                "attributes": [
+                    "debug"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-input-clear",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Input",
+        "summary": "Enter text, add a clear button, and connect the value to your form or state.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/input"
+    },
+    "label": {
+        "parts": [
+            {
+                "tag": "ui-label",
+                "attributes": [
+                    "debug"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Label",
+        "summary": "Name any control with a label, and let a press on the label reach it.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/label"
+    },
+    "listbox": {
+        "parts": [
+            {
+                "tag": "ui-listbox",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "multiple",
+                    "activation",
+                    "deselectable",
+                    "orientation",
+                    "loop",
+                    "virtual-focus",
+                    "keep-in-view",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "form",
+                    "debug"
+                ],
+                "events": [
+                    "highlight",
+                    "valuechange"
+                ]
+            },
+            {
+                "tag": "ui-listbox-item",
+                "attributes": [
+                    "value",
+                    "label",
+                    "disabled",
+                    "index",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-listbox-item-indicator",
+                "attributes": [
+                    "keep-mounted",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-listbox-item-icon",
+                "attributes": [
+                    "mirror",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-listbox-group",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-listbox-group-label",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-listbox-separator",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Listbox",
+        "summary": "Choose one or several options from an always-visible list.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/listbox"
+    },
+    "menu": {
+        "parts": [
+            {
+                "tag": "ui-menu",
+                "attributes": [
+                    "container",
+                    "open",
+                    "default-open",
+                    "pending-announcement",
+                    "item-shortcuts",
+                    "loop",
+                    "delay",
+                    "presentation",
+                    "modal",
+                    "dismissible",
+                    "debug"
+                ],
+                "events": [
+                    "openchange",
+                    "openchangecomplete",
+                    "payloadchange",
+                    "action",
+                    "dismissattempt"
+                ]
+            },
+            {
+                "tag": "ui-menu-sub",
+                "attributes": [
+                    "open",
+                    "default-open",
+                    "pending-announcement",
+                    "loop",
+                    "delay",
+                    "debug"
+                ],
+                "events": [
+                    "openchange",
+                    "openchangecomplete",
+                    "payloadchange",
+                    "action",
+                    "checkedchange",
+                    "valuechange",
+                    "dismissattempt"
+                ]
+            },
+            {
+                "tag": "ui-menu-trigger",
+                "attributes": [
+                    "disabled",
+                    "focusable-when-disabled",
+                    "shortcut",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-menu-context-trigger",
+                "attributes": [
+                    "disabled",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-menu-content",
+                "attributes": [
+                    "side",
+                    "align",
+                    "side-offset",
+                    "align-offset",
+                    "collision-padding",
+                    "arrow-padding",
+                    "container",
+                    "anchor",
+                    "final-focus",
+                    "keep-mounted",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-menu-sub-content",
+                "attributes": [
+                    "side",
+                    "align",
+                    "side-offset",
+                    "align-offset",
+                    "collision-padding",
+                    "arrow-padding",
+                    "anchor",
+                    "final-focus",
+                    "keep-mounted",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-menu-sub-trigger",
+                "attributes": [
+                    "disabled",
+                    "focusable-when-disabled",
+                    "shortcut",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-menu-item",
+                "attributes": [
+                    "value",
+                    "label",
+                    "disabled",
+                    "destructive",
+                    "shortcut",
+                    "close-on-select",
+                    "for",
+                    "as-child"
+                ],
+                "events": [
+                    "select"
+                ]
+            },
+            {
+                "tag": "ui-menu-checkbox-item",
+                "attributes": [
+                    "value",
+                    "label",
+                    "disabled",
+                    "checked",
+                    "default-checked",
+                    "close-on-select",
+                    "for",
+                    "as-child"
+                ],
+                "events": [
+                    "checkedchange"
+                ]
+            },
+            {
+                "tag": "ui-menu-radio-group",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "for",
+                    "as-child"
+                ],
+                "events": [
+                    "valuechange"
+                ]
+            },
+            {
+                "tag": "ui-menu-radio-item",
+                "attributes": [
+                    "value",
+                    "label",
+                    "disabled",
+                    "close-on-select",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-menu-item-indicator",
+                "attributes": [
+                    "keep-mounted",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-menu-group",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-menu-group-label",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-menu-separator",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-menu-shortcut",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-menu-item-icon",
+                "attributes": [
+                    "mirror",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-menu-arrow",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Menu",
+        "summary": "Choose actions and settings from a button or a context menu.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/menu"
+    },
+    "menubar": {
+        "parts": [
+            {
+                "tag": "ui-menubar",
+                "attributes": [
+                    "orientation",
+                    "loop",
+                    "disabled",
+                    "modal",
+                    "debug"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Menubar",
+        "summary": "Move between an application\u2019s menus with one tab stop.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/menubar"
+    },
+    "meter": {
+        "parts": [
+            {
+                "tag": "ui-meter",
+                "attributes": [
+                    "min",
+                    "max",
+                    "locale",
+                    "value",
+                    "debug"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-meter-track",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-meter-indicator",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-meter-label",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-meter-value",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Meter",
+        "summary": "Show a measurement within a known range, such as storage used or an account quota.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/meter"
+    },
+    "navigation-menu": {
+        "parts": [
+            {
+                "tag": "ui-navigation-menu",
+                "attributes": [
+                    "container",
+                    "value",
+                    "default-value",
+                    "delay",
+                    "close-delay",
+                    "open-on-hover",
+                    "close-on-select",
+                    "orientation",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange",
+                    "openchangecomplete"
+                ]
+            },
+            {
+                "tag": "ui-navigation-menu-list",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-navigation-menu-item",
+                "attributes": [
+                    "value",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-navigation-menu-trigger",
+                "attributes": [
+                    "disabled",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-navigation-menu-content",
+                "attributes": [
+                    "side",
+                    "align",
+                    "side-offset",
+                    "align-offset",
+                    "collision-padding",
+                    "arrow-padding",
+                    "anchor",
+                    "keep-mounted",
+                    "hidden-until-found",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-navigation-menu-link",
+                "attributes": [
+                    "current",
+                    "close-on-select",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-navigation-menu-link-icon",
+                "attributes": [
+                    "mirror",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-navigation-menu-viewport",
+                "attributes": [
+                    "side",
+                    "align",
+                    "side-offset",
+                    "align-offset",
+                    "collision-padding",
+                    "arrow-padding",
+                    "anchor",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-navigation-menu-indicator",
+                "attributes": [
+                    "follow-hover",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Navigation Menu",
+        "summary": "Groups site links into panels that open from a row of triggers.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/navigation-menu"
+    },
+    "number-input": {
+        "parts": [
+            {
+                "tag": "ui-number-input",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "min",
+                    "max",
+                    "step",
+                    "large-step",
+                    "small-step",
+                    "locale",
+                    "wheel",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "form",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange",
+                    "valuecommit"
+                ]
+            },
+            {
+                "tag": "ui-number-input-group",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-number-input-control",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-number-input-increment",
+                "attributes": [
+                    "disabled",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-number-input-decrement",
+                "attributes": [
+                    "disabled",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-number-input-scrub-area",
+                "attributes": [
+                    "orientation",
+                    "pixels-per-step",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-number-input-scrub-area-cursor",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Number Input",
+        "summary": "Enter numbers, step through values, and format them for a locale.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/number-input"
+    },
+    "otp-input": {
+        "parts": [
+            {
+                "tag": "ui-otp-input",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "max-length",
+                    "pattern",
+                    "input-mode",
+                    "text-align",
+                    "auto-complete",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "form",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange",
+                    "valuecommit"
+                ]
+            },
+            {
+                "tag": "ui-otp-input-control",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-otp-input-group",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-otp-input-slot",
+                "attributes": [
+                    "index",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-otp-input-separator",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "OTP Input",
+        "summary": "Enter a one-time code with support for pasting, autofill, and native form validation.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/otp-input"
+    },
+    "overlays": {
+        "parts": [
+            {
+                "tag": "ui-overlay-host",
+                "attributes": [],
+                "events": []
+            }
+        ],
+        "title": "Overlay host",
+        "summary": "Show a notification using the shared overlay host.",
+        "docs": "https://ui-sdk.dev/docs/web-components/popups"
+    },
+    "pagination": {
+        "parts": [
+            {
+                "tag": "ui-pagination",
+                "attributes": [
+                    "page",
+                    "default-page",
+                    "page-count",
+                    "total",
+                    "page-size",
+                    "siblings",
+                    "boundaries",
+                    "disabled",
+                    "debug"
+                ],
+                "events": [
+                    "pagechange"
+                ]
+            },
+            {
+                "tag": "ui-pagination-list",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-pagination-item",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-pagination-link",
+                "attributes": [
+                    "page",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-pagination-previous",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-pagination-next",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-pagination-first",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-pagination-last",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-pagination-ellipsis",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Pagination",
+        "summary": "Navigate pages with buttons, links, or your router.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/pagination"
+    },
+    "password-input": {
+        "parts": [
+            {
+                "tag": "ui-password-input",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "visible",
+                    "default-visible",
+                    "name",
+                    "form",
+                    "required",
+                    "disabled",
+                    "read-only",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange",
+                    "visiblechange"
+                ]
+            },
+            {
+                "tag": "ui-password-input-toggle",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Password Input",
+        "summary": "Enter a password, show or hide it, and use it in a native form.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/password-input"
+    },
+    "popover": {
+        "parts": [
+            {
+                "tag": "ui-popover",
+                "attributes": [
+                    "container",
+                    "open",
+                    "default-open",
+                    "modal",
+                    "open-on-hover",
+                    "delay",
+                    "close-delay",
+                    "presentation",
+                    "dismissible",
+                    "debug"
+                ],
+                "events": [
+                    "openchange",
+                    "openchangecomplete",
+                    "payloadchange",
+                    "dismissattempt"
+                ]
+            },
+            {
+                "tag": "ui-popover-trigger",
+                "attributes": [
+                    "disabled",
+                    "focusable-when-disabled",
+                    "shortcut",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-popover-close",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-popover-shortcut",
+                "attributes": [
+                    "shortcut",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-popover-content",
+                "attributes": [
+                    "side",
+                    "align",
+                    "side-offset",
+                    "align-offset",
+                    "collision-padding",
+                    "container",
+                    "arrow-padding",
+                    "anchor",
+                    "initial-focus",
+                    "final-focus",
+                    "keep-mounted",
+                    "inline",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-popover-title",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-popover-description",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-popover-arrow",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Popover",
+        "summary": "Edit or explore something beside its trigger.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/popover"
+    },
+    "preferences": {
+        "parts": [
+            {
+                "tag": "ui-preferences",
+                "attributes": [],
+                "events": []
+            }
+        ],
+        "title": "Preferences",
+        "summary": "Apply user preferences to data attributes so your styles can follow them.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/preferences"
+    },
+    "progress": {
+        "parts": [
+            {
+                "tag": "ui-progress",
+                "attributes": [
+                    "min",
+                    "max",
+                    "locale",
+                    "value",
+                    "debug"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-progress-track",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-progress-indicator",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-progress-label",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-progress-value",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Progress",
+        "summary": "Show a task\u2019s progress, or an indeterminate state while its progress is unknown.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/progress"
+    },
+    "radio": {
+        "parts": [
+            {
+                "tag": "ui-radio-group",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "form",
+                    "loop",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange"
+                ]
+            },
+            {
+                "tag": "ui-radio",
+                "attributes": [
+                    "value",
+                    "disabled",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-radio-indicator",
+                "attributes": [
+                    "keep-mounted",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Radio",
+        "summary": "Choose one option, move the selection with arrow keys, and submit it with a form.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/radio"
+    },
+    "rating": {
+        "parts": [
+            {
+                "tag": "ui-rating",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "max",
+                    "step",
+                    "deselectable",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "form",
+                    "loop",
+                    "preview-on-hover",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange"
+                ]
+            },
+            {
+                "tag": "ui-rating-item",
+                "attributes": [
+                    "index",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-rating-radio",
+                "attributes": [
+                    "value",
+                    "disabled",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Rating",
+        "summary": "Pick a score from a row of stars, whole or half, with a preview as the pointer moves over them.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/rating"
+    },
+    "resizable": {
+        "parts": [
+            {
+                "tag": "ui-resizable",
+                "attributes": [
+                    "layout",
+                    "default-layout",
+                    "orientation",
+                    "disabled",
+                    "step",
+                    "large-step",
+                    "auto-save-id",
+                    "debug"
+                ],
+                "events": [
+                    "layoutchange",
+                    "layoutcommit"
+                ]
+            },
+            {
+                "tag": "ui-resizable-panel",
+                "attributes": [
+                    "id",
+                    "default-size",
+                    "min-size",
+                    "max-size",
+                    "collapsible",
+                    "collapsed-size",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-resizable-handle",
+                "attributes": [
+                    "disabled",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Resizable",
+        "summary": "Resize, collapse, and save panel layouts with pointer and keyboard controls.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/resizable"
+    },
+    "scroll-area": {
+        "parts": [
+            {
+                "tag": "ui-scroll-area",
+                "attributes": [
+                    "type",
+                    "scroll-hide-delay",
+                    "stick-to-end",
+                    "debug"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-scroll-area-viewport",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-scroll-area-content",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-scroll-area-scrollbar",
+                "attributes": [
+                    "orientation",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-scroll-area-thumb",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-scroll-area-corner",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-scroll-area-scroll-to-end",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Scroll Area",
+        "summary": "Add styled scrollbars, edge indicators, and follow-to-end behavior to native scrolling.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/scroll-area"
+    },
+    "segmented-control": {
+        "parts": [
+            {
+                "tag": "ui-segmented-control",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "form",
+                    "loop",
+                    "orientation",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange"
+                ]
+            },
+            {
+                "tag": "ui-segmented-control-item",
+                "attributes": [
+                    "value",
+                    "disabled",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-segmented-control-indicator",
+                "attributes": [
+                    "follow-hover",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Segmented Control",
+        "summary": "Pick one of a few options from a row of buttons, with an indicator that slides to the choice.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/segmented-control"
+    },
+    "select": {
+        "parts": [
+            {
+                "tag": "ui-select",
+                "attributes": [
+                    "container",
+                    "value",
+                    "default-value",
+                    "open",
+                    "default-open",
+                    "multiple",
+                    "query",
+                    "default-query",
+                    "filter",
+                    "status",
+                    "placeholder",
+                    "loop",
+                    "virtual-focus",
+                    "modal",
+                    "presentation",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "form",
+                    "auto-complete",
+                    "dismissible",
+                    "debug"
+                ],
+                "events": [
+                    "openchange",
+                    "openchangecomplete",
+                    "querychange",
+                    "loadmore",
+                    "highlight",
+                    "dismissattempt",
+                    "valuechange"
+                ]
+            },
+            {
+                "tag": "ui-select-label",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-trigger",
+                "attributes": [
+                    "disabled",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-value",
+                "attributes": [
+                    "placeholder",
+                    "max-labels",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-clear",
+                "attributes": [
+                    "keep-mounted",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-content",
+                "attributes": [
+                    "side",
+                    "align",
+                    "side-offset",
+                    "align-offset",
+                    "collision-padding",
+                    "arrow-padding",
+                    "container",
+                    "anchor",
+                    "align-item-with-trigger",
+                    "initial-focus",
+                    "final-focus",
+                    "keep-mounted",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-list",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-input",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-empty",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-status",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-item-text",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-select-all",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-item",
+                "attributes": [
+                    "label",
+                    "disabled",
+                    "index",
+                    "value",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-item-indicator",
+                "attributes": [
+                    "keep-mounted",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-item-icon",
+                "attributes": [
+                    "mirror",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-value-icon",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-group",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-group-label",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-separator",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-arrow",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-scroll-up-arrow",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-select-scroll-down-arrow",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Select",
+        "summary": "Choose one value or several from a popup list.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/select"
+    },
+    "separator": {
+        "parts": [
+            {
+                "tag": "ui-separator",
+                "attributes": [
+                    "orientation",
+                    "decorative",
+                    "debug"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Separator",
+        "summary": "Divide groups of content with a horizontal or vertical line.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/separator"
+    },
+    "slider": {
+        "parts": [
+            {
+                "tag": "ui-slider",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "min",
+                    "max",
+                    "step",
+                    "large-step",
+                    "min-steps-between-thumbs",
+                    "orientation",
+                    "thumb-alignment",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "form",
+                    "locale",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange",
+                    "valuecommit"
+                ]
+            },
+            {
+                "tag": "ui-slider-control",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-slider-track",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-slider-indicator",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-slider-thumb",
+                "attributes": [
+                    "index",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-slider-thumb-input",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-slider-value",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Slider",
+        "summary": "Adjust a number or a range with draggable thumbs and keyboard controls.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/slider"
+    },
+    "switch": {
+        "parts": [
+            {
+                "tag": "ui-switch",
+                "attributes": [
+                    "checked",
+                    "default-checked",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "value",
+                    "form",
+                    "debug"
+                ],
+                "events": [
+                    "checkedchange"
+                ]
+            },
+            {
+                "tag": "ui-switch-thumb",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Switch",
+        "summary": "Turn a setting on or off.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/switch"
+    },
+    "tabs": {
+        "parts": [
+            {
+                "tag": "ui-tabs",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "orientation",
+                    "activation",
+                    "loop",
+                    "hidden-until-found",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange"
+                ]
+            },
+            {
+                "tag": "ui-tabs-list",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-tabs-tab",
+                "attributes": [
+                    "value",
+                    "disabled",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-tabs-tab-icon",
+                "attributes": [
+                    "mirror",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-tabs-indicator",
+                "attributes": [
+                    "follow-hover",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-tabs-panel",
+                "attributes": [
+                    "value",
+                    "keep-mounted",
+                    "hidden-until-found",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Tabs",
+        "summary": "Switch between related panels with one tab selected at a time.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/tabs"
+    },
+    "textarea": {
+        "parts": [
+            {
+                "tag": "ui-textarea",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "auto-resize",
+                    "submit-shortcut",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange"
+                ]
+            }
+        ],
+        "title": "Textarea",
+        "summary": "Enter multiple lines of text, grow the field as you type, and connect it to a form.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/textarea"
+    },
+    "time-input": {
+        "parts": [
+            {
+                "tag": "ui-time-input",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "granularity",
+                    "hour-cycle",
+                    "min",
+                    "max",
+                    "locale",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "form",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange"
+                ]
+            },
+            {
+                "tag": "ui-time-input-segment",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Time Input",
+        "summary": "Type a time one part at a time, on the clock your user's language uses.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/time-input"
+    },
+    "timeline": {
+        "parts": [
+            {
+                "tag": "ui-timeline",
+                "attributes": [
+                    "orientation",
+                    "loop",
+                    "feed",
+                    "busy",
+                    "debug"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-timeline-item",
+                "attributes": [
+                    "value",
+                    "status",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-timeline-marker",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-timeline-connector",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-timeline-time",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-timeline-title",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-timeline-description",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Timeline",
+        "summary": "Show dated events in order, like an activity feed, a changelog or an order's progress, with arrow keys between them.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/timeline"
+    },
+    "toast": {
+        "parts": [
+            {
+                "tag": "ui-toast-region",
+                "attributes": [
+                    "side",
+                    "align",
+                    "max-visible",
+                    "expanded",
+                    "shortcut",
+                    "pending-announcement",
+                    "debug"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-toast",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-toast-title",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-toast-description",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-toast-progress",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-toast-action",
+                "attributes": [
+                    "dismiss",
+                    "for"
+                ],
+                "events": [
+                    "action"
+                ]
+            },
+            {
+                "tag": "ui-toast-close",
+                "attributes": [
+                    "for"
+                ],
+                "events": [
+                    "action"
+                ]
+            }
+        ],
+        "title": "Toast",
+        "summary": "Show notifications with actions, timed dismissal, and screen reader announcements.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/toast"
+    },
+    "toggle": {
+        "parts": [
+            {
+                "tag": "ui-toggle",
+                "attributes": [
+                    "pressed",
+                    "default-pressed",
+                    "value",
+                    "disabled",
+                    "focusable-when-disabled",
+                    "debug"
+                ],
+                "events": [
+                    "pressedchange"
+                ]
+            },
+            {
+                "tag": "ui-toggle-icon",
+                "attributes": [
+                    "mirror",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-toggle-group",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "multiple",
+                    "deselectable",
+                    "disabled",
+                    "orientation",
+                    "loop",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange"
+                ]
+            }
+        ],
+        "title": "Toggle",
+        "summary": "Keep a button pressed, or group toggles with a shared value and arrow-key navigation.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/toggle"
+    },
+    "token-input": {
+        "parts": [
+            {
+                "tag": "ui-token-input",
+                "attributes": [
+                    "value",
+                    "submit-shortcut",
+                    "token-deletion",
+                    "copy",
+                    "disabled",
+                    "read-only",
+                    "required",
+                    "name",
+                    "form",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange"
+                ]
+            },
+            {
+                "tag": "ui-token-input-editor",
+                "attributes": [
+                    "placeholder",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-token-input-token",
+                "attributes": [
+                    "token",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-token-input-token-remove",
+                "attributes": [
+                    "token",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Token Input",
+        "summary": "Mix editable text with tokens for files, people, tags, and other references.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/token-input"
+    },
+    "toolbar": {
+        "parts": [
+            {
+                "tag": "ui-toolbar",
+                "attributes": [
+                    "orientation",
+                    "loop",
+                    "disabled",
+                    "debug"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-toolbar-button",
+                "attributes": [
+                    "disabled",
+                    "focusable-when-disabled",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-toolbar-input",
+                "attributes": [
+                    "disabled",
+                    "focusable-when-disabled",
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-toolbar-link",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-toolbar-group",
+                "attributes": [
+                    "disabled",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-toolbar-separator",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Toolbar",
+        "summary": "Give buttons, toggles, menus and fields one tab stop with arrow-key navigation.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/toolbar"
+    },
+    "tooltip": {
+        "parts": [
+            {
+                "tag": "ui-tooltip",
+                "attributes": [
+                    "container",
+                    "open",
+                    "default-open",
+                    "delay",
+                    "close-delay",
+                    "disabled",
+                    "toggleable",
+                    "close-on-press",
+                    "type",
+                    "shortcut",
+                    "debug"
+                ],
+                "events": [
+                    "openchange",
+                    "openchangecomplete",
+                    "payloadchange"
+                ]
+            },
+            {
+                "tag": "ui-tooltip-trigger",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-tooltip-content",
+                "attributes": [
+                    "side",
+                    "align",
+                    "side-offset",
+                    "align-offset",
+                    "collision-padding",
+                    "container",
+                    "arrow-padding",
+                    "anchor",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-tooltip-arrow",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-tooltip-shortcut",
+                "attributes": [
+                    "shortcut",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Tooltip",
+        "summary": "Name a control or add a short hint on hover and keyboard focus.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/tooltip"
+    },
+    "tree": {
+        "parts": [
+            {
+                "tag": "ui-tree",
+                "attributes": [
+                    "mode",
+                    "value",
+                    "default-value",
+                    "activation",
+                    "expanded",
+                    "default-expanded",
+                    "expand-on-press",
+                    "checkable",
+                    "checked",
+                    "default-checked",
+                    "check-strategy",
+                    "pending-announcement",
+                    "current",
+                    "disabled",
+                    "focusable-when-disabled",
+                    "keep-mounted",
+                    "hidden-until-found",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange",
+                    "expandedchange",
+                    "checkedchange",
+                    "action",
+                    "highlight"
+                ]
+            },
+            {
+                "tag": "ui-tree-item",
+                "attributes": [
+                    "value",
+                    "branch",
+                    "disabled",
+                    "label",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-tree-item-label",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-tree-item-indicator",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-tree-item-checkbox",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-tree-group",
+                "attributes": [
+                    "keep-mounted",
+                    "hidden-until-found",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Tree",
+        "summary": "Browse a hierarchy of files, pages, or choices with expandable branches.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/tree"
+    },
+    "trigger-menu": {
+        "parts": [
+            {
+                "tag": "ui-trigger-menu",
+                "attributes": [
+                    "container",
+                    "open",
+                    "pending-announcement",
+                    "status",
+                    "auto-highlight",
+                    "loop",
+                    "shortcut",
+                    "dismissible",
+                    "debug"
+                ],
+                "events": [
+                    "openchange",
+                    "openchangecomplete",
+                    "querychange",
+                    "itemselect",
+                    "highlight",
+                    "dismissattempt"
+                ]
+            },
+            {
+                "tag": "ui-trigger-menu-input",
+                "attributes": [
+                    "for"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-trigger-menu-content",
+                "attributes": [
+                    "side",
+                    "align",
+                    "side-offset",
+                    "align-offset",
+                    "collision-padding",
+                    "arrow-padding",
+                    "container",
+                    "anchor",
+                    "keep-mounted",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-trigger-menu-list",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-trigger-menu-item",
+                "attributes": [
+                    "value",
+                    "label",
+                    "keywords",
+                    "disabled",
+                    "index",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-trigger-menu-item-icon",
+                "attributes": [
+                    "mirror",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-trigger-menu-group",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-trigger-menu-group-label",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-trigger-menu-separator",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-trigger-menu-empty",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-trigger-menu-status",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-trigger-menu-hint",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Trigger Menu",
+        "summary": "Opens suggestions at the caret when you type a trigger such as @, /, or #.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/trigger-menu"
+    },
+    "waterfall": {
+        "parts": [
+            {
+                "tag": "ui-waterfall",
+                "attributes": [
+                    "value",
+                    "default-value",
+                    "expanded",
+                    "default-expanded",
+                    "locale",
+                    "debug"
+                ],
+                "events": [
+                    "valuechange",
+                    "expandedchange",
+                    "highlight"
+                ]
+            },
+            {
+                "tag": "ui-waterfall-header-row",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-waterfall-column-header",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-waterfall-axis",
+                "attributes": [
+                    "max-ticks",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-waterfall-tick",
+                "attributes": [
+                    "time",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-waterfall-mark",
+                "attributes": [
+                    "time",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-waterfall-row",
+                "attributes": [
+                    "value",
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-waterfall-row-header",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-waterfall-indicator",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-waterfall-cell",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            },
+            {
+                "tag": "ui-waterfall-bar",
+                "attributes": [
+                    "for",
+                    "as-child"
+                ],
+                "events": []
+            }
+        ],
+        "title": "Waterfall",
+        "summary": "Show a trace or a page's requests as bars on a shared time axis, with spans that expand to show what they started.",
+        "docs": "https://ui-sdk.dev/docs/web-components/components/waterfall"
+    }
+}

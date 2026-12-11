@@ -1,0 +1,80 @@
+{% embed 'uisdk:accordion' with { options: {"multiple":true,"default-value":"install"} } only %}
+  {% block content %}
+      
+            {% embed 'uisdk:accordion-item' with { options: {"value":"install"} } only %}
+              {% block content %}
+              {% embed 'uisdk:accordion-header' only %}
+                {% block content %}
+                <h4>
+                  {% embed 'uisdk:accordion-trigger' only %}
+                    {% block content %}
+                    <button type="button" aria-expanded="true">
+                      <span data-slot="hint" aria-hidden="true">01</span>
+                      <span>Install the package</span>
+                      <span data-slot="hint" aria-hidden="true" data-show="closed">Show</span>
+                      <span data-slot="hint" aria-hidden="true" data-show="open">Hide</span>
+                    </button>
+                    {% endblock %}
+                  {% endembed %}
+                </h4>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-panel' only %}
+                {% block content %}
+                Add it with your package manager. It has no dependencies.
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:accordion-item' with { options: {"value":"import"} } only %}
+              {% block content %}
+              {% embed 'uisdk:accordion-header' only %}
+                {% block content %}
+                <h4>
+                  {% embed 'uisdk:accordion-trigger' only %}
+                    {% block content %}
+                    <button type="button" aria-expanded="false">
+                      <span data-slot="hint" aria-hidden="true">02</span>
+                      <span>Import the parts</span>
+                      <span data-slot="hint" aria-hidden="true" data-show="closed">Show</span>
+                      <span data-slot="hint" aria-hidden="true" data-show="open">Hide</span>
+                    </button>
+                    {% endblock %}
+                  {% endembed %}
+                </h4>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                {% block content %}
+                Import the accordion parts you need from the package.
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:accordion-item' with { options: {"value":"style"} } only %}
+              {% block content %}
+              {% embed 'uisdk:accordion-header' only %}
+                {% block content %}
+                <h4>
+                  {% embed 'uisdk:accordion-trigger' only %}
+                    {% block content %}
+                    <button type="button" aria-expanded="false">
+                      <span data-slot="hint" aria-hidden="true">03</span>
+                      <span>Style it</span>
+                      <span data-slot="hint" aria-hidden="true" data-show="closed">Show</span>
+                      <span data-slot="hint" aria-hidden="true" data-show="open">Hide</span>
+                    </button>
+                    {% endblock %}
+                  {% endembed %}
+                </h4>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                {% block content %}
+                Every part renders its state as data attributes you can style.
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+      {% endblock %}
+{% endembed %}

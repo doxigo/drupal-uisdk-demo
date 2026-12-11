@@ -1,0 +1,73 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button type="button">Load More</button>
+      </div>
+      {% embed 'uisdk:timeline' with { options: {"feed":true}, attributes: create_attribute({"aria-label":"Team updates"}) } only %}
+        {% block content %}
+        
+  {% embed 'uisdk:timeline-item' only %}
+    {% block content %}
+    {{ include('uisdk:timeline-marker', {}, with_context = false) }}
+    {{ include('uisdk:timeline-connector', {}, with_context = false) }}
+    {% embed 'uisdk:timeline-title' only %}
+      {% block content -%}
+        Ada
+      {%- endblock %}
+    {% endembed %}
+    {% embed 'uisdk:timeline-time' only %}
+      {% block content -%}
+        <time datetime="2026-11-10">Nov 10</time>
+      {%- endblock %}
+    {% endembed %}
+    {% embed 'uisdk:timeline-description' only %}
+      {% block content -%}
+        Shipped the new onboarding flow.
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+  {% embed 'uisdk:timeline-item' only %}
+    {% block content %}
+    {{ include('uisdk:timeline-marker', {}, with_context = false) }}
+    {{ include('uisdk:timeline-connector', {}, with_context = false) }}
+    {% embed 'uisdk:timeline-title' only %}
+      {% block content -%}
+        Grace
+      {%- endblock %}
+    {% endembed %}
+    {% embed 'uisdk:timeline-time' only %}
+      {% block content -%}
+        <time datetime="2026-11-10">Nov 10</time>
+      {%- endblock %}
+    {% endembed %}
+    {% embed 'uisdk:timeline-description' only %}
+      {% block content -%}
+        Fixed the flaky upload test.
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+  {% embed 'uisdk:timeline-item' only %}
+    {% block content %}
+    {{ include('uisdk:timeline-marker', {}, with_context = false) }}
+    {{ include('uisdk:timeline-connector', {}, with_context = false) }}
+    {% embed 'uisdk:timeline-title' only %}
+      {% block content -%}
+        Linus
+      {%- endblock %}
+    {% endembed %}
+    {% embed 'uisdk:timeline-time' only %}
+      {% block content -%}
+        <time datetime="2026-11-09">Nov 9</time>
+      {%- endblock %}
+    {% endembed %}
+    {% embed 'uisdk:timeline-description' only %}
+      {% block content -%}
+        Moved the docs to the new theme.
+      {%- endblock %}
+    {% endembed %}
+    {% endblock %}
+  {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

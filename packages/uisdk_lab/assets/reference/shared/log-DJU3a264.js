@@ -1,0 +1,1 @@
+function e(e,t){e.dispatchEvent(new CustomEvent(`example-log`,{bubbles:!0,detail:t}))}export{e as log};

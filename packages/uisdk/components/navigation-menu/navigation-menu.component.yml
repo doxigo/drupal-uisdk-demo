@@ -1,0 +1,26 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Navigation menu"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        container: {"type":"string"}
+        value: {"type":"string"}
+        default-value: {"type":"string"}
+        delay: {"type":"number"}
+        close-delay: {"type":"number"}
+        open-on-hover: {"type":"boolean"}
+        close-on-select: {"type":"boolean"}
+        orientation: {"enum":["horizontal","vertical"]}
+        debug: {"type":"boolean"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/navigation-menu

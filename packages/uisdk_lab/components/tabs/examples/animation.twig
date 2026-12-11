@@ -1,0 +1,41 @@
+{% embed 'uisdk:tabs' with { options: {"default-value":"overview"} } only %}
+  {% block content %}
+      {% embed 'uisdk:tabs-list' with { attributes: create_attribute({"aria-label":"Project"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"overview"} } only %}
+          {% block content %}
+          <button type="button">Overview</button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"activity"} } only %}
+          {% block content %}
+          <button type="button">Activity</button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"settings"} } only %}
+          {% block content %}
+          <button type="button">Settings</button>
+          {% endblock %}
+        {% endembed %}
+        {{ include('uisdk:tabs-indicator', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      <div data-slot="stack">
+        {% embed 'uisdk:tabs-panel' with { options: {"value":"overview"} } only %}
+          {% block content -%}
+            The launch is on track for Friday, with 4 of 6 tasks done.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-panel' with { options: {"value":"activity"} } only %}
+          {% block content -%}
+            Inès Moreau deployed to production and Kofi Mensah left a review.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-panel' with { options: {"value":"settings"} } only %}
+          {% block content -%}
+            Rename the project, transfer it to another team or archive it.
+          {%- endblock %}
+        {% endembed %}
+      </div>
+      {% endblock %}
+{% endembed %}

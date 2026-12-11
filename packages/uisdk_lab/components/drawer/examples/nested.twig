@@ -1,0 +1,96 @@
+{% embed 'uisdk:drawer' only %}
+  {% block content %}
+      {% embed 'uisdk:drawer-trigger' only %}
+        {% block content -%}
+          <button>Account</button>
+        {%- endblock %}
+      {% endembed %}
+      {{ include('uisdk:drawer-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+      {% embed 'uisdk:drawer-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        <div data-slot="grip" aria-hidden="true"></div>
+        <div data-slot="stack">
+          {% embed 'uisdk:drawer-title' only %}
+            {% block content -%}
+              Account
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:drawer-description' only %}
+            {% block content -%}
+              Manage how you sign in.
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        <dl>
+          <div data-slot="row">
+            <dt>Email</dt>
+            <dd>hollis@example.com</dd>
+          </div>
+          <div data-slot="row">
+            <dt>Password</dt>
+            <dd>Changed 3 months ago</dd>
+          </div>
+          <div data-slot="row">
+            <dt>Two-factor</dt>
+            <dd>On</dd>
+          </div>
+        </dl>
+        <div data-slot="stack">
+          {% embed 'uisdk:drawer' only %}
+            {% block content %}
+            {% embed 'uisdk:drawer-trigger' only %}
+              {% block content -%}
+                <button>Change Password</button>
+              {%- endblock %}
+            {% endembed %}
+            {{ include('uisdk:drawer-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+            {% embed 'uisdk:drawer-content' with { attributes: create_attribute({"hidden":""}) } only %}
+              {% block content %}
+              <div data-slot="grip" aria-hidden="true"></div>
+              <div data-slot="stack">
+                {% embed 'uisdk:drawer-title' only %}
+                  {% block content -%}
+                    Change password
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:drawer-description' only %}
+                  {% block content -%}
+                    Use at least 12 characters.
+                  {%- endblock %}
+                {% endembed %}
+              </div>
+              {% embed 'uisdk:field' only %}
+                {% block content %}
+                {% embed 'uisdk:field-label' only %}
+                  {% block content -%}
+                    New password
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:input' only %}
+                  {% block content %}
+                  <input type="password" />
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              <div data-slot="stack">
+                {% embed 'uisdk:drawer-close' only %}
+                  {% block content -%}
+                    <button data-variant="solid">Update</button>
+                  {%- endblock %}
+                {% endembed %}
+              </div>
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:drawer-close' only %}
+            {% block content -%}
+              <button data-variant="solid">Done</button>
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

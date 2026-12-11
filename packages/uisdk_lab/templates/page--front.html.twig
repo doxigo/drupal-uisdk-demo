@@ -1,0 +1,87 @@
+{{ lab_metadata }}
+{% set example_path = 'components/' ~ slug ~ '/examples/' ~ (variant ?? 'local') ~ '.twig' %}
+{% set example_template = '@uisdk_lab/' ~ example_path %}
+<div class="lab">
+  <header class="lab-bar">
+    <a class="lab-brand" href="?component=accordion">UI SDK <span>Lab</span></a>
+    <span class="lab-platform">Drupal SDC</span>
+  </header>
+  <div class="lab-layout">
+    <nav class="lab-nav" aria-label="Component catalog">
+      <a class="lab-sink-link" href="?component=sink{{ reference ? '&view=upstream' }}#main-content"{% if slug == 'sink' %} aria-current="page"{% endif %}>Sink examples</a>
+      <label class="lab-nav-heading" for="lab-filter">Components <span>{{ catalog|length }}</span></label>
+      <input id="lab-filter" type="search" placeholder="Find a component" autocomplete="off">
+      <div class="lab-links" id="lab-links">
+        {% for key, item in catalog %}
+          <a href="?component={{ key }}{{ reference and key != 'overlays' ? '&view=upstream' }}#main-content"{% if key == slug %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </div>
+      <p id="lab-empty" hidden>No matching components.</p>
+    </nav>
+    <main id="main-content" tabindex="-1" class="lab-main" data-family="{{ slug }}" data-variant-id="{{ variant }}" data-sdk-base="{{ sdk_assets }}" data-demo-script="{{ demo_script }}" data-view="{{ reference ? 'upstream' : 'drupal' }}">
+      <div class="lab-heading">
+        <h1>{{ entry.title }}</h1>
+        <p>{{ entry.summary }}</p>
+        <a href="{{ entry.docs }}{{ demo.anchor ? '#' ~ demo.anchor }}">{{ slug == 'sink' ? 'View this example in the UI SDK Sink' : 'Upstream documentation' }} <span aria-hidden="true">&#8599;</span></a>
+      </div>
+      <section class="lab-test" aria-labelledby="lab-preview">
+        <header>
+          <h2 id="lab-preview">{{ demo ? 'Preview' : 'Local overlay example' }}</h2>
+          {% if demo %}
+            <nav aria-label="Preview renderer" class="lab-views">
+              <a href="?component={{ slug }}&amp;variant={{ variant }}#lab-preview"{% if not reference %} aria-current="page"{% endif %}>Drupal SDC</a>
+              <a href="?component={{ slug }}&amp;variant={{ variant }}&amp;view=upstream#lab-preview"{% if reference %} aria-current="page"{% endif %}>Upstream</a>
+            </nav>
+          {% endif %}
+          <a href="?component={{ slug }}{{ variant ? '&variant=' ~ variant }}{{ reference ? '&view=upstream' }}#lab-preview">Reset</a>
+        </header>
+        {% if variants|length > 1 %}
+          <form class="lab-variant" action="#lab-preview" method="get">
+            <input type="hidden" name="component" value="{{ slug }}">
+            {% if reference %}<input type="hidden" name="view" value="upstream">{% endif %}
+            <label for="lab-variant">{{ slug == 'sink' ? 'Sink example' : 'Variant' }}</label>
+            <select id="lab-variant" name="variant">
+              {% for key, item in variants %}<option value="{{ key }}"{% if key == variant %} selected{% endif %}>{{ item.label }}</option>{% endfor %}
+            </select>
+            <button type="submit">Show</button>
+          </form>
+        {% endif %}
+        <div class="lab-canvas"{% if demo.name %} data-example="{{ demo.name }}" data-frame="{{ demo.frame }}"{% endif %}><div class="lab-example">{% if not reference %}{% include example_template only %}{% endif %}</div></div>
+        <output id="lab-event" aria-live="off">Ready</output>
+      </section>
+      <details class="lab-source">
+        <summary>Twig source <span class="lab-source-path">uisdk_lab/{{ example_path }}</span></summary>
+        <pre id="lab-twig"><code>{{ source(example_template)|escape }}</code></pre>
+      </details>
+      {% if slug == 'sink' %}
+        {% if demo.behavior %}
+          {% set behavior_path = 'components/sink/' ~ demo.behavior %}
+          <details class="lab-source">
+            <summary>Drupal behavior <span class="lab-source-path">uisdk_lab/{{ behavior_path }}</span></summary>
+            <pre><code data-language="javascript">{{ source('@uisdk_lab/' ~ behavior_path)|escape }}</code></pre>
+          </details>
+        {% endif %}
+        <section class="lab-parts" aria-labelledby="lab-parts">
+          <h2 id="lab-parts">Components used</h2>
+          <ul>{% for family in demo.families %}
+            <li><a href="?component={{ family }}#main-content">{{ catalog[family].title }}</a></li>
+          {% endfor %}</ul>
+        </section>
+      {% else %}
+        <section class="lab-parts" aria-labelledby="lab-parts">
+          <h2 id="lab-parts">Parts <span>{{ entry.parts|length }}</span></h2>
+          {% for part in entry.parts %}
+            <details>
+              <summary><code>{{ 'uisdk:' ~ part.tag|slice(3) }}</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;{{ part.tag }}&gt;</code></dd>
+                {% if part.attributes %}<dt>Options</dt><dd>{{ part.attributes|join(', ') }}</dd>{% endif %}
+                {% if part.events %}<dt>Events</dt><dd>{{ part.events|join(', ') }}</dd>{% endif %}
+              </dl>
+            </details>
+          {% endfor %}
+        </section>
+      {% endif %}
+    </main>
+  </div>
+</div>

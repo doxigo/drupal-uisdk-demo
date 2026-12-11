@@ -1,0 +1,45 @@
+<div data-slot="stack">
+      {% embed 'uisdk:label' with { attributes: create_attribute({"for":"shipping-speed"}) } only %}
+        {% block content -%}
+          Shipping speed
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:radio-group' with { options: {"default-value":"standard"}, attributes: create_attribute({"id":"shipping-speed"}) } only %}
+        {% block content %}
+        
+              {% embed 'uisdk:label' only %}
+                {% block content %}
+                {% embed 'uisdk:radio' with { options: {"value":"standard"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+                Standard
+                {% endblock %}
+              {% endembed %}
+            
+              {% embed 'uisdk:label' only %}
+                {% block content %}
+                {% embed 'uisdk:radio' with { options: {"value":"express"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+                Express
+                {% endblock %}
+              {% endembed %}
+            
+              {% embed 'uisdk:label' only %}
+                {% block content %}
+                {% embed 'uisdk:radio' with { options: {"value":"overnight"} } only %}
+                  {% block content %}
+                  {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                  {% endblock %}
+                {% endembed %}
+                Overnight
+                {% endblock %}
+              {% endembed %}
+            
+        {% endblock %}
+      {% endembed %}
+    </div>

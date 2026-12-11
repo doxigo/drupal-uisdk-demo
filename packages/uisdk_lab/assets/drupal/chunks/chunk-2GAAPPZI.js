@@ -1,0 +1,1 @@
+var{createTokenInputController:e,defaultCodec:t,fromText:o,toLabel:a,toText:n}=await import(new URL(document.querySelector(".lab-main").dataset.sdkBase+"token-input.js",location.href));export{o as a,a as b,n as c};

@@ -1,0 +1,36 @@
+<div data-slot="stack">
+      <button type="button" aria-haspopup="dialog">Review Changes</button>
+      {% embed 'uisdk:alert-dialog' only %}
+        {% block content %}
+        {{ include('uisdk:alert-dialog-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+        {% embed 'uisdk:alert-dialog-content' with { attributes: create_attribute({"hidden":""}) } only %}
+          {% block content %}
+          <div data-slot="stack">
+            {% embed 'uisdk:alert-dialog-title' only %}
+              {% block content -%}
+                Discard unsaved changes?
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:alert-dialog-description' only %}
+              {% block content %}
+              Your edits will be lost if you leave without saving.
+              {% endblock %}
+            {% endembed %}
+          </div>
+          <div data-slot="row">
+            {% embed 'uisdk:alert-dialog-close' only %}
+              {% block content %}
+              <button>Keep Editing</button>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:alert-dialog-close' with { options: {"value":"confirm"} } only %}
+              {% block content %}
+              <button data-variant="solid">Discard</button>
+              {% endblock %}
+            {% endembed %}
+          </div>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

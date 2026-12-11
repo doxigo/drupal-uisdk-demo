@@ -1,0 +1,13 @@
+{
+  "name": "drupal-uisdk-theme",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "generate": "node scripts/components.mjs",
+    "update:sdk": "npm update @ui-sdk/core @ui-sdk/web --ignore-scripts && npm run generate && npm run build"
+  },
+  "dependencies": {
+    "@ui-sdk/core": "latest",
+    "@ui-sdk/web": "latest"
+  }
+}

@@ -1,0 +1,17 @@
+<button>Send Message</button>
+    {% embed 'uisdk:toast-region' with { options: {"shortcut":"alt+t"}, attributes: create_attribute({"aria-label":"Alerts"}) } only %}
+      {% block content %}
+      <template>
+        {% embed 'uisdk:toast' only %}
+          {% block content %}
+          {{ include('uisdk:toast-title', {}, with_context = false) }}
+          {% embed 'uisdk:toast-action' only %}
+            {% block content -%}
+              <button data-variant="solid"></button>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </template>
+      {% endblock %}
+    {% endembed %}

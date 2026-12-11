@@ -1,0 +1,24 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Hover card"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        container: {"type":"string"}
+        open: {"type":"boolean"}
+        default-open: {"type":"boolean"}
+        delay: {"type":"number"}
+        close-delay: {"type":"number"}
+        disabled: {"type":"boolean"}
+        debug: {"type":"boolean"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/hover-card

@@ -1,0 +1,17 @@
+{% embed 'uisdk:resizable' only %}
+  {% block content %}
+      {% embed 'uisdk:resizable-panel' with { options: {"default-size":35,"min-size":20,"collapsible":true} } only %}
+        {% block content %}
+        <h3>Files</h3>
+        <span data-slot="hint">35%</span>
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:resizable-handle', { attributes: create_attribute({"aria-label":"Resize files"}) }, with_context = false) }}
+      {% embed 'uisdk:resizable-panel' with { options: {"min-size":30} } only %}
+        {% block content %}
+        <h3>Editor</h3>
+        <span data-slot="hint">65%</span>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

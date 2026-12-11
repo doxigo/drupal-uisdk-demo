@@ -1,0 +1,4 @@
+@layer lab-examples {
+@scope([data-example]){[data-slot=button]:not([data-pending]) [data-show=pending],[data-slot=button][data-pending] [data-show=idle]{display:none}}
+
+}

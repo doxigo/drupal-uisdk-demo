@@ -1,0 +1,21 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button type="button">Upload Next</button>
+        <button type="button">Reset</button>
+      </div>
+      {% embed 'uisdk:progress' only %}
+        {% block content %}
+        {% embed 'uisdk:progress-label' only %}
+          {% block content -%}
+            Uploading photos
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:progress-value', {}, with_context = false) }}
+        {% embed 'uisdk:progress-track' only %}
+          {% block content %}
+          {{ include('uisdk:progress-indicator', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

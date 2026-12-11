@@ -1,0 +1,149 @@
+<div>
+      <div data-slot="controls">
+        <input type="search" aria-label="Search questions" placeholder="Search questions…" />
+      </div>
+      {% embed 'uisdk:accordion' with { options: {"multiple":true} } only %}
+        {% block content %}
+        
+              {% embed 'uisdk:accordion-item' with { options: {"value":"returns"} } only %}
+                {% block content %}
+                {% embed 'uisdk:accordion-header' only %}
+                  {% block content %}
+                  <h3>
+                    {% embed 'uisdk:accordion-trigger' only %}
+                      {% block content %}
+                      <button type="button" aria-expanded="false">
+                        <span>What is your return policy?</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                      </button>
+                      {% endblock %}
+                    {% endembed %}
+                  </h3>
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                  {% block content %}
+                  Return any unused item within 30 days. Once it reaches us, your refund is on its way.
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-item' with { options: {"value":"refunds"} } only %}
+                {% block content %}
+                {% embed 'uisdk:accordion-header' only %}
+                  {% block content %}
+                  <h3>
+                    {% embed 'uisdk:accordion-trigger' only %}
+                      {% block content %}
+                      <button type="button" aria-expanded="false">
+                        <span>How long do refunds take?</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                      </button>
+                      {% endblock %}
+                    {% endembed %}
+                  </h3>
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                  {% block content %}
+                  Refunds reach your card within 5 to 7 business days after we receive the item.
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-item' with { options: {"value":"shipping"} } only %}
+                {% block content %}
+                {% embed 'uisdk:accordion-header' only %}
+                  {% block content %}
+                  <h3>
+                    {% embed 'uisdk:accordion-trigger' only %}
+                      {% block content %}
+                      <button type="button" aria-expanded="false">
+                        <span>Do you ship internationally?</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                      </button>
+                      {% endblock %}
+                    {% endembed %}
+                  </h3>
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                  {% block content %}
+                  We ship to 40 countries. Duties are included in the price at checkout.
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-item' with { options: {"value":"tracking"} } only %}
+                {% block content %}
+                {% embed 'uisdk:accordion-header' only %}
+                  {% block content %}
+                  <h3>
+                    {% embed 'uisdk:accordion-trigger' only %}
+                      {% block content %}
+                      <button type="button" aria-expanded="false">
+                        <span>How do I track my order?</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                      </button>
+                      {% endblock %}
+                    {% endembed %}
+                  </h3>
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                  {% block content %}
+                  Every shipping email has a tracking link. You'll also find it under Orders.
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-item' with { options: {"value":"exchange"} } only %}
+                {% block content %}
+                {% embed 'uisdk:accordion-header' only %}
+                  {% block content %}
+                  <h3>
+                    {% embed 'uisdk:accordion-trigger' only %}
+                      {% block content %}
+                      <button type="button" aria-expanded="false">
+                        <span>Can I exchange an item for another size?</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                      </button>
+                      {% endblock %}
+                    {% endembed %}
+                  </h3>
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                  {% block content %}
+                  Yes. Start a return, choose Exchange and pick the new size. Shipping is free.
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-item' with { options: {"value":"gift"} } only %}
+                {% block content %}
+                {% embed 'uisdk:accordion-header' only %}
+                  {% block content %}
+                  <h3>
+                    {% embed 'uisdk:accordion-trigger' only %}
+                      {% block content %}
+                      <button type="button" aria-expanded="false">
+                        <span>Can I send an order as a gift?</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                      </button>
+                      {% endblock %}
+                    {% endembed %}
+                  </h3>
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                  {% block content %}
+                  Add a gift note at checkout and we'll leave the prices off the packing slip.
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <p data-slot="hint" role="status"></p>
+    </div>

@@ -1,0 +1,80 @@
+<div data-slot="row">
+      <input id="popover-anchor-1" type="search" placeholder="Search files…" aria-label="Search files" />
+      {% embed 'uisdk:popover' only %}
+        {% block content %}
+        {% embed 'uisdk:popover-trigger' only %}
+          {% block content %}
+          <button aria-label="Search filters"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5H3"></path><path d="M12 19H3"></path><path d="M14 3v4"></path><path d="M16 17v4"></path><path d="M21 12h-9"></path><path d="M21 19h-5"></path><path d="M21 5h-7"></path><path d="M8 10v4"></path><path d="M8 12H3"></path></svg></button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:popover-content' with { options: {"anchor":"#popover-anchor-1","align":"start","side-offset":8} } only %}
+          {% block content %}
+          {% embed 'uisdk:popover-title' only %}
+            {% block content -%}
+              Filters
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:popover-description' only %}
+            {% block content -%}
+              Show only these kinds of files.
+            {%- endblock %}
+          {% endembed %}
+          <div data-slot="stack">
+            
+                  <label data-slot="label">
+                    {% embed 'uisdk:checkbox' with { options: {"default-checked":true} } only %}
+                      {% block content %}
+                      {% embed 'uisdk:checkbox-indicator' only %}
+                        {% block content -%}
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {%- endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                    Documents
+                  </label>
+                
+                  <label data-slot="label">
+                    {% embed 'uisdk:checkbox' only %}
+                      {% block content %}
+                      {% embed 'uisdk:checkbox-indicator' only %}
+                        {% block content -%}
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {%- endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                    Images
+                  </label>
+                
+                  <label data-slot="label">
+                    {% embed 'uisdk:checkbox' with { options: {"default-checked":true} } only %}
+                      {% block content %}
+                      {% embed 'uisdk:checkbox-indicator' only %}
+                        {% block content -%}
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {%- endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                    Shared with me
+                  </label>
+                
+          </div>
+          <div data-slot="row">
+            {% embed 'uisdk:popover-close' only %}
+              {% block content %}
+              <button>Cancel</button>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:popover-close' only %}
+              {% block content %}
+              <button data-variant="solid">Apply</button>
+              {% endblock %}
+            {% endembed %}
+          </div>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

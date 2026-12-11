@@ -1,0 +1,13 @@
+<button>Save Changes</button>
+    {% embed 'uisdk:toast-region' only %}
+      {% block content %}
+      <template>
+        {% embed 'uisdk:toast' only %}
+          {% block content %}
+          {{ include('uisdk:toast-title', {}, with_context = false) }}
+          {{ include('uisdk:toast-progress', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+      </template>
+      {% endblock %}
+    {% endembed %}

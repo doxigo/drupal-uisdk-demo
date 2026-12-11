@@ -1,0 +1,32 @@
+{% embed 'uisdk:collapsible' with { attributes: create_attribute({"data-variant":"card"}) } only %}
+  {% block content %}
+      {% embed 'uisdk:collapsible-trigger' only %}
+        {% block content %}
+        <button type="button" aria-expanded="false">
+          <span data-slot="stack">
+            <span>Order #4189</span>
+            <span data-slot="hint">3 items, $84.00</span>
+          </span>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+        </button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:collapsible-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        
+              <div data-slot="row">
+                <span>Linen shirt</span>
+                <span>$48.00</span>
+              </div>
+              <div data-slot="row">
+                <span>Canvas tote</span>
+                <span>$18.00</span>
+              </div>
+              <div data-slot="row">
+                <span>Wool socks</span>
+                <span>$18.00</span>
+              </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

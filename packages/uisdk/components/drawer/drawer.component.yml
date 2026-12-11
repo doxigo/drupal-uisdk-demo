@@ -1,0 +1,35 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Drawer"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        container: {"type":"string"}
+        open: {"type":"boolean"}
+        default-open: {"type":"boolean"}
+        dismissible: {"type":"boolean"}
+        persistent-elements: {"type":"string"}
+        pending-announcement: {"type":"string"}
+        modal: {"enum":[false,true,"trap-focus"]}
+        close-on-outside-press: {"type":"boolean"}
+        snap-points: {"type":"string"}
+        snap-point: {"anyOf":[{"type":"number"},{"type":"string","pattern":"^[+-]?(?:[0-9]+(?:\\.[0-9]*)?|\\.[0-9]+)(?:[eE][+-]?[0-9]+)?px$"},{"type":"string","pattern":"^[+-]?(?:[0-9]+(?:\\.[0-9]*)?|\\.[0-9]+)(?:[eE][+-]?[0-9]+)?rem$"},{"type":"string","pattern":"^[+-]?(?:[0-9]+(?:\\.[0-9]*)?|\\.[0-9]+)(?:[eE][+-]?[0-9]+)?%$"},{"enum":["content"]}]}
+        default-snap-point: {"anyOf":[{"type":"number"},{"type":"string","pattern":"^[+-]?(?:[0-9]+(?:\\.[0-9]*)?|\\.[0-9]+)(?:[eE][+-]?[0-9]+)?px$"},{"type":"string","pattern":"^[+-]?(?:[0-9]+(?:\\.[0-9]*)?|\\.[0-9]+)(?:[eE][+-]?[0-9]+)?rem$"},{"type":"string","pattern":"^[+-]?(?:[0-9]+(?:\\.[0-9]*)?|\\.[0-9]+)(?:[eE][+-]?[0-9]+)?%$"},{"enum":["content"]}]}
+        side: {"enum":["top","bottom","left","right","start","end","inline-start","inline-end"]}
+        modal-above: {"anyOf":[{"type":"number"},{"type":"string","pattern":"^[+-]?(?:[0-9]+(?:\\.[0-9]*)?|\\.[0-9]+)(?:[eE][+-]?[0-9]+)?px$"},{"type":"string","pattern":"^[+-]?(?:[0-9]+(?:\\.[0-9]*)?|\\.[0-9]+)(?:[eE][+-]?[0-9]+)?rem$"},{"type":"string","pattern":"^[+-]?(?:[0-9]+(?:\\.[0-9]*)?|\\.[0-9]+)(?:[eE][+-]?[0-9]+)?%$"},{"enum":["content"]}]}
+        driver: {"enum":["pointer","auto","scroll-snap"]}
+        expand-on-scroll: {"type":"boolean"}
+        theme-color: {"type":"boolean"}
+        prevent-edge-swipe: {"type":"boolean"}
+        debug: {"type":"boolean"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/drawer

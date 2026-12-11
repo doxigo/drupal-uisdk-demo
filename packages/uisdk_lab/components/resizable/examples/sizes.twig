@@ -1,0 +1,25 @@
+{% embed 'uisdk:resizable' only %}
+  {% block content %}
+      {% embed 'uisdk:resizable-panel' with { options: {"default-size":"200px","min-size":"160px","max-size":"320px"} } only %}
+        {% block content %}
+        <h3>Docs</h3>
+        <ul>
+          <li>Getting Started</li>
+          <li>Components</li>
+          <li>Guides</li>
+        </ul>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:resizable-handle' with { attributes: create_attribute({"aria-label":"Resize navigation"}) } only %}
+        {% block content -%}
+          <div></div>
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:resizable-panel' with { options: {"min-size":30} } only %}
+        {% block content %}
+        <h3>Getting Started</h3>
+        <span data-slot="hint">Install the packages</span>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

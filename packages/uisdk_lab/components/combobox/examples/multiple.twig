@@ -1,0 +1,129 @@
+{% embed 'uisdk:combobox' with { options: {"multiple":true,"default-value":"next, astro"} } only %}
+  {% block content %}
+      <div data-slot="stack">
+        {% embed 'uisdk:combobox-label' only %}
+          {% block content -%}
+            Frameworks
+          {%- endblock %}
+        {% endembed %}
+        <div data-slot="row">
+          {% embed 'uisdk:combobox-chips' only %}
+            {% block content %}
+            {% embed 'uisdk:combobox-input' only %}
+              {% block content %}
+              <input placeholder="Add a framework…" />
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:combobox-trigger' only %}
+            {% block content %}
+            <button aria-label="Show frameworks"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+            {% endblock %}
+          {% endembed %}
+        </div>
+      </div>
+      {% embed 'uisdk:combobox-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        {% embed 'uisdk:combobox-empty' only %}
+          {% block content -%}
+            No frameworks found.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:combobox-list' only %}
+          {% block content %}
+          
+                {% embed 'uisdk:combobox-item' with { options: {"value":"next","label":"Next.js"} } only %}
+                  {% block content %}
+                  Next.js
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"sveltekit","label":"SvelteKit"} } only %}
+                  {% block content %}
+                  SvelteKit
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"nuxt","label":"Nuxt"} } only %}
+                  {% block content %}
+                  Nuxt
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"remix","label":"Remix"} } only %}
+                  {% block content %}
+                  Remix
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"astro","label":"Astro"} } only %}
+                  {% block content %}
+                  Astro
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"solidstart","label":"SolidStart"} } only %}
+                  {% block content %}
+                  SolidStart
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:combobox-item' with { options: {"value":"qwik","label":"Qwik City"} } only %}
+                  {% block content %}
+                  Qwik City
+                  {% embed 'uisdk:combobox-item-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <template>
+        {% embed 'uisdk:combobox-chip' only %}
+          {% block content %}
+          {% embed 'uisdk:combobox-chip-remove' only %}
+            {% block content -%}
+              <button type="button">×</button>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </template>
+      {% endblock %}
+{% endembed %}

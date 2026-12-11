@@ -1,0 +1,45 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:number-input' with { options: {"default-value":1,"min":1} } only %}
+        {% block content %}
+        {% embed 'uisdk:number-input-scrub-area' with { options: {"pixels-per-step":4} } only %}
+          {% block content %}
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Quantity
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:number-input-scrub-area-cursor' only %}
+            {% block content %}
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 8 4 4-4 4"></path><path d="M2 12h20"></path><path d="m6 8-4 4 4 4"></path></svg>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:number-input-group' only %}
+          {% block content %}
+          {% embed 'uisdk:number-input-decrement' only %}
+            {% block content %}
+            <button aria-label="Decrease">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:number-input-control' only %}
+            {% block content %}
+            <input />
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:number-input-increment' only %}
+            {% block content %}
+            <button aria-label="Increase">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>
+            </button>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

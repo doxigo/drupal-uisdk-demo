@@ -1,0 +1,31 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <label data-slot="label">
+          {% embed 'uisdk:checkbox' only %}
+            {% block content %}
+            {% embed 'uisdk:checkbox-indicator' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          Always expanded
+        </label>
+      </div>
+      <button>Add Toast</button>
+      {% embed 'uisdk:toast-region' with { options: {"max-visible":4} } only %}
+        {% block content %}
+        <template>
+          {% embed 'uisdk:toast' only %}
+            {% block content %}
+            <div data-slot="stack">
+              {{ include('uisdk:toast-title', {}, with_context = false) }}
+              {{ include('uisdk:toast-description', {}, with_context = false) }}
+            </div>
+            {% endblock %}
+          {% endembed %}
+        </template>
+        {% endblock %}
+      {% endembed %}
+    </div>

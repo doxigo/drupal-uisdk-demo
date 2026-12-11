@@ -1,0 +1,19 @@
+{% embed 'uisdk:field' with { options: {"name":"feedback"} } only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Feedback
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:textarea' only %}
+        {% block content %}
+        <textarea placeholder="What could we do better?"></textarea>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field-description' only %}
+        {% block content -%}
+          Only the product team can see this.
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

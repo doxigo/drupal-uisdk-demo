@@ -1,0 +1,85 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button type="button">Zoom In</button>
+        <button type="button">Zoom Out</button>
+        <button type="button">Reset</button>
+      </div>
+      {% embed 'uisdk:waterfall' with { options: {"default-expanded":"render","default-value":"metrics"}, attributes: create_attribute({"aria-label":"Dashboard render"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:waterfall-header-row' only %}
+          {% block content %}
+          {% embed 'uisdk:waterfall-column-header' only %}
+            {% block content -%}
+              Span
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:waterfall-column-header' with { attributes: create_attribute({"aria-label":"Timeline"}) } only %}
+            {% block content %}
+            {{ include('uisdk:waterfall-axis', {}, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        
+              {% embed 'uisdk:waterfall-row' with { options: {"value":"render"} } only %}
+                {% block content %}
+                {% embed 'uisdk:waterfall-row-header' only %}
+                  {% block content %}
+                  {% embed 'uisdk:waterfall-indicator' only %}
+                    {% block content -%}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+                    {%- endblock %}
+                  {% endembed %}
+                  render /dashboard
+                  {% endblock %}
+                {% endembed %}
+                {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:waterfall-row' with { options: {"value":"session"} } only %}
+                {% block content %}
+                {% embed 'uisdk:waterfall-row-header' only %}
+                  {% block content %}
+                  
+                  session
+                  {% endblock %}
+                {% endembed %}
+                {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:waterfall-row' with { options: {"value":"metrics"} } only %}
+                {% block content %}
+                {% embed 'uisdk:waterfall-row-header' only %}
+                  {% block content %}
+                  
+                  metrics
+                  {% endblock %}
+                {% endembed %}
+                {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:waterfall-row' with { options: {"value":"alerts"} } only %}
+                {% block content %}
+                {% embed 'uisdk:waterfall-row-header' only %}
+                  {% block content %}
+                  
+                  alerts
+                  {% endblock %}
+                {% endembed %}
+                {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:waterfall-row' with { options: {"value":"html"} } only %}
+                {% block content %}
+                {% embed 'uisdk:waterfall-row-header' only %}
+                  {% block content %}
+                  
+                  stream html
+                  {% endblock %}
+                {% endembed %}
+                {{ include('uisdk:waterfall-bar', {}, with_context = false) }}
+                {% endblock %}
+              {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

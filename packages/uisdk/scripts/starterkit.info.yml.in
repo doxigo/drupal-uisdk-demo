@@ -1,0 +1,11 @@
+name: UI SDK Starterkit
+type: theme
+base theme: uisdk
+description: 'Generate a site theme that inherits UI SDK components.'
+core_version_requirement: ^11.5
+hidden: true
+libraries:
+  - uisdk_starterkit/site
+libraries-extend:
+  uisdk/layer:
+    - uisdk_starterkit/appearance

@@ -1,0 +1,8 @@
+<label data-slot="label">
+      Dark mode
+      {% embed 'uisdk:switch' only %}
+        {% block content %}
+        {{ include('uisdk:switch-thumb', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+    </label>

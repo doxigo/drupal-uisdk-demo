@@ -1,0 +1,25 @@
+{% embed 'uisdk:resizable' with { options: {"auto-save-id":"docs-persistence"} } only %}
+  {% block content %}
+      {% embed 'uisdk:resizable-panel' with { options: {"id":"docs-sidebar","default-size":30,"min-size":20} } only %}
+        {% block content %}
+        <h3>Outline</h3>
+        <ul>
+          <li>Introduction</li>
+          <li>Installation</li>
+          <li>Usage</li>
+        </ul>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:resizable-handle' with { attributes: create_attribute({"aria-label":"Resize outline"}) } only %}
+        {% block content -%}
+          <div></div>
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:resizable-panel' with { options: {"id":"docs-content","min-size":30} } only %}
+        {% block content %}
+        <h3>Introduction</h3>
+        <span data-slot="hint">Last edited by Wren Takahashi</span>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

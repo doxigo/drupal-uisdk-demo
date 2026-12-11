@@ -1,0 +1,50 @@
+{% embed 'uisdk:dialog' only %}
+  {% block content %}
+      {% embed 'uisdk:dialog-trigger' only %}
+        {% block content %}
+        <button>Write a Post</button>
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:dialog-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+      {% embed 'uisdk:dialog-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        <div data-slot="stack">
+          {% embed 'uisdk:dialog-title' only %}
+            {% block content -%}
+              New post
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:dialog-description' only %}
+            {% block content -%}
+              Share an update with your team.
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        {% embed 'uisdk:field' only %}
+          {% block content %}
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Post
+            {%- endblock %}
+          {% endembed %}
+          <textarea placeholder="What's new?"></textarea>
+          {% endblock %}
+        {% endembed %}
+        <div data-slot="row" role="alert" hidden>
+          Discard your changes?
+          <div data-slot="row">
+            <button type="button">Keep Editing</button>
+            <button data-variant="solid" type="button">Discard</button>
+          </div>
+        </div>
+        <div data-slot="row">
+          {% embed 'uisdk:dialog-close' with { options: {"value":"post"} } only %}
+            {% block content %}
+            <button data-variant="solid">Post</button>
+            {% endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

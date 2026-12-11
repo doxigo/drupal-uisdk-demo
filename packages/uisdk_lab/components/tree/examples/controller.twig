@@ -1,0 +1,121 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button type="button">Expand All</button>
+        <button type="button">Collapse All</button>
+        <button type="button">Find Two-Factor</button>
+      </div>
+      {% embed 'uisdk:tree' with { attributes: create_attribute({"aria-label":"Settings"}) } only %}
+        {% block content %}
+        
+      {% embed 'uisdk:tree-item' with { options: {"value":"account"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          {% embed 'uisdk:tree-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          Account
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tree-group' only %}
+          {% block content %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"profile"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          Profile
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"security"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          {% embed 'uisdk:tree-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          Security
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tree-group' only %}
+          {% block content %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"password"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          Password
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"two-factor"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          Two-factor authentication
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"workspace"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          {% embed 'uisdk:tree-item-indicator' only %}
+            {% block content -%}
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            {%- endblock %}
+          {% endembed %}
+          Workspace
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tree-group' only %}
+          {% block content %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"members"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          Members
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tree-item' with { options: {"value":"billing"} } only %}
+        {% block content %}
+        {% embed 'uisdk:tree-item-label' only %}
+          {% block content %}
+          
+          Billing
+          {% endblock %}
+        {% endembed %}
+        
+        {% endblock %}
+      {% endembed %}
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

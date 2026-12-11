@@ -1,0 +1,41 @@
+<form role="search" data-slot="stack">
+      {% embed 'uisdk:autocomplete' with { options: {"submit-on-select":true,"name":"q"} } only %}
+        {% block content %}
+        {% embed 'uisdk:autocomplete-input' only %}
+          {% block content %}
+          <input type="search" aria-label="Search" placeholder="Search…" />
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:autocomplete-content' with { attributes: create_attribute({"hidden":""}) } only %}
+          {% block content %}
+          {% embed 'uisdk:autocomplete-empty' only %}
+            {% block content -%}
+              No results.
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:autocomplete-list' only %}
+            {% block content %}
+            {% embed 'uisdk:autocomplete-item' with { options: {"value":"react hooks"} } only %}
+              {% block content -%}
+                react hooks
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"tailwind grid"} } only %}
+              {% block content -%}
+                tailwind grid
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"web components"} } only %}
+              {% block content -%}
+                web components
+              {%- endblock %}
+            {% endembed %}{% embed 'uisdk:autocomplete-item' with { options: {"value":"vue v-model"} } only %}
+              {% block content -%}
+                vue v-model
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </form>

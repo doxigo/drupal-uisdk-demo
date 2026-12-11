@@ -1,0 +1,29 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button type="button">Mention</button>
+        <button type="button">Insert Date</button>
+      </div>
+      {% embed 'uisdk:trigger-menu' only %}
+        {% block content %}
+        {% embed 'uisdk:field' only %}
+          {% block content %}
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Message
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:trigger-menu-input' only %}
+            {% block content %}
+            <textarea placeholder="Write a message…"></textarea>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:trigger-menu-content' only %}
+          {% block content %}
+          {{ include('uisdk:trigger-menu-list', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

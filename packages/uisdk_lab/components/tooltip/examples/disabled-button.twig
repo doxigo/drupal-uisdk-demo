@@ -1,0 +1,30 @@
+<div data-slot="stack">
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Post title
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:input' only %}
+          {% block content %}
+          <input />
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tooltip' only %}
+        {% block content %}
+        {% embed 'uisdk:tooltip-trigger' only %}
+          {% block content -%}
+            <button data-variant="solid" aria-disabled="true">Publish</button>
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tooltip-content' with { options: {"side":"right"} } only %}
+          {% block content -%}
+            Add a title to publish
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

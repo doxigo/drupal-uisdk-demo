@@ -1,0 +1,79 @@
+<div>
+      <div data-slot="controls">
+        <button type="button">Review security</button>
+      </div>
+      {% embed 'uisdk:accordion' with { options: {"multiple":true,"default-value":"account"} } only %}
+        {% block content %}
+        
+              {% embed 'uisdk:accordion-item' with { options: {"value":"account"} } only %}
+                {% block content %}
+                {% embed 'uisdk:accordion-header' only %}
+                  {% block content %}
+                  <h3>
+                    {% embed 'uisdk:accordion-trigger' only %}
+                      {% block content %}
+                      <button type="button" aria-expanded="true">
+                        Account
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                      </button>
+                      {% endblock %}
+                    {% endembed %}
+                  </h3>
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:accordion-panel' only %}
+                  {% block content %}
+                  Your name, email address and profile photo.
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-item' with { options: {"value":"security"} } only %}
+                {% block content %}
+                {% embed 'uisdk:accordion-header' only %}
+                  {% block content %}
+                  <h3>
+                    {% embed 'uisdk:accordion-trigger' only %}
+                      {% block content %}
+                      <button type="button" aria-expanded="false">
+                        Security
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                      </button>
+                      {% endblock %}
+                    {% endembed %}
+                  </h3>
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                  {% block content %}
+                  Your password, passkeys and two-factor authentication.
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-item' with { options: {"value":"sessions"} } only %}
+                {% block content %}
+                {% embed 'uisdk:accordion-header' only %}
+                  {% block content %}
+                  <h3>
+                    {% embed 'uisdk:accordion-trigger' only %}
+                      {% block content %}
+                      <button type="button" aria-expanded="false">
+                        Sessions
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                      </button>
+                      {% endblock %}
+                    {% endembed %}
+                  </h3>
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                  {% block content %}
+                  Devices signed in to your account in the last 30 days.
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

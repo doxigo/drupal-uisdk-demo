@@ -1,0 +1,60 @@
+<div data-slot="stack">
+      <h3 id="basic-toppings">Toppings</h3>
+      {% embed 'uisdk:checkbox-group' with { options: {"default-value":"cheese"}, attributes: create_attribute({"aria-labelledby":"basic-toppings"}) } only %}
+        {% block content %}
+        
+              <label data-slot="label">
+                {% embed 'uisdk:checkbox' with { options: {"value":"cheese"} } only %}
+                  {% block content %}
+                  {% embed 'uisdk:checkbox-indicator' only %}
+                    {% block content %}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                Cheese
+              </label>
+            
+              <label data-slot="label">
+                {% embed 'uisdk:checkbox' with { options: {"value":"mushrooms"} } only %}
+                  {% block content %}
+                  {% embed 'uisdk:checkbox-indicator' only %}
+                    {% block content %}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                Mushrooms
+              </label>
+            
+              <label data-slot="label">
+                {% embed 'uisdk:checkbox' with { options: {"value":"olives"} } only %}
+                  {% block content %}
+                  {% embed 'uisdk:checkbox-indicator' only %}
+                    {% block content %}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                Olives
+              </label>
+            
+              <label data-slot="label">
+                {% embed 'uisdk:checkbox' with { options: {"value":"peppers"} } only %}
+                  {% block content %}
+                  {% embed 'uisdk:checkbox-indicator' only %}
+                    {% block content %}
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                Peppers
+              </label>
+            
+        {% endblock %}
+      {% endembed %}
+    </div>

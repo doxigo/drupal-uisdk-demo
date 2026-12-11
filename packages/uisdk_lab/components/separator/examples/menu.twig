@@ -1,0 +1,16 @@
+<div data-slot="row">
+      <div data-slot="stack">
+        <span>24</span>
+        <span data-slot="hint">Projects</span>
+      </div>
+      {{ include('uisdk:separator', { options: {"orientation":"vertical"} }, with_context = false) }}
+      <div data-slot="stack">
+        <span>1,280</span>
+        <span data-slot="hint">Followers</span>
+      </div>
+      {{ include('uisdk:separator', { options: {"orientation":"vertical"} }, with_context = false) }}
+      <div data-slot="stack">
+        <span>312</span>
+        <span data-slot="hint">Following</span>
+      </div>
+    </div>

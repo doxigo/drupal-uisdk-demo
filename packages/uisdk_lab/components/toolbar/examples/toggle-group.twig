@@ -1,0 +1,75 @@
+{% embed 'uisdk:toolbar' with { attributes: create_attribute({"aria-label":"Paragraph"}) } only %}
+  {% block content %}
+      {% embed 'uisdk:toggle-group' with { options: {"default-value":"left","deselectable":false}, attributes: create_attribute({"aria-label":"Alignment"}) } only %}
+        {% block content %}
+        
+        {% embed 'uisdk:toggle' with { options: {"value":"left"} } only %}
+          {% block content %}
+          <button aria-label="Align left">
+            {% embed 'uisdk:toggle-icon' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 5H3"></path><path d="M15 12H3"></path><path d="M17 19H3"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+          </button>
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:toggle' with { options: {"value":"center"} } only %}
+          {% block content %}
+          <button aria-label="Align center">
+            {% embed 'uisdk:toggle-icon' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 5H3"></path><path d="M17 12H7"></path><path d="M19 19H5"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+          </button>
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:toggle' with { options: {"value":"right"} } only %}
+          {% block content %}
+          <button aria-label="Align right">
+            {% embed 'uisdk:toggle-icon' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 5H3"></path><path d="M21 12H9"></path><path d="M21 19H7"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+          </button>
+          {% endblock %}
+        {% endembed %}
+      
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:toolbar-separator', {}, with_context = false) }}
+      {% embed 'uisdk:toggle-group' with { attributes: create_attribute({"aria-label":"List"}) } only %}
+        {% block content %}
+        
+        {% embed 'uisdk:toggle' with { options: {"value":"bulleted"} } only %}
+          {% block content %}
+          <button aria-label="Bulleted list">
+            {% embed 'uisdk:toggle-icon' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h.01"></path><path d="M3 12h.01"></path><path d="M3 19h.01"></path><path d="M8 5h13"></path><path d="M8 12h13"></path><path d="M8 19h13"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+          </button>
+          {% endblock %}
+        {% endembed %}
+      
+        {% embed 'uisdk:toggle' with { options: {"value":"numbered"} } only %}
+          {% block content %}
+          <button aria-label="Numbered list">
+            {% embed 'uisdk:toggle-icon' only %}
+              {% block content -%}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5h10"></path><path d="M11 12h10"></path><path d="M11 19h10"></path><path d="M4 4h1v5"></path><path d="M4 9h2"></path><path d="M6.5 20H3.4c0-1 2.6-1.925 2.6-3.5a1.5 1.5 0 0 0-2.6-1.02"></path></svg>
+              {%- endblock %}
+            {% endembed %}
+          </button>
+          {% endblock %}
+        {% endembed %}
+      
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

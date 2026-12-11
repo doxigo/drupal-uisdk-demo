@@ -1,0 +1,38 @@
+{% set instance_id = 'uisdk-radio-legend'|clean_unique_id %}
+{% embed 'uisdk:field-set' with { instance_id: instance_id } only %}
+  {% block content %}
+      <fieldset>
+        <legend id="{{ instance_id }}-legend">Billing period</legend>
+        {% embed 'uisdk:field-description' with { attributes: create_attribute({"id":instance_id ~ "-description"}) } only %}
+          {% block content -%}
+            Yearly billing gets you two months free.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:radio-group' with { options: {"default-value":"monthly"}, attributes: create_attribute({"aria-labelledby":instance_id ~ "-legend","aria-describedby":instance_id ~ "-description"}) } only %}
+          {% block content %}
+          
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"monthly"} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  Monthly
+                  <span data-slot="hint">($12 per month)</span>
+                </label>
+              
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"yearly"} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  Yearly
+                  <span data-slot="hint">($120 per year)</span>
+                </label>
+              
+          {% endblock %}
+        {% endembed %}
+      </fieldset>
+      {% endblock %}
+{% endembed %}

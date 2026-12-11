@@ -1,0 +1,91 @@
+{% embed 'uisdk:dialog' only %}
+  {% block content %}
+      {% embed 'uisdk:dialog-trigger' only %}
+        {% block content %}
+        <button>Account</button>
+        {% endblock %}
+      {% endembed %}
+      {{ include('uisdk:dialog-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+      {% embed 'uisdk:dialog-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        <div data-slot="stack">
+          {% embed 'uisdk:dialog-title' only %}
+            {% block content -%}
+              Account
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:dialog-description' only %}
+            {% block content -%}
+              Manage how you sign in.
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        <div data-slot="card">
+          <div data-slot="stack">
+            <span>Password</span>
+            <span data-slot="hint">Last changed 3 months ago</span>
+          </div>
+          {% embed 'uisdk:dialog' only %}
+            {% block content %}
+            {% embed 'uisdk:dialog-trigger' only %}
+              {% block content %}
+              <button>Change Password</button>
+              {% endblock %}
+            {% endembed %}
+            {{ include('uisdk:dialog-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+            {% embed 'uisdk:dialog-content' with { attributes: create_attribute({"hidden":""}) } only %}
+              {% block content %}
+              <div data-slot="stack">
+                {% embed 'uisdk:dialog-title' only %}
+                  {% block content -%}
+                    Change password
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:dialog-description' only %}
+                  {% block content -%}
+                    Use at least 12 characters.
+                  {%- endblock %}
+                {% endembed %}
+              </div>
+              {% embed 'uisdk:field' only %}
+                {% block content %}
+                {% embed 'uisdk:field-label' only %}
+                  {% block content -%}
+                    New password
+                  {%- endblock %}
+                {% endembed %}
+                {% embed 'uisdk:input' only %}
+                  {% block content %}
+                  <input type="password" />
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              <div data-slot="row">
+                {% embed 'uisdk:dialog-close' only %}
+                  {% block content %}
+                  <button>Cancel</button>
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:dialog-close' only %}
+                  {% block content %}
+                  <button data-variant="solid">Update</button>
+                  {% endblock %}
+                {% endembed %}
+              </div>
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+        </div>
+        <div data-slot="row">
+          {% embed 'uisdk:dialog-close' only %}
+            {% block content %}
+            <button data-variant="solid">Done</button>
+            {% endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,16 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Delivery date
+        {%- endblock %}
+      {% endembed %}
+      {{ include('uisdk:date-input', { options: {"default-value":"2026-11-02"} }, with_context = false) }}
+      {% embed 'uisdk:field-description' only %}
+        {% block content -%}
+          We deliver Monday to Friday.
+        {%- endblock %}
+      {% endembed %}
+      {{ include('uisdk:field-error', {}, with_context = false) }}
+      {% endblock %}
+{% endembed %}

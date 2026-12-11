@@ -1,0 +1,61 @@
+<div data-slot="stack">
+      {% embed 'uisdk:progress' with { options: {"value":120,"max":250} } only %}
+        {% block content %}
+        {% embed 'uisdk:progress-label' only %}
+          {% block content -%}
+            Download
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:progress-value', {}, with_context = false) }}
+        {% embed 'uisdk:progress-track' only %}
+          {% block content %}
+          {{ include('uisdk:progress-indicator', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:progress' with { options: {"value":87.25} } only %}
+        {% block content %}
+        {% embed 'uisdk:progress-label' only %}
+          {% block content -%}
+            Video render
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:progress-value', {}, with_context = false) }}
+        {% embed 'uisdk:progress-track' only %}
+          {% block content %}
+          {{ include('uisdk:progress-indicator', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:progress' with { options: {"value":45,"max":60} } only %}
+        {% block content %}
+        {% embed 'uisdk:progress-label' only %}
+          {% block content -%}
+            Backup
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:progress-value', {}, with_context = false) }}
+        {% embed 'uisdk:progress-track' only %}
+          {% block content %}
+          {{ include('uisdk:progress-indicator', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:progress' with { options: {"value":40,"locale":"de-DE"} } only %}
+        {% block content %}
+        {% embed 'uisdk:progress-label' only %}
+          {% block content -%}
+            Synchronisierung
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:progress-value', {}, with_context = false) }}
+        {% embed 'uisdk:progress-track' only %}
+          {% block content %}
+          {{ include('uisdk:progress-indicator', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}</div>

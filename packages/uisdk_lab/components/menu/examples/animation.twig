@@ -1,0 +1,53 @@
+{% embed 'uisdk:menu' only %}
+  {% block content %}
+      {% embed 'uisdk:menu-trigger' only %}
+        {% block content %}
+        <button>Animated</button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:menu-content' with { options: {"keep-mounted":true} } only %}
+        {% block content %}
+        {% embed 'uisdk:menu-item' only %}
+          {% block content -%}
+            Back
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:menu-item' only %}
+          {% block content -%}
+            Forward
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:menu-item' only %}
+          {% block content -%}
+            Reload
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:menu-separator', {}, with_context = false) }}
+        {% embed 'uisdk:menu-sub' only %}
+          {% block content %}
+          {% embed 'uisdk:menu-sub-trigger' only %}
+            {% block content %}
+            More tools
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:menu-sub-content' only %}
+            {% block content %}
+            {% embed 'uisdk:menu-item' only %}
+              {% block content -%}
+                Save page as…
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:menu-item' only %}
+              {% block content -%}
+                Developer tools
+              {%- endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

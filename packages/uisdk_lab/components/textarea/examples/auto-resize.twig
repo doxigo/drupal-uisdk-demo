@@ -1,0 +1,19 @@
+{% embed 'uisdk:field' with { options: {"name":"notes"} } only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Notes
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:textarea' with { options: {"auto-resize":true} } only %}
+        {% block content %}
+        <textarea placeholder="Add notes for the delivery driver…"></textarea>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field-description' only %}
+        {% block content -%}
+          Your driver sees these notes.
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

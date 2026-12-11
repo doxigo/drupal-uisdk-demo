@@ -1,0 +1,21 @@
+<div data-slot="row">
+      <button>1 Second</button>
+      <button>5 Seconds</button>
+      <button>Until Dismissed</button>
+    </div>
+    {% embed 'uisdk:toast-region' only %}
+      {% block content %}
+      <template>
+        {% embed 'uisdk:toast' only %}
+          {% block content %}
+          {{ include('uisdk:toast-title', {}, with_context = false) }}
+          {% embed 'uisdk:toast-close' only %}
+            {% block content -%}
+              <button data-variant="solid"></button>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </template>
+      {% endblock %}
+    {% endembed %}

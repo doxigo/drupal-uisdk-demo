@@ -1,0 +1,80 @@
+@font-face { font-family: "Lab Geist"; font-style: normal; font-weight: 100 900; font-display: swap; src: url(../assets/fonts/geist-latin.woff2) format("woff2"); }
+@font-face { font-family: "Lab Geist Mono"; font-style: normal; font-weight: 100 900; font-display: swap; src: url(../assets/fonts/geist-mono-latin.woff2) format("woff2"); }
+.lab {
+  --ink: #20231f;
+  --rule: #d9ddd5;
+  --accent: #265f42;
+  color: var(--ink);
+  background: #fcfcf9;
+  color-scheme: light;
+  min-height: 100vh;
+  font: 1rem/1.5 "Inter", system-ui, sans-serif;
+}
+body:has(.lab) { margin: 0; }
+.lab-bar { display: flex; align-items: baseline; gap: 1.3rem; padding: .95rem clamp(1rem, 4vw, 4rem); border-bottom: 1px solid var(--rule); }
+.lab-brand { color: var(--ink); font-weight: 750; font-size: 1.4rem; letter-spacing: -.06em; text-decoration: none; }
+.lab-brand span { font: italic 1.55rem/1 Georgia, serif; }
+.lab-platform, .lab-nav-heading, .lab-test > header, .lab-test > output, .lab-parts h2 span { font: .77rem/1.5 "IBM Plex Mono", ui-monospace, monospace; }
+.lab-platform { border-inline-start: 1px solid var(--rule); padding-inline-start: 1.3rem; color: #515e51; }
+.lab-layout { max-width: 94rem; margin: auto; display: grid; grid-template-columns: clamp(14rem, 21vw, 19rem) minmax(0, 1fr); }
+.lab-nav { position: sticky; top: 0; align-self: start; height: 100dvh; padding: 2rem 1.25rem 2rem clamp(1rem, 3vw, 3rem); border-inline-end: 1px solid var(--rule); display: flex; flex-direction: column; gap: .7rem; }
+.lab-nav-heading, .lab-test > header { display: flex; align-items: center; justify-content: space-between; }
+.lab-nav-heading span, .lab-parts h2 span { color: #59685b; }
+#lab-filter { width: 100%; border: 1px solid #adb7ac; border-radius: .35rem; padding: .55rem .65rem; background: white; color: inherit; font: inherit; font-size: .9rem; }
+.lab-sink-link { align-self: flex-start; color: var(--accent); text-underline-offset: .18em; }
+.lab-sink-link[aria-current] { font-weight: 650; }
+.lab-parts li a { color: var(--accent); }
+.lab-links { overflow-y: auto; }
+.lab-links a { display: block; text-decoration: none; padding: .32rem .72rem; font-size: .89rem; border-inline-start: 2px solid transparent; color: #425046; }
+.lab-links a:hover { background: #f0f3ed; }
+.lab-links a[aria-current] { color: var(--accent); border-color: var(--accent); background: #e9f0e8; font-weight: 650; }
+.lab [hidden]:not([hidden="until-found"]) { display: none !important; }
+.lab-main { width: 100%; max-width: 66rem; min-width: 0; padding: clamp(1.7rem, 4vw, 4rem) clamp(1rem, 5vw, 5rem) 4rem; }
+.lab-heading h1 { margin: 0; font: 500 clamp(2.75rem, 6vw, 5rem)/1.06 "Instrument Serif", Georgia, serif; letter-spacing: -.055em; }
+.lab-heading p { margin: .7rem 0 .5rem; max-width: 58ch; font-size: 1.1rem; color: #455046; }
+.lab-heading a, .lab-test > header a { color: var(--accent); text-underline-offset: .18em; }
+.lab-test { display: grid; grid-template-columns: minmax(0, 1fr); margin-top: 2rem; border: 1px solid var(--rule); border-radius: .6rem; background: #fff; }
+.lab-test > header { padding: .75rem 1.1rem; border-bottom: 1px solid var(--rule); }
+.lab-test > header h2 { font: inherit; margin: 0; }
+.lab-test { font-family: "Lab Geist", system-ui, sans-serif; }
+/* The documentation's per-example rules take precedence over the frame defaults. */
+@layer base {
+  .lab *, .lab *::before, .lab *::after { box-sizing: border-box; }
+  .lab-canvas svg.lucide { stroke-width: 1.5; }
+  .lab-canvas { display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 0; min-height: 14rem; padding: 3rem 1.5rem; overflow-x: auto; color-scheme: light; --lightningcss-light: initial; --lightningcss-dark: ; --font-geist-mono: "Lab Geist Mono", ui-monospace; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  .lab-canvas[data-frame="compact"] { min-height: 8rem; padding-block: 1.5rem; }
+  .lab-canvas[data-frame="tall"] { min-height: 16rem; }
+  @media (min-width: 40rem) { .lab-canvas { padding-inline: 2.5rem; } }
+  .lab-example { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; width: 100%; min-width: 0; }
+}
+.lab-views { display: flex; gap: .15rem; background: #f2f4ef; padding: .15rem; border-radius: .4rem; }
+.lab-test .lab-views a { padding: .22rem .5rem; text-decoration: none; border-radius: .27rem; color: #455046; }
+.lab-views a[aria-current] { background: white; box-shadow: 0 0 0 1px var(--rule); font-weight: 600; }
+.lab-variant { display: flex; align-items: center; gap: .65rem; padding: .65rem 1.1rem; border-bottom: 1px solid var(--rule); font-size: .9rem; }
+.lab-variant select, .lab-variant button { min-width: 0; padding: .35rem .55rem; border: 1px solid #adb7ac; border-radius: .3rem; background: white; color: inherit; font: inherit; }
+.lab-variant select { flex: 0 1 auto; }
+.lab-variant button { cursor: pointer; }
+.lab-test > output { display: block; border-top: 1px solid var(--rule); padding: .5rem 1rem; color: #536054; overflow-wrap: anywhere; }
+.lab-source, .lab-parts details { border-bottom: 1px solid var(--rule); padding-block: .8rem; }
+.lab summary { cursor: pointer; }
+.lab-source-path { display: inline-block; max-width: 100%; overflow-wrap: anywhere; color: #515e51; font: .8rem/1.5 ui-monospace, monospace; }
+.lab-source pre { overflow: auto; max-height: 30rem; padding: 1rem; color: #e4ede5; background: #202721; border-radius: .35rem; font: .875rem/1.65 ui-monospace, monospace; tab-size: 2; }
+.lab-source pre > code { padding: 0; color: inherit; background: transparent; font: inherit; }
+.lab-source .token.punctuation, .lab-source .token.operator { color: #b7c8c1; }
+.lab-source .token.keyword, .lab-source .token.boolean { color: #e4b9ff; }
+.lab-source .token.tag { color: #8edee9; }
+.lab-source .token.attr-name, .lab-source .token.number { color: #ffd59e; }
+.lab-source .token.string, .lab-source .token.attr-value { color: #bce4a7; }
+.lab-source .token.comment { color: #a8b8b0; }
+.lab-parts h2 { margin: 2rem 0 .4rem; font-size: 1.2rem; }
+.lab-parts dl { margin: .8rem 1rem; font-size: .9rem; }
+.lab-parts dt { font-weight: 650; }
+.lab-parts dd { margin: .12rem 0 .6rem; overflow-wrap: anywhere; }
+.lab :is(.lab-links a, .lab-views a, .lab-source summary):focus-visible { outline: 2px solid #245c91; outline-offset: 2px; }
+@media (max-width: 48rem) {
+  .lab-layout { display: block; }
+  .lab-nav { position: static; height: auto; padding: 1rem; border: 0; border-bottom: 1px solid var(--rule); }
+  .lab-links { max-height: 8rem; columns: 2; column-fill: auto; }
+  .lab-main { padding-block-start: 1.5rem; }
+  .lab-source pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+}

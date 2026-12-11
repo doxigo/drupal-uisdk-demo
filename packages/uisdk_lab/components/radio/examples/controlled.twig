@@ -1,0 +1,46 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button type="button">Choose Team</button>
+      </div>
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Plan
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:radio-group' with { options: {"default-value":"pro"} } only %}
+          {% block content %}
+          
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"starter"} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  Starter
+                </label>
+              
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"pro"} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  Pro
+                </label>
+              
+                <label data-slot="label">
+                  {% embed 'uisdk:radio' with { options: {"value":"team"} } only %}
+                    {% block content %}
+                    {{ include('uisdk:radio-indicator', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  Team
+                </label>
+              
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

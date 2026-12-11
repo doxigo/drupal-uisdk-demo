@@ -1,0 +1,86 @@
+{% embed 'uisdk:command' only %}
+  {% block content %}
+      <div data-slot="row"></div>
+      {% embed 'uisdk:command-input' only %}
+        {% block content %}
+        <input aria-label="Search commands" placeholder="What do you need?" />
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:command-empty' only %}
+        {% block content -%}
+          No results found.
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:command-list' only %}
+        {% block content %}
+        {% embed 'uisdk:command-page' only %}
+          {% block content %}
+          {% embed 'uisdk:command-group' only %}
+            {% block content %}
+            {% embed 'uisdk:command-group-label' only %}
+              {% block content -%}
+                Workspace
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:command-item' with { options: {"value":"theme","page":"theme"} } only %}
+              {% block content %}
+              {% embed 'uisdk:command-item-icon' only %}
+                {% block content -%}
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg>
+                {%- endblock %}
+              {% endembed %}
+              Change theme…
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:command-item' with { options: {"value":"teams","page":"teams"} } only %}
+              {% block content %}
+              {% embed 'uisdk:command-item-icon' only %}
+                {% block content -%}
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg>
+                {%- endblock %}
+              {% endembed %}
+              Switch team…
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:command-page' with { options: {"value":"theme"} } only %}
+          {% block content %}
+          {% embed 'uisdk:command-item' with { options: {"value":"light"} } only %}
+            {% block content -%}
+              Light
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"dark"} } only %}
+            {% block content -%}
+              Dark
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"system"} } only %}
+            {% block content -%}
+              System
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:command-page' with { options: {"value":"teams"} } only %}
+          {% block content %}
+          {% embed 'uisdk:command-item' with { options: {"value":"design"} } only %}
+            {% block content -%}
+              Design
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"engineering"} } only %}
+            {% block content -%}
+              Engineering
+            {%- endblock %}
+          {% endembed %}{% embed 'uisdk:command-item' with { options: {"value":"marketing"} } only %}
+            {% block content -%}
+              Marketing
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

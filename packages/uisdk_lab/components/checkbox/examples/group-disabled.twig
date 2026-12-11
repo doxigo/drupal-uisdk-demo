@@ -1,0 +1,112 @@
+<div data-slot="stack">
+      <div data-slot="stack">
+        <h3 id="disabled-backups">Backups</h3>
+        <p data-slot="hint">Managed by your organization.</p>
+        {% embed 'uisdk:checkbox-group' with { options: {"default-value":"photos,documents","disabled":true}, attributes: create_attribute({"aria-labelledby":"disabled-backups"}) } only %}
+          {% block content %}
+          
+                <label data-slot="label">
+                  {% embed 'uisdk:checkbox' with { options: {"value":"photos"} } only %}
+                    {% block content %}
+                    {% embed 'uisdk:checkbox-indicator' only %}
+                      {% block content %}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {% endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                  Photos
+                </label>
+              
+                <label data-slot="label">
+                  {% embed 'uisdk:checkbox' with { options: {"value":"documents"} } only %}
+                    {% block content %}
+                    {% embed 'uisdk:checkbox-indicator' only %}
+                      {% block content %}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {% endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                  Documents
+                </label>
+              
+                <label data-slot="label">
+                  {% embed 'uisdk:checkbox' with { options: {"value":"messages"} } only %}
+                    {% block content %}
+                    {% embed 'uisdk:checkbox-indicator' only %}
+                      {% block content %}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {% endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                  Messages
+                </label>
+              
+          {% endblock %}
+        {% endembed %}
+      </div>
+      <div data-slot="stack">
+        <h3 id="disabled-folders">Sync folders</h3>
+        {% embed 'uisdk:checkbox-group' with { options: {"default-value":"desktop","all-values":"desktop,projects,downloads"}, attributes: create_attribute({"aria-labelledby":"disabled-folders"}) } only %}
+          {% block content %}
+          <label data-slot="label">
+            {% embed 'uisdk:checkbox' with { options: {"parent":true} } only %}
+              {% block content %}
+              {% embed 'uisdk:checkbox-indicator' only %}
+                {% block content %}
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path></svg>
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            Select all
+          </label>
+          <div data-slot="stack">
+            
+                  <label data-slot="label">
+                    {% embed 'uisdk:checkbox' with { options: {"value":"desktop","disabled":true} } only %}
+                      {% block content %}
+                      {% embed 'uisdk:checkbox-indicator' only %}
+                        {% block content %}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {% endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                    Desktop
+                  </label>
+                
+                  <label data-slot="label">
+                    {% embed 'uisdk:checkbox' with { options: {"value":"projects"} } only %}
+                      {% block content %}
+                      {% embed 'uisdk:checkbox-indicator' only %}
+                        {% block content %}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {% endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                    Projects
+                  </label>
+                
+                  <label data-slot="label">
+                    {% embed 'uisdk:checkbox' with { options: {"value":"downloads"} } only %}
+                      {% block content %}
+                      {% embed 'uisdk:checkbox-indicator' only %}
+                        {% block content %}
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                        {% endblock %}
+                      {% endembed %}
+                      {% endblock %}
+                    {% endembed %}
+                    Downloads
+                  </label>
+                
+          </div>
+          {% endblock %}
+        {% endembed %}
+      </div>
+    </div>

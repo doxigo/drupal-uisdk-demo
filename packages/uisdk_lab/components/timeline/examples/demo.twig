@@ -1,0 +1,89 @@
+{% embed 'uisdk:timeline' with { attributes: create_attribute({"aria-label":"Activity"}) } only %}
+  {% block content %}
+      
+            {% embed 'uisdk:timeline-item' only %}
+              {% block content %}
+              {{ include('uisdk:timeline-marker', {}, with_context = false) }}
+              {{ include('uisdk:timeline-connector', {}, with_context = false) }}
+              {% embed 'uisdk:timeline-title' only %}
+                {% block content -%}
+                  Deployed to production
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-time' only %}
+                {% block content -%}
+                  <time datetime="2026-11-10T14:32">Today, 2:32 PM</time>
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-description' only %}
+                {% block content -%}
+                  Version 2.4.1 is live in every region.
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:timeline-item' only %}
+              {% block content %}
+              {{ include('uisdk:timeline-marker', {}, with_context = false) }}
+              {{ include('uisdk:timeline-connector', {}, with_context = false) }}
+              {% embed 'uisdk:timeline-title' only %}
+                {% block content -%}
+                  Checks passed
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-time' only %}
+                {% block content -%}
+                  <time datetime="2026-11-10T14:20">Today, 2:20 PM</time>
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-description' only %}
+                {% block content -%}
+                  312 tests and the bundle size budget.
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:timeline-item' only %}
+              {% block content %}
+              {{ include('uisdk:timeline-marker', {}, with_context = false) }}
+              {{ include('uisdk:timeline-connector', {}, with_context = false) }}
+              {% embed 'uisdk:timeline-title' only %}
+                {% block content -%}
+                  Pull request merged
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-time' only %}
+                {% block content -%}
+                  <time datetime="2026-11-10T13:58">Today, 1:58 PM</time>
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-description' only %}
+                {% block content -%}
+                  Ada merged Cache search results into main.
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:timeline-item' only %}
+              {% block content %}
+              {{ include('uisdk:timeline-marker', {}, with_context = false) }}
+              {{ include('uisdk:timeline-connector', {}, with_context = false) }}
+              {% embed 'uisdk:timeline-title' only %}
+                {% block content -%}
+                  Review requested
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-time' only %}
+                {% block content -%}
+                  <time datetime="2026-11-09T17:05">Yesterday, 5:05 PM</time>
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-description' only %}
+                {% block content -%}
+                  Grace and Linus were asked to review.
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,24 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Accordion item"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        value: {"type":"string"}
+        disabled: {"type":"boolean"}
+        for: {"type":"string"}
+        as-child: {"type":"boolean"}
+    value: { type: string, title: Item value }
+    heading: { type: string, title: Heading }
+    heading_tag: { type: string, enum: [h1, h2, h3, h4, h5, h6] }
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/accordion

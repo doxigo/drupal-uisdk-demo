@@ -1,0 +1,43 @@
+{% embed 'uisdk:tabs' with { options: {"default-value":"reply"} } only %}
+  {% block content %}
+      {% embed 'uisdk:tabs-list' with { attributes: create_attribute({"aria-label":"Comment"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"reply"} } only %}
+          {% block content %}
+          <button type="button">Reply</button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"formatting"} } only %}
+          {% block content %}
+          <button type="button">Formatting</button>
+          {% endblock %}
+        {% endembed %}
+        {{ include('uisdk:tabs-indicator', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"reply","keep-mounted":true} } only %}
+        {% block content %}
+        {% embed 'uisdk:field' only %}
+          {% block content %}
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Message
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:textarea' only %}
+            {% block content %}
+            <textarea rows="3" placeholder="Write a reply…"></textarea>
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"formatting"} } only %}
+        {% block content %}
+        <p>Use **bold**, _italics_ and `code` to format your reply.</p>
+        <p>Paste a link on its own line to show a preview.</p>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

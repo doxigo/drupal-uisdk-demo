@@ -1,0 +1,49 @@
+{% embed 'uisdk:popover' with { options: {"presentation":"sheet"} } only %}
+  {% block content %}
+      {% embed 'uisdk:popover-trigger' only %}
+        {% block content %}
+        <button>Add Reminder</button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:popover-content' only %}
+        {% block content %}
+        {% embed 'uisdk:popover-title' only %}
+          {% block content -%}
+            New reminder
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:popover-description' only %}
+          {% block content -%}
+            We'll notify you at the time you pick.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field' only %}
+          {% block content %}
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Remind me to
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:input' only %}
+            {% block content %}
+            <input value="Send the Q3 roadmap" />
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        <div data-slot="row">
+          {% embed 'uisdk:popover-close' only %}
+            {% block content %}
+            <button>Cancel</button>
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:popover-close' only %}
+            {% block content %}
+            <button data-variant="solid">Save</button>
+            {% endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

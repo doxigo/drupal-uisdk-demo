@@ -1,0 +1,51 @@
+<div data-slot="row">
+      
+            {% embed 'uisdk:field' only %}
+              {% block content %}
+              {% embed 'uisdk:slider' with { options: {"orientation":"vertical","default-value":50} } only %}
+                {% block content %}
+                {% embed 'uisdk:slider-control' only %}
+                  {% block content %}
+                  {% embed 'uisdk:slider-track' only %}
+                    {% block content %}
+                    {{ include('uisdk:slider-indicator', {}, with_context = false) }}
+                    {{ include('uisdk:slider-thumb', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:field-label' only %}
+                {% block content -%}
+                  Bass
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+          
+            {% embed 'uisdk:field' only %}
+              {% block content %}
+              {% embed 'uisdk:slider' with { options: {"orientation":"vertical","default-value":25} } only %}
+                {% block content %}
+                {% embed 'uisdk:slider-control' only %}
+                  {% block content %}
+                  {% embed 'uisdk:slider-track' only %}
+                    {% block content %}
+                    {{ include('uisdk:slider-indicator', {}, with_context = false) }}
+                    {{ include('uisdk:slider-thumb', {}, with_context = false) }}
+                    {% endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:field-label' only %}
+                {% block content -%}
+                  Treble
+                {%- endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+          
+    </div>

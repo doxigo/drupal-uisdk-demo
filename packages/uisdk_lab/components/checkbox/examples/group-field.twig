@@ -1,0 +1,68 @@
+<form data-slot="stack">
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Notifications
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field-description' only %}
+          {% block content -%}
+            Choose how we tell you about your orders.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:checkbox-group' with { options: {"name":"notifications","required":true} } only %}
+          {% block content %}
+          
+                <label data-slot="label">
+                  {% embed 'uisdk:checkbox' with { options: {"value":"email"} } only %}
+                    {% block content %}
+                    {% embed 'uisdk:checkbox-indicator' only %}
+                      {% block content %}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {% endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                  Email
+                </label>
+              
+                <label data-slot="label">
+                  {% embed 'uisdk:checkbox' with { options: {"value":"sms"} } only %}
+                    {% block content %}
+                    {% embed 'uisdk:checkbox-indicator' only %}
+                      {% block content %}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {% endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                  SMS
+                </label>
+              
+                <label data-slot="label">
+                  {% embed 'uisdk:checkbox' with { options: {"value":"push"} } only %}
+                    {% block content %}
+                    {% embed 'uisdk:checkbox-indicator' only %}
+                      {% block content %}
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>
+                      {% endblock %}
+                    {% endembed %}
+                    {% endblock %}
+                  {% endembed %}
+                  Push notifications
+                </label>
+              
+          {% endblock %}
+        {% endembed %}
+        <div>
+          {% embed 'uisdk:field-error' only %}
+            {% block content -%}
+              Choose at least one way to be notified.
+            {%- endblock %}
+          {% endembed %}
+        </div>
+        {% endblock %}
+      {% endembed %}
+      <button type="submit">Save</button>
+    </form>

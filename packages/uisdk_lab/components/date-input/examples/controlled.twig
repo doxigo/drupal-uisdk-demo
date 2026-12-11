@@ -1,0 +1,15 @@
+<div data-slot="stack">
+      <div data-slot="controls">
+        <button type="button">Clear</button>
+      </div>
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Due date
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:date-input', { options: {"default-value":"2026-11-02"} }, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+    </div>

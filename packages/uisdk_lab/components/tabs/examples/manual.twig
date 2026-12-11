@@ -1,0 +1,41 @@
+{% embed 'uisdk:tabs' with { options: {"default-value":"preview","activation":"manual"} } only %}
+  {% block content %}
+      {% embed 'uisdk:tabs-list' with { attributes: create_attribute({"aria-label":"Snippet"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"preview"} } only %}
+          {% block content %}
+          <button type="button">Preview</button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"code"} } only %}
+          {% block content %}
+          <button type="button">Code</button>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"preview"} } only %}
+        {% block content -%}
+          Welcome back, Hollis. You have 3 unread messages.
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"code"} } only %}
+        {% block content %}
+        {% embed 'uisdk:field' only %}
+          {% block content %}
+          {% embed 'uisdk:field-label' only %}
+            {% block content -%}
+              Source
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:input' only %}
+            {% block content %}
+            <input value='&lt;Welcome name="Hollis" unread={3} /&gt;' />
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

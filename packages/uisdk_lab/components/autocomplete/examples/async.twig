@@ -1,0 +1,33 @@
+{% embed 'uisdk:autocomplete' with { options: {"filter":false} } only %}
+  {% block content %}
+      <div data-slot="stack">
+        {% embed 'uisdk:autocomplete-label' only %}
+          {% block content -%}
+            City
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:autocomplete-input' only %}
+          {% block content %}
+          <input placeholder="e.g. Paris" />
+          {% endblock %}
+        {% endembed %}
+      </div>
+      {% embed 'uisdk:autocomplete-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        {{ include('uisdk:autocomplete-status', {}, with_context = false) }}
+        {% embed 'uisdk:autocomplete-empty' only %}
+          {% block content -%}
+            No cities start with “<span></span>”.
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:autocomplete-list', {}, with_context = false) }}
+        {% endblock %}
+      {% endembed %}
+      <template>
+        {% embed 'uisdk:autocomplete-item' only %}
+          {% block content %}
+          {% endblock %}
+        {% endembed %}
+      </template>
+      {% endblock %}
+{% endembed %}

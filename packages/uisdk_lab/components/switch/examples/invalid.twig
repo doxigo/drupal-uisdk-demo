@@ -1,0 +1,33 @@
+<form data-slot="stack">
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        <div data-slot="row">
+          <div data-slot="stack">
+            {% embed 'uisdk:field-label' only %}
+              {% block content -%}
+                Two-factor authentication
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:field-description' only %}
+              {% block content -%}
+                Required for admins of this workspace.
+              {%- endblock %}
+            {% endembed %}
+          </div>
+          {% embed 'uisdk:switch' with { options: {"name":"two-factor","required":true} } only %}
+            {% block content %}
+            {{ include('uisdk:switch-thumb', {}, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+        </div>
+        {% embed 'uisdk:field-error' with { options: {"match":"valueMissing"} } only %}
+          {% block content -%}
+            Turn this on to continue.
+          {%- endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <div data-slot="row">
+        <button type="submit" data-variant="solid">Continue</button>
+      </div>
+    </form>

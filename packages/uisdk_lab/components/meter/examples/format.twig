@@ -1,0 +1,61 @@
+<div data-slot="stack">
+      {% embed 'uisdk:meter' with { options: {"value":120,"max":250} } only %}
+        {% block content %}
+        {% embed 'uisdk:meter-label' only %}
+          {% block content -%}
+            Storage
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:meter-value', {}, with_context = false) }}
+        {% embed 'uisdk:meter-track' only %}
+          {% block content %}
+          {{ include('uisdk:meter-indicator', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:meter' with { options: {"value":1840,"max":2500} } only %}
+        {% block content %}
+        {% embed 'uisdk:meter-label' only %}
+          {% block content -%}
+            Budget
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:meter-value', {}, with_context = false) }}
+        {% embed 'uisdk:meter-track' only %}
+          {% block content %}
+          {{ include('uisdk:meter-indicator', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:meter' with { options: {"value":18,"max":25} } only %}
+        {% block content %}
+        {% embed 'uisdk:meter-label' only %}
+          {% block content -%}
+            Seats
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:meter-value', {}, with_context = false) }}
+        {% embed 'uisdk:meter-track' only %}
+          {% block content %}
+          {{ include('uisdk:meter-indicator', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:meter' with { options: {"value":40,"locale":"de-DE"} } only %}
+        {% block content %}
+        {% embed 'uisdk:meter-label' only %}
+          {% block content -%}
+            Auslastung
+          {%- endblock %}
+        {% endembed %}
+        {{ include('uisdk:meter-value', {}, with_context = false) }}
+        {% embed 'uisdk:meter-track' only %}
+          {% block content %}
+          {{ include('uisdk:meter-indicator', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}</div>

@@ -1,0 +1,46 @@
+{% embed 'uisdk:tabs' with { options: {"default-value":"day","loop":false} } only %}
+  {% block content %}
+      {% embed 'uisdk:tabs-list' with { attributes: create_attribute({"aria-label":"Range"}) } only %}
+        {% block content %}
+        
+              {% embed 'uisdk:tabs-tab' with { options: {"value":"day"} } only %}
+                {% block content %}
+                <button type="button">Day</button>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:tabs-tab' with { options: {"value":"week"} } only %}
+                {% block content %}
+                <button type="button">Week</button>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:tabs-tab' with { options: {"value":"month"} } only %}
+                {% block content %}
+                <button type="button">Month</button>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:tabs-tab' with { options: {"value":"year"} } only %}
+                {% block content %}
+                <button type="button">Year</button>
+                {% endblock %}
+              {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"day"} } only %}
+        {% block content -%}
+          128 visitors today, up 12% from yesterday.
+        {%- endblock %}
+      {% endembed %}{% embed 'uisdk:tabs-panel' with { options: {"value":"week"} } only %}
+        {% block content -%}
+          1,024 visitors this week, up 8% from last week.
+        {%- endblock %}
+      {% endembed %}{% embed 'uisdk:tabs-panel' with { options: {"value":"month"} } only %}
+        {% block content -%}
+          4,210 visitors this month, down 3% from last month.
+        {%- endblock %}
+      {% endembed %}{% embed 'uisdk:tabs-panel' with { options: {"value":"year"} } only %}
+        {% block content -%}
+          48,930 visitors this year, up 21% from last year.
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

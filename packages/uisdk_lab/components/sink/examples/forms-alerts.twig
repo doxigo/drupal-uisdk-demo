@@ -1,0 +1,72 @@
+{{ attach_library('uisdk_lab/sink-alerts') }}
+{% set groups = [
+  { title: 'Trip updates', selected: ['gate', 'delay', 'boarding'], items: {
+    gate: 'Gate changes', delay: 'Delays over 30 min', boarding: 'Boarding calls', belt: 'Baggage belt',
+  } },
+  { title: 'Price drops', selected: [], items: { routes: 'Watched routes', stays: 'Hotels on your list' } },
+] %}
+{% from '@uisdk_lab/components/sink/icons.twig' import icon %}
+{% set marks %}
+  {{ icon('minus', 14, 'sink-mixed') }}
+  {{ icon('check', 14, 'sink-checked') }}
+{% endset %}
+{% set indicator = include('uisdk:checkbox-indicator', {
+  attributes: create_attribute({class: ['fm-box-mark']}), content: marks,
+}, with_context = false) %}
+
+<div class="sink-stage">
+  <div class="fm-alerts">
+    <div class="fm-alerts-head">
+      <p class="fm-alerts-title">Notifications</p>
+      <p class="fm-alerts-sub">Sent to your phone and inbox</p>
+    </div>
+    {% for group in groups %}
+      {% embed 'uisdk:checkbox-group' with {
+        attributes: create_attribute({class: ['fm-al-group'], 'aria-label': group.title}),
+        options: {'default-value': group.selected|join(','), 'all-values': group.items|keys|join(',')},
+        group: group, indicator: indicator,
+      } only %}
+        {% block content %}
+          <label class="fm-al-parent">
+            {{ include('uisdk:checkbox', {
+              options: {parent: true}, attributes: create_attribute({class: ['fm-box']}), content: indicator,
+            }, with_context = false) }}
+            <span class="fm-al-title">{{ group.title }}</span>
+            <span class="fm-al-count"><span data-selected-count>{{ group.selected|length }}</span> of {{ group.items|length }}</span>
+          </label>
+          <div class="fm-al-children">
+            {% for value, label in group.items %}
+              <label class="fm-al-row">
+                {{ include('uisdk:checkbox', {
+                  options: {value: value}, attributes: create_attribute({class: ['fm-box']}), content: indicator,
+                }, with_context = false) }}
+                {{ label }}
+              </label>
+            {% endfor %}
+          </div>
+        {% endblock %}
+      {% endembed %}
+    {% endfor %}
+    <label class="fm-quiet">
+      <span class="fm-quiet-text">
+        <span>Quiet hours</span><span class="fm-quiet-detail">Hold alerts 10 pm – 7 am</span>
+      </span>
+      {{ include('uisdk:switch', {
+        options: {'default-checked': true}, attributes: create_attribute({class: ['fm-sq-switch']}),
+        content: include('uisdk:switch-thumb', {
+          attributes: create_attribute({class: ['fm-sq-thumb']}), content: icon('moon'),
+        }, with_context = false),
+      }, with_context = false) }}
+    </label>
+    {% embed 'uisdk:button' with {options: {'pending-announcement': 'Saving'}} only %}
+      {% block content %}
+        {% from '@uisdk_lab/components/sink/icons.twig' import icon %}
+        <button type="button" class="b-btn fm-alerts-save" data-variant="primary">
+          <span class="sink-idle" data-unsaved>Save preferences</span>
+          <span class="sink-idle" data-saved hidden>{{ icon('check') }} Preferences saved</span>
+          <span class="sink-saving">{{ icon('spinner', 14, 'fm-spin') }} Saving</span>
+        </button>
+      {% endblock %}
+    {% endembed %}
+  </div>
+</div>

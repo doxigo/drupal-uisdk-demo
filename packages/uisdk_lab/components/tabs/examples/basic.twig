@@ -1,0 +1,28 @@
+{% embed 'uisdk:tabs' with { options: {"default-value":"account"} } only %}
+  {% block content %}
+      {% embed 'uisdk:tabs-list' with { attributes: create_attribute({"aria-label":"Settings"}) } only %}
+        {% block content %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"account"} } only %}
+          {% block content %}
+          <button type="button">Account</button>
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:tabs-tab' with { options: {"value":"password"} } only %}
+          {% block content %}
+          <button type="button">Password</button>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"account"} } only %}
+        {% block content %}
+        Update your name, email address and profile photo. Your team sees changes right away.
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"password"} } only %}
+        {% block content %}
+        Choose a new password for hollis@example.com. You stay signed in on this device.
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

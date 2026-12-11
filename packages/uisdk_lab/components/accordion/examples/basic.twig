@@ -1,0 +1,74 @@
+{% embed 'uisdk:accordion' with { options: {"default-value":"shipping"} } only %}
+  {% block content %}
+      
+            {% embed 'uisdk:accordion-item' with { options: {"value":"shipping"} } only %}
+              {% block content %}
+              {% embed 'uisdk:accordion-header' only %}
+                {% block content %}
+                <h3>
+                  {% embed 'uisdk:accordion-trigger' only %}
+                    {% block content %}
+                    <button type="button" aria-expanded="true">
+                      What are your shipping options?
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                    </button>
+                    {% endblock %}
+                  {% endembed %}
+                </h3>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-panel' only %}
+                {% block content %}
+                <p>We offer standard (5 to 7 days), express (2 to 3 days) and overnight shipping.</p><p>Every order ships with tracking, and orders over $50 ship free.</p>
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:accordion-item' with { options: {"value":"returns"} } only %}
+              {% block content %}
+              {% embed 'uisdk:accordion-header' only %}
+                {% block content %}
+                <h3>
+                  {% embed 'uisdk:accordion-trigger' only %}
+                    {% block content %}
+                    <button type="button" aria-expanded="false">
+                      What is your return policy?
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                    </button>
+                    {% endblock %}
+                  {% endembed %}
+                </h3>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                {% block content %}
+                <p>Return any unused item in its original packaging within 30 days. Refunds arrive within 5 to 7 business days.</p>
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:accordion-item' with { options: {"value":"support"} } only %}
+              {% block content %}
+              {% embed 'uisdk:accordion-header' only %}
+                {% block content %}
+                <h3>
+                  {% embed 'uisdk:accordion-trigger' only %}
+                    {% block content %}
+                    <button type="button" aria-expanded="false">
+                      How can I reach support?
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                    </button>
+                    {% endblock %}
+                  {% endembed %}
+                </h3>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:accordion-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                {% block content %}
+                <p>Write to us by email or chat, or call us. We answer within 24 hours on business days.</p>
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,30 @@
+<form>
+      {% embed 'uisdk:token-input' only %}
+        {% block content %}
+        <div data-slot="card">
+          {{ include('uisdk:token-input-editor', { options: {"placeholder":"Ask anything. Type @ or /"}, attributes: create_attribute({"aria-label":"Prompt"}) }, with_context = false) }}
+          <div data-slot="row">
+            <button type="button" data-size="sm">Attach README</button>
+            <button type="submit" data-variant="solid" data-size="sm" data-shape="round" aria-label="Send">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg>
+            </button>
+          </div>
+        </div>
+        {% embed 'uisdk:trigger-menu' only %}
+          {% block content %}
+          {{ include('uisdk:trigger-menu-hint', {}, with_context = false) }}
+          {% embed 'uisdk:trigger-menu-content' only %}
+            {% block content %}
+            {% embed 'uisdk:trigger-menu-empty' only %}
+              {% block content -%}
+                No matches
+              {%- endblock %}
+            {% endembed %}
+            {{ include('uisdk:trigger-menu-list', {}, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </form>

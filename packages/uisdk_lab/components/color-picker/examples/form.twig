@@ -1,0 +1,32 @@
+<form data-slot="stack">
+      {% embed 'uisdk:field' only %}
+        {% block content %}
+        {% embed 'uisdk:field-label' only %}
+          {% block content -%}
+            Brand color
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:color-picker' with { options: {"name":"brand","default-value":"#f97316"} } only %}
+          {% block content %}
+          {% embed 'uisdk:color-picker-area' only %}
+            {% block content %}
+            {{ include('uisdk:color-picker-area-thumb', {}, with_context = false) }}
+            {% endblock %}
+          {% endembed %}
+          <div data-slot="row">
+            {{ include('uisdk:color-picker-swatch', {}, with_context = false) }}
+            {% embed 'uisdk:color-picker-slider' with { options: {"channel":"hue"} } only %}
+              {% block content %}
+              {{ include('uisdk:color-picker-slider-thumb', {}, with_context = false) }}
+              {% endblock %}
+            {% endembed %}
+          </div>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <div data-slot="row">
+        <button type="submit" data-variant="solid">Save</button>
+        <button type="reset">Reset</button>
+      </div>
+    </form>

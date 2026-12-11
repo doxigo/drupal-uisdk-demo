@@ -1,0 +1,125 @@
+{% embed 'uisdk:timeline' with { attributes: create_attribute({"aria-label":"Changelog"}) } only %}
+  {% block content %}
+      
+            {% embed 'uisdk:timeline-item' only %}
+              {% block content %}
+              {{ include('uisdk:timeline-marker', {}, with_context = false) }}
+              {{ include('uisdk:timeline-connector', {}, with_context = false) }}
+              {% embed 'uisdk:timeline-title' only %}
+                {% block content -%}
+                  Version 2.4
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-time' only %}
+                {% block content -%}
+                  <time datetime="2026-10-28">October 28</time>
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-description' only %}
+                {% block content -%}
+                  Faster search and resumable uploads.
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:collapsible' only %}
+                {% block content %}
+                {% embed 'uisdk:collapsible-trigger' only %}
+                  {% block content %}
+                  <button type="button" aria-expanded="false">
+                    What Changed
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                  </button>
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:collapsible-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                  {% block content %}
+                  <ul>
+                    <li>Search now matches file contents, not only names.</li><li>Uploads resume after the connection drops.</li>
+                  </ul>
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:timeline-item' only %}
+              {% block content %}
+              {{ include('uisdk:timeline-marker', {}, with_context = false) }}
+              {{ include('uisdk:timeline-connector', {}, with_context = false) }}
+              {% embed 'uisdk:timeline-title' only %}
+                {% block content -%}
+                  Version 2.3
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-time' only %}
+                {% block content -%}
+                  <time datetime="2026-09-30">September 30</time>
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-description' only %}
+                {% block content -%}
+                  Shared links and a new sidebar.
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:collapsible' only %}
+                {% block content %}
+                {% embed 'uisdk:collapsible-trigger' only %}
+                  {% block content %}
+                  <button type="button" aria-expanded="false">
+                    What Changed
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                  </button>
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:collapsible-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                  {% block content %}
+                  <ul>
+                    <li>Shared links remember the folder they were opened from.</li><li>The sidebar collapses to icons on narrow screens.</li>
+                  </ul>
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:timeline-item' only %}
+              {% block content %}
+              {{ include('uisdk:timeline-marker', {}, with_context = false) }}
+              {{ include('uisdk:timeline-connector', {}, with_context = false) }}
+              {% embed 'uisdk:timeline-title' only %}
+                {% block content -%}
+                  Version 2.2
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-time' only %}
+                {% block content -%}
+                  <time datetime="2026-08-26">August 26</time>
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:timeline-description' only %}
+                {% block content -%}
+                  Dark mode follows your system.
+                {%- endblock %}
+              {% endembed %}
+              {% embed 'uisdk:collapsible' only %}
+                {% block content %}
+                {% embed 'uisdk:collapsible-trigger' only %}
+                  {% block content %}
+                  <button type="button" aria-expanded="false">
+                    What Changed
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                  </button>
+                  {% endblock %}
+                {% endembed %}
+                {% embed 'uisdk:collapsible-panel' with { attributes: create_attribute({"hidden":""}) } only %}
+                  {% block content %}
+                  <ul>
+                    <li>Dark mode follows the system setting.</li><li>Avatars are sharper.</li>
+                  </ul>
+                  {% endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+      {% endblock %}
+{% endembed %}

@@ -1,0 +1,27 @@
+{% embed 'uisdk:popover' with { options: {"open-on-hover":true,"delay":200,"close-delay":150} } only %}
+  {% block content %}
+      {% embed 'uisdk:popover-trigger' only %}
+        {% block content %}
+        <button>@kofi</button>
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:popover-content' with { options: {"side-offset":8} } only %}
+        {% block content %}
+        {{ include('uisdk:popover-arrow', {}, with_context = false) }}
+        {% embed 'uisdk:popover-title' only %}
+          {% block content -%}
+            Kofi Mensah
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:popover-description' only %}
+          {% block content -%}
+            Engineering manager, platform team.
+          {%- endblock %}
+        {% endembed %}
+        <div data-slot="row">
+          <button type="button" data-size="sm" data-variant="solid">Follow</button>
+        </div>
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

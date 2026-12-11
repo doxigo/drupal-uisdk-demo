@@ -1,0 +1,88 @@
+{% set instance_id = 'uisdk-slider-form'|clean_unique_id %}
+<div data-slot="stack">
+      <form id="{{ instance_id }}" data-slot="stack">
+        {% embed 'uisdk:field' only %}
+          {% block content %}
+          {% embed 'uisdk:slider' with { options: {"name":"price","default-value":"200/800","max":1000,"step":10} } only %}
+            {% block content %}
+            <div data-slot="row">
+              {% embed 'uisdk:field-label' only %}
+                {% block content -%}
+                  Price
+                {%- endblock %}
+              {% endembed %}
+              {{ include('uisdk:slider-value', {}, with_context = false) }}
+            </div>
+            {% embed 'uisdk:slider-control' only %}
+              {% block content %}
+              {% embed 'uisdk:slider-track' only %}
+                {% block content %}
+                {{ include('uisdk:slider-indicator', {}, with_context = false) }}
+                {{ include('uisdk:slider-thumb', { attributes: create_attribute({"aria-label":"Minimum price"}) }, with_context = false) }}
+                {{ include('uisdk:slider-thumb', { attributes: create_attribute({"aria-label":"Maximum price"}) }, with_context = false) }}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:field' only %}
+          {% block content %}
+          {% embed 'uisdk:slider' with { options: {"name":"rating","default-value":3,"min":1,"max":5} } only %}
+            {% block content %}
+            <div data-slot="row">
+              {% embed 'uisdk:field-label' only %}
+                {% block content -%}
+                  Minimum rating
+                {%- endblock %}
+              {% endembed %}
+              {{ include('uisdk:slider-value', {}, with_context = false) }}
+            </div>
+            {% embed 'uisdk:slider-control' only %}
+              {% block content %}
+              {% embed 'uisdk:slider-track' only %}
+                {% block content %}
+                {{ include('uisdk:slider-indicator', {}, with_context = false) }}
+                {{ include('uisdk:slider-thumb', {}, with_context = false) }}
+                {% endblock %}
+              {% endembed %}
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </form>
+      {% embed 'uisdk:field' with { instance_id: instance_id } only %}
+        {% block content %}
+        {% embed 'uisdk:slider' with { options: {"name":"distance","form":instance_id,"default-value":25,"max":100,"step":5} } only %}
+          {% block content %}
+          <div data-slot="row">
+            {% embed 'uisdk:field-label' only %}
+              {% block content -%}
+                Distance
+              {%- endblock %}
+            {% endembed %}
+            {{ include('uisdk:slider-value', {}, with_context = false) }}
+          </div>
+          {% embed 'uisdk:slider-control' only %}
+            {% block content %}
+            {% embed 'uisdk:slider-track' only %}
+              {% block content %}
+              {{ include('uisdk:slider-indicator', {}, with_context = false) }}
+              {{ include('uisdk:slider-thumb', {}, with_context = false) }}
+              {% endblock %}
+            {% endembed %}
+            {% endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      <div data-slot="row">
+        <button type="submit" form="{{ instance_id }}" data-variant="solid">Save</button>
+        <button type="reset" form="{{ instance_id }}">Reset</button>
+      </div>
+    </div>

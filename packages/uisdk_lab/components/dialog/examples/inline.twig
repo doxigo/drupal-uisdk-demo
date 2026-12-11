@@ -1,0 +1,40 @@
+<div data-slot="dialog-frame">
+      {% embed 'uisdk:dialog' with { options: {"modal":"trap-focus","close-on-outside-press":false} } only %}
+        {% block content %}
+        {% embed 'uisdk:dialog-trigger' only %}
+          {% block content %}
+          <button>Delete Draft</button>
+          {% endblock %}
+        {% endembed %}
+        {{ include('uisdk:dialog-backdrop', { attributes: create_attribute({"hidden":""}) }, with_context = false) }}
+        {% embed 'uisdk:dialog-content' with { options: {"inline":true}, attributes: create_attribute({"hidden":""}) } only %}
+          {% block content %}
+          <div data-slot="stack">
+            {% embed 'uisdk:dialog-title' only %}
+              {% block content -%}
+                Delete this draft?
+              {%- endblock %}
+            {% endembed %}
+            {% embed 'uisdk:dialog-description' only %}
+              {% block content -%}
+                The preview keeps its dialog inside the frame.
+              {%- endblock %}
+            {% endembed %}
+          </div>
+          <div data-slot="row">
+            {% embed 'uisdk:dialog-close' only %}
+              {% block content %}
+              <button>Cancel</button>
+              {% endblock %}
+            {% endembed %}
+            {% embed 'uisdk:dialog-close' only %}
+              {% block content %}
+              <button data-variant="destructive">Delete</button>
+              {% endblock %}
+            {% endembed %}
+          </div>
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+    </div>

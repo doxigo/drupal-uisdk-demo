@@ -1,0 +1,32 @@
+# Generated from the installed UI SDK manifest by scripts/components.mjs.
+name: "Listbox"
+status: experimental
+props:
+  type: object
+  properties:
+    options:
+      title: UI SDK attributes
+      type: object
+      additionalProperties: false
+      properties:
+        value: {"type":"string"}
+        default-value: {"type":"string"}
+        multiple: {"type":"boolean"}
+        activation: {"enum":["automatic","manual"]}
+        deselectable: {"type":"boolean"}
+        orientation: {"enum":["horizontal","vertical"]}
+        loop: {"type":"boolean"}
+        virtual-focus: {"type":"boolean"}
+        keep-in-view: {"type":"boolean"}
+        disabled: {"type":"boolean"}
+        read-only: {"type":"boolean"}
+        required: {"type":"boolean"}
+        name: {"type":"string"}
+        form: {"type":"string"}
+        debug: {"type":"boolean"}
+slots:
+  content:
+    title: Content
+libraryOverrides:
+  dependencies:
+    - uisdk/listbox

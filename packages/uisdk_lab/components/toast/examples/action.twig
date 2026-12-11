@@ -1,0 +1,22 @@
+<button>Archive Message</button>
+    {% embed 'uisdk:toast-region' only %}
+      {% block content %}
+      <template>
+        {% embed 'uisdk:toast' only %}
+          {% block content %}
+          {{ include('uisdk:toast-title', {}, with_context = false) }}
+          {% embed 'uisdk:toast-close' only %}
+            {% block content -%}
+              <button></button>
+            {%- endblock %}
+          {% endembed %}
+          {% embed 'uisdk:toast-action' only %}
+            {% block content -%}
+              <button data-variant="solid"></button>
+            {%- endblock %}
+          {% endembed %}
+          {% endblock %}
+        {% endembed %}
+      </template>
+      {% endblock %}
+    {% endembed %}

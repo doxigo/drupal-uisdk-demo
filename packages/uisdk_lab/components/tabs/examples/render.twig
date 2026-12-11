@@ -1,0 +1,46 @@
+{% embed 'uisdk:tabs' with { options: {"default-value":"inbox"} } only %}
+  {% block content %}
+      {% embed 'uisdk:tabs-list' with { attributes: create_attribute({"aria-label":"Mail"}) } only %}
+        {% block content %}
+        
+              {% embed 'uisdk:tabs-tab' with { options: {"value":"inbox"} } only %}
+                {% block content %}
+                <button type="button">
+                  Inbox
+                  <span data-slot="badge">12</span>
+                </button>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:tabs-tab' with { options: {"value":"unread"} } only %}
+                {% block content %}
+                <button type="button">
+                  Unread
+                  <span data-slot="badge">3</span>
+                </button>
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:tabs-tab' with { options: {"value":"archived"} } only %}
+                {% block content %}
+                <button type="button">
+                  Archived
+                  
+                </button>
+                {% endblock %}
+              {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:tabs-panel' with { options: {"value":"inbox"} } only %}
+        {% block content -%}
+          12 conversations, 3 of them unread.
+        {%- endblock %}
+      {% endembed %}{% embed 'uisdk:tabs-panel' with { options: {"value":"unread"} } only %}
+        {% block content -%}
+          Hollis Grant, Inès Moreau and Kofi Mensah wrote to you.
+        {%- endblock %}
+      {% endembed %}{% embed 'uisdk:tabs-panel' with { options: {"value":"archived"} } only %}
+        {% block content -%}
+          Nothing archived yet. Archived mail stays searchable.
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

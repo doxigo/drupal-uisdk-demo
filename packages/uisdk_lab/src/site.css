@@ -1,0 +1,8 @@
+@layer ui-sdk, theme, lab-reset, base, lab-examples, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+
+@source "../templates/**/*.twig";
+@source "../components/**/*.twig";
+@source "../../../contrib/uisdk/components/*/examples/*.twig";
+@source "../../uisdk/components/*/examples/*.twig";

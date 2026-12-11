@@ -1,0 +1,32 @@
+{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Verification code
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:otp-input' with { options: {"max-length":6} } only %}
+        {% block content %}
+        {% embed 'uisdk:otp-input-group' only %}
+          {% block content %}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:otp-input-separator' only %}
+          {% block content -%}
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path></svg>
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:otp-input-group' only %}
+          {% block content %}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {{ include('uisdk:otp-input-slot', {}, with_context = false) }}
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}

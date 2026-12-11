@@ -1,0 +1,12 @@
+<div data-slot="row">
+      {% embed 'uisdk:button' only %}
+        {% block content -%}
+          <a href="#installation">Get Started</a>
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:button' with { options: {"disabled":true} } only %}
+        {% block content -%}
+          <a href="#changelog">Changelog</a>
+        {%- endblock %}
+      {% endembed %}
+    </div>
