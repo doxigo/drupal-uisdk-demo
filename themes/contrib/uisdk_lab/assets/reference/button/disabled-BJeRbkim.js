@@ -1,0 +1,1 @@
+import"../chunks/button-BCnIAjrq.js";function e(e){e.innerHTML=`<ui-button disabled><button>Disabled</button></ui-button>`}export{e as mount};

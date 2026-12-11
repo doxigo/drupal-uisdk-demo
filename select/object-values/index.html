@@ -1,0 +1,407 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+    <meta charset="utf-8">
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)">
+<meta name="MobileOptimized" content="width">
+<meta name="HandheldFriendly" content="true">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/drupal-uisdk-demo/core/misc/favicon.ico" type="image/vnd.microsoft.icon">
+
+    <title>Select | Object Values | UI SDK Lab</title>
+    <link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/align.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/container-inline.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/clearfix.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/hidden.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/js.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk/dist/layer.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/css/site.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-tokens-B5fe43vg.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-base-DytmKKIe.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-field-DeRLRkwT.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-select-BrKrXc_R.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-checkbox-CSABtFHp.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-switch-e7tUrvv4.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/css/gallery.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/css/upstream.css">
+
+    
+  <script defer="" src="/drupal-uisdk-demo/variants.js"></script></head>
+  <body>
+        <a href="#main-content" class="visually-hidden focusable">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+    
+<div class="lab">
+  <header class="lab-bar">
+    <a class="lab-brand" href="/drupal-uisdk-demo/accordion/basic/">UI SDK <span>Lab</span></a>
+    <span class="lab-platform">Drupal SDC</span>
+  </header>
+  <div class="lab-layout">
+    <nav class="lab-nav" aria-label="Component catalog">
+      <a class="lab-sink-link" href="/drupal-uisdk-demo/sink/forms-alerts/#main-content">Sink examples</a>
+      <label class="lab-nav-heading" for="lab-filter">Components <span>56</span></label>
+      <input id="lab-filter" type="search" placeholder="Find a component" autocomplete="off">
+      <div class="lab-links" id="lab-links">
+                  <a href="/drupal-uisdk-demo/accordion/basic/#main-content">Accordion</a>
+                  <a href="/drupal-uisdk-demo/alert-dialog/basic/#main-content">Alert Dialog</a>
+                  <a href="/drupal-uisdk-demo/autocomplete/demo/#main-content">Autocomplete</a>
+                  <a href="/drupal-uisdk-demo/avatar/basic/#main-content">Avatar</a>
+                  <a href="/drupal-uisdk-demo/button/basic/#main-content">Button</a>
+                  <a href="/drupal-uisdk-demo/calendar/basic/#main-content">Calendar</a>
+                  <a href="/drupal-uisdk-demo/carousel/basic/#main-content">Carousel</a>
+                  <a href="/drupal-uisdk-demo/checkbox/basic/#main-content">Checkbox</a>
+                  <a href="/drupal-uisdk-demo/collapsible/basic/#main-content">Collapsible</a>
+                  <a href="/drupal-uisdk-demo/color-picker/basic/#main-content">Color Picker</a>
+                  <a href="/drupal-uisdk-demo/combobox/demo/#main-content">Combobox</a>
+                  <a href="/drupal-uisdk-demo/command/demo/#main-content">Command</a>
+                  <a href="/drupal-uisdk-demo/date-input/basic/#main-content">Date Input</a>
+                  <a href="/drupal-uisdk-demo/date-picker/basic/#main-content">Date Picker</a>
+                  <a href="/drupal-uisdk-demo/dialog/basic/#main-content">Dialog</a>
+                  <a href="/drupal-uisdk-demo/drawer/basic/#main-content">Drawer</a>
+                  <a href="/drupal-uisdk-demo/field/input/#main-content">Field</a>
+                  <a href="/drupal-uisdk-demo/file-input/basic/#main-content">File Input</a>
+                  <a href="/drupal-uisdk-demo/hover-card/basic/#main-content">Hover Card</a>
+                  <a href="/drupal-uisdk-demo/image-cropper/basic/#main-content">Image Cropper</a>
+                  <a href="/drupal-uisdk-demo/input/basic/#main-content">Input</a>
+                  <a href="/drupal-uisdk-demo/label/basic/#main-content">Label</a>
+                  <a href="/drupal-uisdk-demo/listbox/basic/#main-content">Listbox</a>
+                  <a href="/drupal-uisdk-demo/menu/basic/#main-content">Menu</a>
+                  <a href="/drupal-uisdk-demo/menubar/demo/#main-content">Menubar</a>
+                  <a href="/drupal-uisdk-demo/meter/basic/#main-content">Meter</a>
+                  <a href="/drupal-uisdk-demo/navigation-menu/basic/#main-content">Navigation Menu</a>
+                  <a href="/drupal-uisdk-demo/number-input/basic/#main-content">Number Input</a>
+                  <a href="/drupal-uisdk-demo/otp-input/basic/#main-content">OTP Input</a>
+                  <a href="/drupal-uisdk-demo/overlays/local/#main-content">Overlay host</a>
+                  <a href="/drupal-uisdk-demo/pagination/basic/#main-content">Pagination</a>
+                  <a href="/drupal-uisdk-demo/password-input/basic/#main-content">Password Input</a>
+                  <a href="/drupal-uisdk-demo/popover/basic/#main-content">Popover</a>
+                  <a href="/drupal-uisdk-demo/preferences/basic/#main-content">Preferences</a>
+                  <a href="/drupal-uisdk-demo/progress/basic/#main-content">Progress</a>
+                  <a href="/drupal-uisdk-demo/radio/basic/#main-content">Radio</a>
+                  <a href="/drupal-uisdk-demo/rating/basic/#main-content">Rating</a>
+                  <a href="/drupal-uisdk-demo/resizable/basic/#main-content">Resizable</a>
+                  <a href="/drupal-uisdk-demo/scroll-area/basic/#main-content">Scroll Area</a>
+                  <a href="/drupal-uisdk-demo/segmented-control/basic/#main-content">Segmented Control</a>
+                  <a href="/drupal-uisdk-demo/select/demo/#main-content" aria-current="page">Select</a>
+                  <a href="/drupal-uisdk-demo/separator/basic/#main-content">Separator</a>
+                  <a href="/drupal-uisdk-demo/slider/basic/#main-content">Slider</a>
+                  <a href="/drupal-uisdk-demo/switch/basic/#main-content">Switch</a>
+                  <a href="/drupal-uisdk-demo/tabs/basic/#main-content">Tabs</a>
+                  <a href="/drupal-uisdk-demo/textarea/basic/#main-content">Textarea</a>
+                  <a href="/drupal-uisdk-demo/time-input/time/#main-content">Time Input</a>
+                  <a href="/drupal-uisdk-demo/timeline/demo/#main-content">Timeline</a>
+                  <a href="/drupal-uisdk-demo/toast/demo/#main-content">Toast</a>
+                  <a href="/drupal-uisdk-demo/toggle/basic/#main-content">Toggle</a>
+                  <a href="/drupal-uisdk-demo/token-input/demo/#main-content">Token Input</a>
+                  <a href="/drupal-uisdk-demo/toolbar/demo/#main-content">Toolbar</a>
+                  <a href="/drupal-uisdk-demo/tooltip/basic/#main-content">Tooltip</a>
+                  <a href="/drupal-uisdk-demo/tree/demo/#main-content">Tree</a>
+                  <a href="/drupal-uisdk-demo/trigger-menu/demo/#main-content">Trigger Menu</a>
+                  <a href="/drupal-uisdk-demo/waterfall/network/#main-content">Waterfall</a>
+              </div>
+      <p id="lab-empty" hidden="">No matching components.</p>
+    </nav>
+    <main id="main-content" tabindex="-1" class="lab-main" data-family="select" data-variant-id="object-values" data-sdk-base="/drupal-uisdk-demo/themes/contrib/uisdk/dist/web/" data-demo-script="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/drupal/select/object-values.js" data-view="drupal">
+      <div class="lab-heading">
+        <h1>Select</h1>
+        <p>Choose one value or several from a popup list.</p>
+        <a href="https://ui-sdk.dev/docs/web-components/components/select#object-values">Upstream documentation <span aria-hidden="true">↗</span></a>
+      </div>
+      <section class="lab-test" aria-labelledby="lab-preview">
+        <header>
+          <h2 id="lab-preview">Preview</h2>
+                      <nav aria-label="Preview renderer" class="lab-views">
+              <a href="/drupal-uisdk-demo/select/object-values/#lab-preview" aria-current="page">Drupal SDC</a>
+              <a href="/drupal-uisdk-demo/select/object-values/upstream/#lab-preview">Upstream</a>
+            </nav>
+                    <a href="/drupal-uisdk-demo/select/object-values/#lab-preview">Reset</a>
+        </header>
+                  <form class="lab-variant" action="#lab-preview" method="get">
+            <input type="hidden" name="component" value="select">
+                        <label for="lab-variant">Variant</label>
+            <select id="lab-variant" name="variant">
+              <option value="demo" data-page="/drupal-uisdk-demo/select/demo/#lab-preview">Overview</option><option value="data" data-page="/drupal-uisdk-demo/select/data/#lab-preview">Items as Data</option><option value="groups" data-page="/drupal-uisdk-demo/select/groups/#lab-preview">Groups</option><option value="icons" data-page="/drupal-uisdk-demo/select/icons/#lab-preview">Icons</option><option value="typeahead" data-page="/drupal-uisdk-demo/select/typeahead/#lab-preview">Typeahead</option><option value="disabled" data-page="/drupal-uisdk-demo/select/disabled/#lab-preview">Disabled</option><option value="clearable" data-page="/drupal-uisdk-demo/select/clearable/#lab-preview">Clear Button</option><option value="multiple" data-page="/drupal-uisdk-demo/select/multiple/#lab-preview">Multiple</option><option value="select-all" data-page="/drupal-uisdk-demo/select/select-all/#lab-preview">Select All</option><option value="search-groups" data-page="/drupal-uisdk-demo/select/search-groups/#lab-preview">Search with Groups</option><option value="async-search" data-page="/drupal-uisdk-demo/select/async-search/#lab-preview">Async Search</option><option value="object-values" selected="" data-page="/drupal-uisdk-demo/select/object-values/#lab-preview">Object Values</option><option value="virtualized" data-page="/drupal-uisdk-demo/select/virtualized/#lab-preview">Virtualized</option><option value="align-item" data-page="/drupal-uisdk-demo/select/align-item/#lab-preview">Align Item with Trigger</option><option value="scrollable" data-page="/drupal-uisdk-demo/select/scrollable/#lab-preview">Scrollable</option><option value="invalid" data-page="/drupal-uisdk-demo/select/invalid/#lab-preview">Invalid</option><option value="form" data-page="/drupal-uisdk-demo/select/form/#lab-preview">Forms</option><option value="presentation" data-page="/drupal-uisdk-demo/select/presentation/#lab-preview">Presentation</option>            </select>
+            <button type="submit">Show</button>
+          </form><noscript><style>.lab-variant{display:none}</style><details><summary>Choose an example</summary><ul><li><a href="/drupal-uisdk-demo/select/demo/#lab-preview">Overview</a></li><li><a href="/drupal-uisdk-demo/select/data/#lab-preview">Items as Data</a></li><li><a href="/drupal-uisdk-demo/select/groups/#lab-preview">Groups</a></li><li><a href="/drupal-uisdk-demo/select/icons/#lab-preview">Icons</a></li><li><a href="/drupal-uisdk-demo/select/typeahead/#lab-preview">Typeahead</a></li><li><a href="/drupal-uisdk-demo/select/disabled/#lab-preview">Disabled</a></li><li><a href="/drupal-uisdk-demo/select/clearable/#lab-preview">Clear Button</a></li><li><a href="/drupal-uisdk-demo/select/multiple/#lab-preview">Multiple</a></li><li><a href="/drupal-uisdk-demo/select/select-all/#lab-preview">Select All</a></li><li><a href="/drupal-uisdk-demo/select/search-groups/#lab-preview">Search with Groups</a></li><li><a href="/drupal-uisdk-demo/select/async-search/#lab-preview">Async Search</a></li><li><a href="/drupal-uisdk-demo/select/object-values/#lab-preview">Object Values</a></li><li><a href="/drupal-uisdk-demo/select/virtualized/#lab-preview">Virtualized</a></li><li><a href="/drupal-uisdk-demo/select/align-item/#lab-preview">Align Item with Trigger</a></li><li><a href="/drupal-uisdk-demo/select/scrollable/#lab-preview">Scrollable</a></li><li><a href="/drupal-uisdk-demo/select/invalid/#lab-preview">Invalid</a></li><li><a href="/drupal-uisdk-demo/select/form/#lab-preview">Forms</a></li><li><a href="/drupal-uisdk-demo/select/presentation/#lab-preview">Presentation</a></li></ul></details></noscript>
+                <div class="lab-canvas" data-example="select/object-values" data-frame="standard"><div class="lab-example"><ui-field data-component-id="uisdk:field">      <ui-field-label data-component-id="uisdk:field-label">Assignee</ui-field-label>
+      <ui-select data-component-id="uisdk:select" placeholder="Unassigned" name="assignee">        <ui-select-trigger data-component-id="uisdk:select-trigger">          <button>
+            <ui-select-value data-component-id="uisdk:select-value"></ui-select-value>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          </ui-select-trigger>
+        <ui-select-content data-component-id="uisdk:select-content">          
+                <ui-select-item data-component-id="uisdk:select-item">                  <span data-slot="stack">
+                    Hollis Grant
+                    <span data-slot="hint">hollis@example.com</span>
+                  </span>
+                  <ui-select-item-indicator data-component-id="uisdk:select-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-select-item-indicator>
+                  </ui-select-item>
+              
+                <ui-select-item data-component-id="uisdk:select-item">                  <span data-slot="stack">
+                    Inès Moreau
+                    <span data-slot="hint">ines@example.com</span>
+                  </span>
+                  <ui-select-item-indicator data-component-id="uisdk:select-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-select-item-indicator>
+                  </ui-select-item>
+              
+                <ui-select-item data-component-id="uisdk:select-item">                  <span data-slot="stack">
+                    Kofi Mensah
+                    <span data-slot="hint">kofi@example.com</span>
+                  </span>
+                  <ui-select-item-indicator data-component-id="uisdk:select-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-select-item-indicator>
+                  </ui-select-item>
+              
+                <ui-select-item data-component-id="uisdk:select-item">                  <span data-slot="stack">
+                    Wren Takahashi
+                    <span data-slot="hint">wren@example.com</span>
+                  </span>
+                  <ui-select-item-indicator data-component-id="uisdk:select-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-select-item-indicator>
+                  </ui-select-item>
+              
+          </ui-select-content>
+        </ui-select>
+      </ui-field>
+</div></div>
+        <output id="lab-event" aria-live="off">Ready</output>
+      </section>
+      <details class="lab-source">
+        <summary>Twig source <span class="lab-source-path">uisdk_lab/components/select/examples/object-values.twig</span></summary>
+        <pre id="lab-twig"><code>{% embed 'uisdk:field' only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Assignee
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:select' with { options: {"name":"assignee","placeholder":"Unassigned"} } only %}
+        {% block content %}
+        {% embed 'uisdk:select-trigger' only %}
+          {% block content %}
+          &lt;button&gt;
+            {{ include('uisdk:select-value', {}, with_context = false) }}
+            &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="m6 9 6 6 6-6"&gt;&lt;/path&gt;&lt;/svg&gt;
+          &lt;/button&gt;
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:select-content' only %}
+          {% block content %}
+          
+                {% embed 'uisdk:select-item' only %}
+                  {% block content %}
+                  &lt;span data-slot="stack"&gt;
+                    Hollis Grant
+                    &lt;span data-slot="hint"&gt;hollis@example.com&lt;/span&gt;
+                  &lt;/span&gt;
+                  {% embed 'uisdk:select-item-indicator' only %}
+                    {% block content -%}
+                      &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:select-item' only %}
+                  {% block content %}
+                  &lt;span data-slot="stack"&gt;
+                    Inès Moreau
+                    &lt;span data-slot="hint"&gt;ines@example.com&lt;/span&gt;
+                  &lt;/span&gt;
+                  {% embed 'uisdk:select-item-indicator' only %}
+                    {% block content -%}
+                      &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:select-item' only %}
+                  {% block content %}
+                  &lt;span data-slot="stack"&gt;
+                    Kofi Mensah
+                    &lt;span data-slot="hint"&gt;kofi@example.com&lt;/span&gt;
+                  &lt;/span&gt;
+                  {% embed 'uisdk:select-item-indicator' only %}
+                    {% block content -%}
+                      &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+                {% embed 'uisdk:select-item' only %}
+                  {% block content %}
+                  &lt;span data-slot="stack"&gt;
+                    Wren Takahashi
+                    &lt;span data-slot="hint"&gt;wren@example.com&lt;/span&gt;
+                  &lt;/span&gt;
+                  {% embed 'uisdk:select-item-indicator' only %}
+                    {% block content -%}
+                      &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                    {%- endblock %}
+                  {% endembed %}
+                  {% endblock %}
+                {% endembed %}
+              
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}
+</code></pre>
+      </details>
+              <section class="lab-parts" aria-labelledby="lab-parts">
+          <h2 id="lab-parts">Parts <span>22</span></h2>
+                      <details>
+              <summary><code>uisdk:select</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select&gt;</code></dd>
+                <dt>Options</dt><dd>container, value, default-value, open, default-open, multiple, query, default-query, filter, status, placeholder, loop, virtual-focus, modal, presentation, disabled, read-only, required, name, form, auto-complete, dismissible, debug</dd>                <dt>Events</dt><dd>openchange, openchangecomplete, querychange, loadmore, highlight, dismissattempt, valuechange</dd>              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-label</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-label&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-trigger</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-trigger&gt;</code></dd>
+                <dt>Options</dt><dd>disabled, for</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-value</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-value&gt;</code></dd>
+                <dt>Options</dt><dd>placeholder, max-labels, for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-clear</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-clear&gt;</code></dd>
+                <dt>Options</dt><dd>keep-mounted, for</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-content</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-content&gt;</code></dd>
+                <dt>Options</dt><dd>side, align, side-offset, align-offset, collision-padding, arrow-padding, container, anchor, align-item-with-trigger, initial-focus, final-focus, keep-mounted, for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-list</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-list&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-input</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-input&gt;</code></dd>
+                <dt>Options</dt><dd>for</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-empty</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-empty&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-status</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-status&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-item-text</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-item-text&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-select-all</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-select-all&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-item</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-item&gt;</code></dd>
+                <dt>Options</dt><dd>label, disabled, index, value, for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-item-indicator</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-item-indicator&gt;</code></dd>
+                <dt>Options</dt><dd>keep-mounted, for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-item-icon</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-item-icon&gt;</code></dd>
+                <dt>Options</dt><dd>mirror, for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-value-icon</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-value-icon&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-group</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-group&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-group-label</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-group-label&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-separator</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-separator&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-arrow</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-arrow&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-scroll-up-arrow</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-scroll-up-arrow&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:select-scroll-down-arrow</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-select-scroll-down-arrow&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                  </section>
+          </main>
+  </div>
+</div>
+
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"/drupal-uisdk-demo/","pathPrefix":"","currentPath":"user/login","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"en","currentQuery":{"component":"select","variant":"object-values","view":"drupal"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"user":{"uid":0,"permissionsHash":"9d90736f37a247bac35193eb1376b4048ac3e89e3c81aaf06a00768942f5b1b0"}}</script>
+<script src="/drupal-uisdk-demo/core/misc/drupalSettingsLoader.js"></script>
+<script src="/drupal-uisdk-demo/themes/contrib/uisdk_lab/js/gallery.js" type="module"></script>
+<script src="/drupal-uisdk-demo/core/misc/drupal.js"></script>
+<script src="/drupal-uisdk-demo/core/misc/drupal.init.js"></script>
+<script src="/drupal-uisdk-demo/themes/contrib/uisdk/dist/web/field.js" type="module"></script>
+<script src="/drupal-uisdk-demo/themes/contrib/uisdk/dist/web/select.js" type="module"></script>
+
+  
+
+</body></html>

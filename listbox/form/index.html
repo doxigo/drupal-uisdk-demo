@@ -1,0 +1,290 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+    <meta charset="utf-8">
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)">
+<meta name="MobileOptimized" content="width">
+<meta name="HandheldFriendly" content="true">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/drupal-uisdk-demo/core/misc/favicon.ico" type="image/vnd.microsoft.icon">
+
+    <title>Listbox | Form | UI SDK Lab</title>
+    <link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/align.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/container-inline.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/clearfix.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/hidden.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/js.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk/dist/layer.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/css/site.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-tokens-B5fe43vg.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-base-DytmKKIe.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-field-DeRLRkwT.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-listbox-B_Nh_uty.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/css/gallery.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/css/upstream.css">
+
+    
+  <script defer="" src="/drupal-uisdk-demo/variants.js"></script></head>
+  <body>
+        <a href="#main-content" class="visually-hidden focusable">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+    
+<div class="lab">
+  <header class="lab-bar">
+    <a class="lab-brand" href="/drupal-uisdk-demo/accordion/basic/">UI SDK <span>Lab</span></a>
+    <span class="lab-platform">Drupal SDC</span>
+  </header>
+  <div class="lab-layout">
+    <nav class="lab-nav" aria-label="Component catalog">
+      <a class="lab-sink-link" href="/drupal-uisdk-demo/sink/forms-alerts/#main-content">Sink examples</a>
+      <label class="lab-nav-heading" for="lab-filter">Components <span>56</span></label>
+      <input id="lab-filter" type="search" placeholder="Find a component" autocomplete="off">
+      <div class="lab-links" id="lab-links">
+                  <a href="/drupal-uisdk-demo/accordion/basic/#main-content">Accordion</a>
+                  <a href="/drupal-uisdk-demo/alert-dialog/basic/#main-content">Alert Dialog</a>
+                  <a href="/drupal-uisdk-demo/autocomplete/demo/#main-content">Autocomplete</a>
+                  <a href="/drupal-uisdk-demo/avatar/basic/#main-content">Avatar</a>
+                  <a href="/drupal-uisdk-demo/button/basic/#main-content">Button</a>
+                  <a href="/drupal-uisdk-demo/calendar/basic/#main-content">Calendar</a>
+                  <a href="/drupal-uisdk-demo/carousel/basic/#main-content">Carousel</a>
+                  <a href="/drupal-uisdk-demo/checkbox/basic/#main-content">Checkbox</a>
+                  <a href="/drupal-uisdk-demo/collapsible/basic/#main-content">Collapsible</a>
+                  <a href="/drupal-uisdk-demo/color-picker/basic/#main-content">Color Picker</a>
+                  <a href="/drupal-uisdk-demo/combobox/demo/#main-content">Combobox</a>
+                  <a href="/drupal-uisdk-demo/command/demo/#main-content">Command</a>
+                  <a href="/drupal-uisdk-demo/date-input/basic/#main-content">Date Input</a>
+                  <a href="/drupal-uisdk-demo/date-picker/basic/#main-content">Date Picker</a>
+                  <a href="/drupal-uisdk-demo/dialog/basic/#main-content">Dialog</a>
+                  <a href="/drupal-uisdk-demo/drawer/basic/#main-content">Drawer</a>
+                  <a href="/drupal-uisdk-demo/field/input/#main-content">Field</a>
+                  <a href="/drupal-uisdk-demo/file-input/basic/#main-content">File Input</a>
+                  <a href="/drupal-uisdk-demo/hover-card/basic/#main-content">Hover Card</a>
+                  <a href="/drupal-uisdk-demo/image-cropper/basic/#main-content">Image Cropper</a>
+                  <a href="/drupal-uisdk-demo/input/basic/#main-content">Input</a>
+                  <a href="/drupal-uisdk-demo/label/basic/#main-content">Label</a>
+                  <a href="/drupal-uisdk-demo/listbox/basic/#main-content" aria-current="page">Listbox</a>
+                  <a href="/drupal-uisdk-demo/menu/basic/#main-content">Menu</a>
+                  <a href="/drupal-uisdk-demo/menubar/demo/#main-content">Menubar</a>
+                  <a href="/drupal-uisdk-demo/meter/basic/#main-content">Meter</a>
+                  <a href="/drupal-uisdk-demo/navigation-menu/basic/#main-content">Navigation Menu</a>
+                  <a href="/drupal-uisdk-demo/number-input/basic/#main-content">Number Input</a>
+                  <a href="/drupal-uisdk-demo/otp-input/basic/#main-content">OTP Input</a>
+                  <a href="/drupal-uisdk-demo/overlays/local/#main-content">Overlay host</a>
+                  <a href="/drupal-uisdk-demo/pagination/basic/#main-content">Pagination</a>
+                  <a href="/drupal-uisdk-demo/password-input/basic/#main-content">Password Input</a>
+                  <a href="/drupal-uisdk-demo/popover/basic/#main-content">Popover</a>
+                  <a href="/drupal-uisdk-demo/preferences/basic/#main-content">Preferences</a>
+                  <a href="/drupal-uisdk-demo/progress/basic/#main-content">Progress</a>
+                  <a href="/drupal-uisdk-demo/radio/basic/#main-content">Radio</a>
+                  <a href="/drupal-uisdk-demo/rating/basic/#main-content">Rating</a>
+                  <a href="/drupal-uisdk-demo/resizable/basic/#main-content">Resizable</a>
+                  <a href="/drupal-uisdk-demo/scroll-area/basic/#main-content">Scroll Area</a>
+                  <a href="/drupal-uisdk-demo/segmented-control/basic/#main-content">Segmented Control</a>
+                  <a href="/drupal-uisdk-demo/select/demo/#main-content">Select</a>
+                  <a href="/drupal-uisdk-demo/separator/basic/#main-content">Separator</a>
+                  <a href="/drupal-uisdk-demo/slider/basic/#main-content">Slider</a>
+                  <a href="/drupal-uisdk-demo/switch/basic/#main-content">Switch</a>
+                  <a href="/drupal-uisdk-demo/tabs/basic/#main-content">Tabs</a>
+                  <a href="/drupal-uisdk-demo/textarea/basic/#main-content">Textarea</a>
+                  <a href="/drupal-uisdk-demo/time-input/time/#main-content">Time Input</a>
+                  <a href="/drupal-uisdk-demo/timeline/demo/#main-content">Timeline</a>
+                  <a href="/drupal-uisdk-demo/toast/demo/#main-content">Toast</a>
+                  <a href="/drupal-uisdk-demo/toggle/basic/#main-content">Toggle</a>
+                  <a href="/drupal-uisdk-demo/token-input/demo/#main-content">Token Input</a>
+                  <a href="/drupal-uisdk-demo/toolbar/demo/#main-content">Toolbar</a>
+                  <a href="/drupal-uisdk-demo/tooltip/basic/#main-content">Tooltip</a>
+                  <a href="/drupal-uisdk-demo/tree/demo/#main-content">Tree</a>
+                  <a href="/drupal-uisdk-demo/trigger-menu/demo/#main-content">Trigger Menu</a>
+                  <a href="/drupal-uisdk-demo/waterfall/network/#main-content">Waterfall</a>
+              </div>
+      <p id="lab-empty" hidden="">No matching components.</p>
+    </nav>
+    <main id="main-content" tabindex="-1" class="lab-main" data-family="listbox" data-variant-id="form" data-sdk-base="/drupal-uisdk-demo/themes/contrib/uisdk/dist/web/" data-demo-script="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/drupal/listbox/form.js" data-view="drupal">
+      <div class="lab-heading">
+        <h1>Listbox</h1>
+        <p>Choose one or several options from an always-visible list.</p>
+        <a href="https://ui-sdk.dev/docs/web-components/components/listbox#form">Upstream documentation <span aria-hidden="true">↗</span></a>
+      </div>
+      <section class="lab-test" aria-labelledby="lab-preview">
+        <header>
+          <h2 id="lab-preview">Preview</h2>
+                      <nav aria-label="Preview renderer" class="lab-views">
+              <a href="/drupal-uisdk-demo/listbox/form/#lab-preview" aria-current="page">Drupal SDC</a>
+              <a href="/drupal-uisdk-demo/listbox/form/upstream/#lab-preview">Upstream</a>
+            </nav>
+                    <a href="/drupal-uisdk-demo/listbox/form/#lab-preview">Reset</a>
+        </header>
+                  <form class="lab-variant" action="#lab-preview" method="get">
+            <input type="hidden" name="component" value="listbox">
+                        <label for="lab-variant">Variant</label>
+            <select id="lab-variant" name="variant">
+              <option value="basic" data-page="/drupal-uisdk-demo/listbox/basic/#lab-preview">Overview</option><option value="multiple" data-page="/drupal-uisdk-demo/listbox/multiple/#lab-preview">Multiple</option><option value="activation" data-page="/drupal-uisdk-demo/listbox/activation/#lab-preview">Selection That Follows Focus</option><option value="manual" data-page="/drupal-uisdk-demo/listbox/manual/#lab-preview">Manual Activation</option><option value="virtual-focus" data-page="/drupal-uisdk-demo/listbox/virtual-focus/#lab-preview">Focus on the List</option><option value="deselectable" data-page="/drupal-uisdk-demo/listbox/deselectable/#lab-preview">Deselectable</option><option value="groups" data-page="/drupal-uisdk-demo/listbox/groups/#lab-preview">Groups</option><option value="icons" data-page="/drupal-uisdk-demo/listbox/icons/#lab-preview">Icons</option><option value="horizontal" data-page="/drupal-uisdk-demo/listbox/horizontal/#lab-preview">Horizontal</option><option value="disabled" data-page="/drupal-uisdk-demo/listbox/disabled/#lab-preview">Disabled</option><option value="read-only" data-page="/drupal-uisdk-demo/listbox/read-only/#lab-preview">Read-Only</option><option value="form" selected="" data-page="/drupal-uisdk-demo/listbox/form/#lab-preview">Form</option><option value="data" data-page="/drupal-uisdk-demo/listbox/data/#lab-preview">Object Values</option><option value="controller" data-page="/drupal-uisdk-demo/listbox/controller/#lab-preview">Controller</option><option value="scrollable" data-page="/drupal-uisdk-demo/listbox/scrollable/#lab-preview">Scrollable</option><option value="render" data-page="/drupal-uisdk-demo/listbox/render/#lab-preview">Custom Rendering</option>            </select>
+            <button type="submit">Show</button>
+          </form><noscript><style>.lab-variant{display:none}</style><details><summary>Choose an example</summary><ul><li><a href="/drupal-uisdk-demo/listbox/basic/#lab-preview">Overview</a></li><li><a href="/drupal-uisdk-demo/listbox/multiple/#lab-preview">Multiple</a></li><li><a href="/drupal-uisdk-demo/listbox/activation/#lab-preview">Selection That Follows Focus</a></li><li><a href="/drupal-uisdk-demo/listbox/manual/#lab-preview">Manual Activation</a></li><li><a href="/drupal-uisdk-demo/listbox/virtual-focus/#lab-preview">Focus on the List</a></li><li><a href="/drupal-uisdk-demo/listbox/deselectable/#lab-preview">Deselectable</a></li><li><a href="/drupal-uisdk-demo/listbox/groups/#lab-preview">Groups</a></li><li><a href="/drupal-uisdk-demo/listbox/icons/#lab-preview">Icons</a></li><li><a href="/drupal-uisdk-demo/listbox/horizontal/#lab-preview">Horizontal</a></li><li><a href="/drupal-uisdk-demo/listbox/disabled/#lab-preview">Disabled</a></li><li><a href="/drupal-uisdk-demo/listbox/read-only/#lab-preview">Read-Only</a></li><li><a href="/drupal-uisdk-demo/listbox/form/#lab-preview">Form</a></li><li><a href="/drupal-uisdk-demo/listbox/data/#lab-preview">Object Values</a></li><li><a href="/drupal-uisdk-demo/listbox/controller/#lab-preview">Controller</a></li><li><a href="/drupal-uisdk-demo/listbox/scrollable/#lab-preview">Scrollable</a></li><li><a href="/drupal-uisdk-demo/listbox/render/#lab-preview">Custom Rendering</a></li></ul></details></noscript>
+                <div class="lab-canvas" data-example="listbox/form" data-frame="standard"><div class="lab-example"><div data-slot="stack">
+      <ui-listbox aria-label="Toppings" data-component-id="uisdk:listbox" default-value="cheese" multiple="" required="" name="toppings" form="pizza-order">        
+              <ui-listbox-item data-component-id="uisdk:listbox-item" value="basil">                Basil
+                <ui-listbox-item-indicator data-component-id="uisdk:listbox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-listbox-item-indicator>
+                </ui-listbox-item>
+              <ui-listbox-item data-component-id="uisdk:listbox-item" value="cheese">                Extra cheese
+                <ui-listbox-item-indicator data-component-id="uisdk:listbox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-listbox-item-indicator>
+                </ui-listbox-item>
+              <ui-listbox-item data-component-id="uisdk:listbox-item" value="mushroom">                Mushroom
+                <ui-listbox-item-indicator data-component-id="uisdk:listbox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-listbox-item-indicator>
+                </ui-listbox-item>
+              <ui-listbox-item data-component-id="uisdk:listbox-item" value="olive">                Olive
+                <ui-listbox-item-indicator data-component-id="uisdk:listbox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-listbox-item-indicator>
+                </ui-listbox-item>
+              <ui-listbox-item data-component-id="uisdk:listbox-item" value="onion">                Onion
+                <ui-listbox-item-indicator data-component-id="uisdk:listbox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-listbox-item-indicator>
+                </ui-listbox-item>
+              <ui-listbox-item data-component-id="uisdk:listbox-item" value="pepper">                Pepper
+                <ui-listbox-item-indicator data-component-id="uisdk:listbox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-listbox-item-indicator>
+                </ui-listbox-item>
+        </ui-listbox>
+      <form id="pizza-order" data-slot="row">
+        <button type="reset">Reset</button>
+        <button data-variant="solid">Order</button>
+      </form>
+    </div>
+</div></div>
+        <output id="lab-event" aria-live="off">Ready</output>
+      </section>
+      <details class="lab-source">
+        <summary>Twig source <span class="lab-source-path">uisdk_lab/components/listbox/examples/form.twig</span></summary>
+        <pre id="lab-twig"><code>&lt;div data-slot="stack"&gt;
+      {% embed 'uisdk:listbox' with { options: {"multiple":true,"name":"toppings","form":"pizza-order","required":true,"default-value":"cheese"}, attributes: create_attribute({"aria-label":"Toppings"}) } only %}
+        {% block content %}
+        
+              {% embed 'uisdk:listbox-item' with { options: {"value":"basil"} } only %}
+                {% block content %}
+                Basil
+                {% embed 'uisdk:listbox-item-indicator' only %}
+                  {% block content -%}
+                    &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:listbox-item' with { options: {"value":"cheese"} } only %}
+                {% block content %}
+                Extra cheese
+                {% embed 'uisdk:listbox-item-indicator' only %}
+                  {% block content -%}
+                    &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:listbox-item' with { options: {"value":"mushroom"} } only %}
+                {% block content %}
+                Mushroom
+                {% embed 'uisdk:listbox-item-indicator' only %}
+                  {% block content -%}
+                    &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:listbox-item' with { options: {"value":"olive"} } only %}
+                {% block content %}
+                Olive
+                {% embed 'uisdk:listbox-item-indicator' only %}
+                  {% block content -%}
+                    &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:listbox-item' with { options: {"value":"onion"} } only %}
+                {% block content %}
+                Onion
+                {% embed 'uisdk:listbox-item-indicator' only %}
+                  {% block content -%}
+                    &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+              {% embed 'uisdk:listbox-item' with { options: {"value":"pepper"} } only %}
+                {% block content %}
+                Pepper
+                {% embed 'uisdk:listbox-item-indicator' only %}
+                  {% block content -%}
+                    &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                  {%- endblock %}
+                {% endembed %}
+                {% endblock %}
+              {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      &lt;form id="pizza-order" data-slot="row"&gt;
+        &lt;button type="reset"&gt;Reset&lt;/button&gt;
+        &lt;button data-variant="solid"&gt;Order&lt;/button&gt;
+      &lt;/form&gt;
+    &lt;/div&gt;
+</code></pre>
+      </details>
+              <section class="lab-parts" aria-labelledby="lab-parts">
+          <h2 id="lab-parts">Parts <span>7</span></h2>
+                      <details>
+              <summary><code>uisdk:listbox</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-listbox&gt;</code></dd>
+                <dt>Options</dt><dd>value, default-value, multiple, activation, deselectable, orientation, loop, virtual-focus, keep-in-view, disabled, read-only, required, name, form, debug</dd>                <dt>Events</dt><dd>highlight, valuechange</dd>              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:listbox-item</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-listbox-item&gt;</code></dd>
+                <dt>Options</dt><dd>value, label, disabled, index, for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:listbox-item-indicator</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-listbox-item-indicator&gt;</code></dd>
+                <dt>Options</dt><dd>keep-mounted, for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:listbox-item-icon</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-listbox-item-icon&gt;</code></dd>
+                <dt>Options</dt><dd>mirror, for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:listbox-group</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-listbox-group&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:listbox-group-label</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-listbox-group-label&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:listbox-separator</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-listbox-separator&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                  </section>
+          </main>
+  </div>
+</div>
+
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"/drupal-uisdk-demo/","pathPrefix":"","currentPath":"user/login","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"en","currentQuery":{"component":"listbox","variant":"form","view":"drupal"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"user":{"uid":0,"permissionsHash":"9d90736f37a247bac35193eb1376b4048ac3e89e3c81aaf06a00768942f5b1b0"}}</script>
+<script src="/drupal-uisdk-demo/core/misc/drupalSettingsLoader.js"></script>
+<script src="/drupal-uisdk-demo/themes/contrib/uisdk_lab/js/gallery.js" type="module"></script>
+<script src="/drupal-uisdk-demo/core/misc/drupal.js"></script>
+<script src="/drupal-uisdk-demo/core/misc/drupal.init.js"></script>
+<script src="/drupal-uisdk-demo/themes/contrib/uisdk/dist/web/listbox.js" type="module"></script>
+
+  
+
+</body></html>

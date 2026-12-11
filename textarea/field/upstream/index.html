@@ -1,0 +1,170 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+    <meta charset="utf-8">
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)">
+<meta name="MobileOptimized" content="width">
+<meta name="HandheldFriendly" content="true">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/drupal-uisdk-demo/core/misc/favicon.ico" type="image/vnd.microsoft.icon">
+
+    <title>Textarea | Field | UI SDK Lab</title>
+    <link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/align.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/container-inline.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/clearfix.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/hidden.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/js.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/tokens-B5fe43vg.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/base-DytmKKIe.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/field-DeRLRkwT.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/input-D2mJJSv1.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/textarea-B3_Zy0Vm.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/css/gallery.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/css/upstream.css">
+
+    
+  <script defer="" src="/drupal-uisdk-demo/variants.js"></script></head>
+  <body>
+        <a href="#main-content" class="visually-hidden focusable">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+    
+<div class="lab">
+  <header class="lab-bar">
+    <a class="lab-brand" href="/drupal-uisdk-demo/accordion/basic/">UI SDK <span>Lab</span></a>
+    <span class="lab-platform">Drupal SDC</span>
+  </header>
+  <div class="lab-layout">
+    <nav class="lab-nav" aria-label="Component catalog">
+      <a class="lab-sink-link" href="/drupal-uisdk-demo/sink/forms-alerts/upstream/#main-content">Sink examples</a>
+      <label class="lab-nav-heading" for="lab-filter">Components <span>56</span></label>
+      <input id="lab-filter" type="search" placeholder="Find a component" autocomplete="off">
+      <div class="lab-links" id="lab-links">
+                  <a href="/drupal-uisdk-demo/accordion/basic/upstream/#main-content">Accordion</a>
+                  <a href="/drupal-uisdk-demo/alert-dialog/basic/upstream/#main-content">Alert Dialog</a>
+                  <a href="/drupal-uisdk-demo/autocomplete/demo/upstream/#main-content">Autocomplete</a>
+                  <a href="/drupal-uisdk-demo/avatar/basic/upstream/#main-content">Avatar</a>
+                  <a href="/drupal-uisdk-demo/button/basic/upstream/#main-content">Button</a>
+                  <a href="/drupal-uisdk-demo/calendar/basic/upstream/#main-content">Calendar</a>
+                  <a href="/drupal-uisdk-demo/carousel/basic/upstream/#main-content">Carousel</a>
+                  <a href="/drupal-uisdk-demo/checkbox/basic/upstream/#main-content">Checkbox</a>
+                  <a href="/drupal-uisdk-demo/collapsible/basic/upstream/#main-content">Collapsible</a>
+                  <a href="/drupal-uisdk-demo/color-picker/basic/upstream/#main-content">Color Picker</a>
+                  <a href="/drupal-uisdk-demo/combobox/demo/upstream/#main-content">Combobox</a>
+                  <a href="/drupal-uisdk-demo/command/demo/upstream/#main-content">Command</a>
+                  <a href="/drupal-uisdk-demo/date-input/basic/upstream/#main-content">Date Input</a>
+                  <a href="/drupal-uisdk-demo/date-picker/basic/upstream/#main-content">Date Picker</a>
+                  <a href="/drupal-uisdk-demo/dialog/basic/upstream/#main-content">Dialog</a>
+                  <a href="/drupal-uisdk-demo/drawer/basic/upstream/#main-content">Drawer</a>
+                  <a href="/drupal-uisdk-demo/field/input/upstream/#main-content">Field</a>
+                  <a href="/drupal-uisdk-demo/file-input/basic/upstream/#main-content">File Input</a>
+                  <a href="/drupal-uisdk-demo/hover-card/basic/upstream/#main-content">Hover Card</a>
+                  <a href="/drupal-uisdk-demo/image-cropper/basic/upstream/#main-content">Image Cropper</a>
+                  <a href="/drupal-uisdk-demo/input/basic/upstream/#main-content">Input</a>
+                  <a href="/drupal-uisdk-demo/label/basic/upstream/#main-content">Label</a>
+                  <a href="/drupal-uisdk-demo/listbox/basic/upstream/#main-content">Listbox</a>
+                  <a href="/drupal-uisdk-demo/menu/basic/upstream/#main-content">Menu</a>
+                  <a href="/drupal-uisdk-demo/menubar/demo/upstream/#main-content">Menubar</a>
+                  <a href="/drupal-uisdk-demo/meter/basic/upstream/#main-content">Meter</a>
+                  <a href="/drupal-uisdk-demo/navigation-menu/basic/upstream/#main-content">Navigation Menu</a>
+                  <a href="/drupal-uisdk-demo/number-input/basic/upstream/#main-content">Number Input</a>
+                  <a href="/drupal-uisdk-demo/otp-input/basic/upstream/#main-content">OTP Input</a>
+                  <a href="/drupal-uisdk-demo/overlays/local/#main-content">Overlay host</a>
+                  <a href="/drupal-uisdk-demo/pagination/basic/upstream/#main-content">Pagination</a>
+                  <a href="/drupal-uisdk-demo/password-input/basic/upstream/#main-content">Password Input</a>
+                  <a href="/drupal-uisdk-demo/popover/basic/upstream/#main-content">Popover</a>
+                  <a href="/drupal-uisdk-demo/preferences/basic/upstream/#main-content">Preferences</a>
+                  <a href="/drupal-uisdk-demo/progress/basic/upstream/#main-content">Progress</a>
+                  <a href="/drupal-uisdk-demo/radio/basic/upstream/#main-content">Radio</a>
+                  <a href="/drupal-uisdk-demo/rating/basic/upstream/#main-content">Rating</a>
+                  <a href="/drupal-uisdk-demo/resizable/basic/upstream/#main-content">Resizable</a>
+                  <a href="/drupal-uisdk-demo/scroll-area/basic/upstream/#main-content">Scroll Area</a>
+                  <a href="/drupal-uisdk-demo/segmented-control/basic/upstream/#main-content">Segmented Control</a>
+                  <a href="/drupal-uisdk-demo/select/demo/upstream/#main-content">Select</a>
+                  <a href="/drupal-uisdk-demo/separator/basic/upstream/#main-content">Separator</a>
+                  <a href="/drupal-uisdk-demo/slider/basic/upstream/#main-content">Slider</a>
+                  <a href="/drupal-uisdk-demo/switch/basic/upstream/#main-content">Switch</a>
+                  <a href="/drupal-uisdk-demo/tabs/basic/upstream/#main-content">Tabs</a>
+                  <a href="/drupal-uisdk-demo/textarea/basic/upstream/#main-content" aria-current="page">Textarea</a>
+                  <a href="/drupal-uisdk-demo/time-input/time/upstream/#main-content">Time Input</a>
+                  <a href="/drupal-uisdk-demo/timeline/demo/upstream/#main-content">Timeline</a>
+                  <a href="/drupal-uisdk-demo/toast/demo/upstream/#main-content">Toast</a>
+                  <a href="/drupal-uisdk-demo/toggle/basic/upstream/#main-content">Toggle</a>
+                  <a href="/drupal-uisdk-demo/token-input/demo/upstream/#main-content">Token Input</a>
+                  <a href="/drupal-uisdk-demo/toolbar/demo/upstream/#main-content">Toolbar</a>
+                  <a href="/drupal-uisdk-demo/tooltip/basic/upstream/#main-content">Tooltip</a>
+                  <a href="/drupal-uisdk-demo/tree/demo/upstream/#main-content">Tree</a>
+                  <a href="/drupal-uisdk-demo/trigger-menu/demo/upstream/#main-content">Trigger Menu</a>
+                  <a href="/drupal-uisdk-demo/waterfall/network/upstream/#main-content">Waterfall</a>
+              </div>
+      <p id="lab-empty" hidden="">No matching components.</p>
+    </nav>
+    <main id="main-content" tabindex="-1" class="lab-main" data-family="textarea" data-variant-id="field" data-sdk-base="/drupal-uisdk-demo/themes/contrib/uisdk/dist/web/" data-demo-script="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/reference/textarea/field-scAdMKKW.js" data-view="upstream">
+      <div class="lab-heading">
+        <h1>Textarea</h1>
+        <p>Enter multiple lines of text, grow the field as you type, and connect it to a form.</p>
+        <a href="https://ui-sdk.dev/docs/web-components/components/textarea#field">Upstream documentation <span aria-hidden="true">↗</span></a>
+      </div>
+      <section class="lab-test" aria-labelledby="lab-preview">
+        <header>
+          <h2 id="lab-preview">Preview</h2>
+                      <nav aria-label="Preview renderer" class="lab-views">
+              <a href="/drupal-uisdk-demo/textarea/field/#lab-preview">Drupal SDC</a>
+              <a href="/drupal-uisdk-demo/textarea/field/upstream/#lab-preview" aria-current="page">Upstream</a>
+            </nav>
+                    <a href="/drupal-uisdk-demo/textarea/field/upstream/#lab-preview">Reset</a>
+        </header>
+                  <form class="lab-variant" action="#lab-preview" method="get">
+            <input type="hidden" name="component" value="textarea">
+            <input type="hidden" name="view" value="upstream">            <label for="lab-variant">Variant</label>
+            <select id="lab-variant" name="variant">
+              <option value="basic" data-page="/drupal-uisdk-demo/textarea/basic/upstream/#lab-preview">Overview</option><option value="field" selected="" data-page="/drupal-uisdk-demo/textarea/field/upstream/#lab-preview">Field</option><option value="auto-resize" data-page="/drupal-uisdk-demo/textarea/auto-resize/upstream/#lab-preview">Auto Resize</option><option value="controlled" data-page="/drupal-uisdk-demo/textarea/controlled/upstream/#lab-preview">Controlled</option><option value="button" data-page="/drupal-uisdk-demo/textarea/button/upstream/#lab-preview">Form</option><option value="disabled" data-page="/drupal-uisdk-demo/textarea/disabled/upstream/#lab-preview">Disabled</option><option value="invalid" data-page="/drupal-uisdk-demo/textarea/invalid/upstream/#lab-preview">Invalid</option>            </select>
+            <button type="submit">Show</button>
+          </form><noscript><style>.lab-variant{display:none}</style><details><summary>Choose an example</summary><ul><li><a href="/drupal-uisdk-demo/textarea/basic/upstream/#lab-preview">Overview</a></li><li><a href="/drupal-uisdk-demo/textarea/field/upstream/#lab-preview">Field</a></li><li><a href="/drupal-uisdk-demo/textarea/auto-resize/upstream/#lab-preview">Auto Resize</a></li><li><a href="/drupal-uisdk-demo/textarea/controlled/upstream/#lab-preview">Controlled</a></li><li><a href="/drupal-uisdk-demo/textarea/button/upstream/#lab-preview">Form</a></li><li><a href="/drupal-uisdk-demo/textarea/disabled/upstream/#lab-preview">Disabled</a></li><li><a href="/drupal-uisdk-demo/textarea/invalid/upstream/#lab-preview">Invalid</a></li></ul></details></noscript>
+                <div class="lab-canvas" data-example="textarea/field" data-frame="standard"><div class="lab-example"></div></div>
+        <output id="lab-event" aria-live="off">Ready</output>
+      </section>
+      <details class="lab-source">
+        <summary>Twig source <span class="lab-source-path">uisdk_lab/components/textarea/examples/field.twig</span></summary>
+        <pre id="lab-twig"><code>{% embed 'uisdk:field' with { options: {"name":"feedback"} } only %}
+  {% block content %}
+      {% embed 'uisdk:field-label' only %}
+        {% block content -%}
+          Feedback
+        {%- endblock %}
+      {% endembed %}
+      {% embed 'uisdk:textarea' only %}
+        {% block content %}
+        &lt;textarea placeholder="What could we do better?"&gt;&lt;/textarea&gt;
+        {% endblock %}
+      {% endembed %}
+      {% embed 'uisdk:field-description' only %}
+        {% block content -%}
+          Only the product team can see this.
+        {%- endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}
+</code></pre>
+      </details>
+              <section class="lab-parts" aria-labelledby="lab-parts">
+          <h2 id="lab-parts">Parts <span>1</span></h2>
+                      <details>
+              <summary><code>uisdk:textarea</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-textarea&gt;</code></dd>
+                <dt>Options</dt><dd>value, default-value, auto-resize, submit-shortcut, debug</dd>                <dt>Events</dt><dd>valuechange</dd>              </dl>
+            </details>
+                  </section>
+          </main>
+  </div>
+</div>
+
+  </div>
+
+    
+    <script src="/drupal-uisdk-demo/themes/contrib/uisdk_lab/js/gallery.js" type="module"></script>
+
+  
+
+</body></html>

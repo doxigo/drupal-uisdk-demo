@@ -1,0 +1,240 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+    <meta charset="utf-8">
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)">
+<meta name="MobileOptimized" content="width">
+<meta name="HandheldFriendly" content="true">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/drupal-uisdk-demo/core/misc/favicon.ico" type="image/vnd.microsoft.icon">
+
+    <title>Sink examples | Trip alerts | UI SDK Lab</title>
+    <link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/align.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/container-inline.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/clearfix.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/hidden.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/js.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/css/gallery.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/components/sink/sink.css">
+
+    
+  <script defer="" src="/drupal-uisdk-demo/variants.js"></script></head>
+  <body>
+        <a href="#main-content" class="visually-hidden focusable">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+    
+<div class="lab">
+  <header class="lab-bar">
+    <a class="lab-brand" href="/drupal-uisdk-demo/accordion/basic/">UI SDK <span>Lab</span></a>
+    <span class="lab-platform">Drupal SDC</span>
+  </header>
+  <div class="lab-layout">
+    <nav class="lab-nav" aria-label="Component catalog">
+      <a class="lab-sink-link" href="/drupal-uisdk-demo/sink/forms-alerts/upstream/#main-content" aria-current="page">Sink examples</a>
+      <label class="lab-nav-heading" for="lab-filter">Components <span>56</span></label>
+      <input id="lab-filter" type="search" placeholder="Find a component" autocomplete="off">
+      <div class="lab-links" id="lab-links">
+                  <a href="/drupal-uisdk-demo/accordion/basic/upstream/#main-content">Accordion</a>
+                  <a href="/drupal-uisdk-demo/alert-dialog/basic/upstream/#main-content">Alert Dialog</a>
+                  <a href="/drupal-uisdk-demo/autocomplete/demo/upstream/#main-content">Autocomplete</a>
+                  <a href="/drupal-uisdk-demo/avatar/basic/upstream/#main-content">Avatar</a>
+                  <a href="/drupal-uisdk-demo/button/basic/upstream/#main-content">Button</a>
+                  <a href="/drupal-uisdk-demo/calendar/basic/upstream/#main-content">Calendar</a>
+                  <a href="/drupal-uisdk-demo/carousel/basic/upstream/#main-content">Carousel</a>
+                  <a href="/drupal-uisdk-demo/checkbox/basic/upstream/#main-content">Checkbox</a>
+                  <a href="/drupal-uisdk-demo/collapsible/basic/upstream/#main-content">Collapsible</a>
+                  <a href="/drupal-uisdk-demo/color-picker/basic/upstream/#main-content">Color Picker</a>
+                  <a href="/drupal-uisdk-demo/combobox/demo/upstream/#main-content">Combobox</a>
+                  <a href="/drupal-uisdk-demo/command/demo/upstream/#main-content">Command</a>
+                  <a href="/drupal-uisdk-demo/date-input/basic/upstream/#main-content">Date Input</a>
+                  <a href="/drupal-uisdk-demo/date-picker/basic/upstream/#main-content">Date Picker</a>
+                  <a href="/drupal-uisdk-demo/dialog/basic/upstream/#main-content">Dialog</a>
+                  <a href="/drupal-uisdk-demo/drawer/basic/upstream/#main-content">Drawer</a>
+                  <a href="/drupal-uisdk-demo/field/input/upstream/#main-content">Field</a>
+                  <a href="/drupal-uisdk-demo/file-input/basic/upstream/#main-content">File Input</a>
+                  <a href="/drupal-uisdk-demo/hover-card/basic/upstream/#main-content">Hover Card</a>
+                  <a href="/drupal-uisdk-demo/image-cropper/basic/upstream/#main-content">Image Cropper</a>
+                  <a href="/drupal-uisdk-demo/input/basic/upstream/#main-content">Input</a>
+                  <a href="/drupal-uisdk-demo/label/basic/upstream/#main-content">Label</a>
+                  <a href="/drupal-uisdk-demo/listbox/basic/upstream/#main-content">Listbox</a>
+                  <a href="/drupal-uisdk-demo/menu/basic/upstream/#main-content">Menu</a>
+                  <a href="/drupal-uisdk-demo/menubar/demo/upstream/#main-content">Menubar</a>
+                  <a href="/drupal-uisdk-demo/meter/basic/upstream/#main-content">Meter</a>
+                  <a href="/drupal-uisdk-demo/navigation-menu/basic/upstream/#main-content">Navigation Menu</a>
+                  <a href="/drupal-uisdk-demo/number-input/basic/upstream/#main-content">Number Input</a>
+                  <a href="/drupal-uisdk-demo/otp-input/basic/upstream/#main-content">OTP Input</a>
+                  <a href="/drupal-uisdk-demo/overlays/local/#main-content">Overlay host</a>
+                  <a href="/drupal-uisdk-demo/pagination/basic/upstream/#main-content">Pagination</a>
+                  <a href="/drupal-uisdk-demo/password-input/basic/upstream/#main-content">Password Input</a>
+                  <a href="/drupal-uisdk-demo/popover/basic/upstream/#main-content">Popover</a>
+                  <a href="/drupal-uisdk-demo/preferences/basic/upstream/#main-content">Preferences</a>
+                  <a href="/drupal-uisdk-demo/progress/basic/upstream/#main-content">Progress</a>
+                  <a href="/drupal-uisdk-demo/radio/basic/upstream/#main-content">Radio</a>
+                  <a href="/drupal-uisdk-demo/rating/basic/upstream/#main-content">Rating</a>
+                  <a href="/drupal-uisdk-demo/resizable/basic/upstream/#main-content">Resizable</a>
+                  <a href="/drupal-uisdk-demo/scroll-area/basic/upstream/#main-content">Scroll Area</a>
+                  <a href="/drupal-uisdk-demo/segmented-control/basic/upstream/#main-content">Segmented Control</a>
+                  <a href="/drupal-uisdk-demo/select/demo/upstream/#main-content">Select</a>
+                  <a href="/drupal-uisdk-demo/separator/basic/upstream/#main-content">Separator</a>
+                  <a href="/drupal-uisdk-demo/slider/basic/upstream/#main-content">Slider</a>
+                  <a href="/drupal-uisdk-demo/switch/basic/upstream/#main-content">Switch</a>
+                  <a href="/drupal-uisdk-demo/tabs/basic/upstream/#main-content">Tabs</a>
+                  <a href="/drupal-uisdk-demo/textarea/basic/upstream/#main-content">Textarea</a>
+                  <a href="/drupal-uisdk-demo/time-input/time/upstream/#main-content">Time Input</a>
+                  <a href="/drupal-uisdk-demo/timeline/demo/upstream/#main-content">Timeline</a>
+                  <a href="/drupal-uisdk-demo/toast/demo/upstream/#main-content">Toast</a>
+                  <a href="/drupal-uisdk-demo/toggle/basic/upstream/#main-content">Toggle</a>
+                  <a href="/drupal-uisdk-demo/token-input/demo/upstream/#main-content">Token Input</a>
+                  <a href="/drupal-uisdk-demo/toolbar/demo/upstream/#main-content">Toolbar</a>
+                  <a href="/drupal-uisdk-demo/tooltip/basic/upstream/#main-content">Tooltip</a>
+                  <a href="/drupal-uisdk-demo/tree/demo/upstream/#main-content">Tree</a>
+                  <a href="/drupal-uisdk-demo/trigger-menu/demo/upstream/#main-content">Trigger Menu</a>
+                  <a href="/drupal-uisdk-demo/waterfall/network/upstream/#main-content">Waterfall</a>
+              </div>
+      <p id="lab-empty" hidden="">No matching components.</p>
+    </nav>
+    <main id="main-content" tabindex="-1" class="lab-main" data-family="sink" data-variant-id="forms-alerts" data-sdk-base="/drupal-uisdk-demo/themes/contrib/uisdk/dist/web/" data-demo-script="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/sink-reference.js" data-view="upstream">
+      <div class="lab-heading">
+        <h1>Trip alerts</h1>
+        <p>Set notification preferences for a trip, toggle quiet hours and save your changes.</p>
+        <a href="https://ui-sdk.dev/sink#forms-alerts">View this example in the UI SDK Sink <span aria-hidden="true">↗</span></a>
+      </div>
+      <section class="lab-test" aria-labelledby="lab-preview">
+        <header>
+          <h2 id="lab-preview">Preview</h2>
+                      <nav aria-label="Preview renderer" class="lab-views">
+              <a href="/drupal-uisdk-demo/sink/forms-alerts/#lab-preview">Drupal SDC</a>
+              <a href="/drupal-uisdk-demo/sink/forms-alerts/upstream/#lab-preview" aria-current="page">Upstream</a>
+            </nav>
+                    <a href="/drupal-uisdk-demo/sink/forms-alerts/upstream/#lab-preview">Reset</a>
+        </header>
+                  <form class="lab-variant" action="#lab-preview" method="get">
+            <input type="hidden" name="component" value="sink">
+            <input type="hidden" name="view" value="upstream">            <label for="lab-variant">Sink example</label>
+            <select id="lab-variant" name="variant">
+              <option value="forms-alerts" selected="" data-page="/drupal-uisdk-demo/sink/forms-alerts/upstream/#lab-preview">Trip alerts</option><option value="forms-cabin" data-page="/drupal-uisdk-demo/sink/forms-cabin/upstream/#lab-preview">Cabin selection</option><option value="forms-requests" data-page="/drupal-uisdk-demo/sink/forms-requests/upstream/#lab-preview">Hotel request note</option>            </select>
+            <button type="submit">Show</button>
+          </form><noscript><style>.lab-variant{display:none}</style><details><summary>Choose an example</summary><ul><li><a href="/drupal-uisdk-demo/sink/forms-alerts/upstream/#lab-preview">Trip alerts</a></li><li><a href="/drupal-uisdk-demo/sink/forms-cabin/upstream/#lab-preview">Cabin selection</a></li><li><a href="/drupal-uisdk-demo/sink/forms-requests/upstream/#lab-preview">Hotel request note</a></li></ul></details></noscript>
+                <div class="lab-canvas"><div class="lab-example"></div></div>
+        <output id="lab-event" aria-live="off">Ready</output>
+      </section>
+      <details class="lab-source">
+        <summary>Twig source <span class="lab-source-path">uisdk_lab/components/sink/examples/forms-alerts.twig</span></summary>
+        <pre id="lab-twig"><code>{{ attach_library('uisdk_lab/sink-alerts') }}
+{% set groups = [
+  { title: 'Trip updates', selected: ['gate', 'delay', 'boarding'], items: {
+    gate: 'Gate changes', delay: 'Delays over 30 min', boarding: 'Boarding calls', belt: 'Baggage belt',
+  } },
+  { title: 'Price drops', selected: [], items: { routes: 'Watched routes', stays: 'Hotels on your list' } },
+] %}
+{% from '@uisdk_lab/components/sink/icons.twig' import icon %}
+{% set marks %}
+  {{ icon('minus', 14, 'sink-mixed') }}
+  {{ icon('check', 14, 'sink-checked') }}
+{% endset %}
+{% set indicator = include('uisdk:checkbox-indicator', {
+  attributes: create_attribute({class: ['fm-box-mark']}), content: marks,
+}, with_context = false) %}
+
+&lt;div class="sink-stage"&gt;
+  &lt;div class="fm-alerts"&gt;
+    &lt;div class="fm-alerts-head"&gt;
+      &lt;p class="fm-alerts-title"&gt;Notifications&lt;/p&gt;
+      &lt;p class="fm-alerts-sub"&gt;Sent to your phone and inbox&lt;/p&gt;
+    &lt;/div&gt;
+    {% for group in groups %}
+      {% embed 'uisdk:checkbox-group' with {
+        attributes: create_attribute({class: ['fm-al-group'], 'aria-label': group.title}),
+        options: {'default-value': group.selected|join(','), 'all-values': group.items|keys|join(',')},
+        group: group, indicator: indicator,
+      } only %}
+        {% block content %}
+          &lt;label class="fm-al-parent"&gt;
+            {{ include('uisdk:checkbox', {
+              options: {parent: true}, attributes: create_attribute({class: ['fm-box']}), content: indicator,
+            }, with_context = false) }}
+            &lt;span class="fm-al-title"&gt;{{ group.title }}&lt;/span&gt;
+            &lt;span class="fm-al-count"&gt;&lt;span data-selected-count&gt;{{ group.selected|length }}&lt;/span&gt; of {{ group.items|length }}&lt;/span&gt;
+          &lt;/label&gt;
+          &lt;div class="fm-al-children"&gt;
+            {% for value, label in group.items %}
+              &lt;label class="fm-al-row"&gt;
+                {{ include('uisdk:checkbox', {
+                  options: {value: value}, attributes: create_attribute({class: ['fm-box']}), content: indicator,
+                }, with_context = false) }}
+                {{ label }}
+              &lt;/label&gt;
+            {% endfor %}
+          &lt;/div&gt;
+        {% endblock %}
+      {% endembed %}
+    {% endfor %}
+    &lt;label class="fm-quiet"&gt;
+      &lt;span class="fm-quiet-text"&gt;
+        &lt;span&gt;Quiet hours&lt;/span&gt;&lt;span class="fm-quiet-detail"&gt;Hold alerts 10 pm – 7 am&lt;/span&gt;
+      &lt;/span&gt;
+      {{ include('uisdk:switch', {
+        options: {'default-checked': true}, attributes: create_attribute({class: ['fm-sq-switch']}),
+        content: include('uisdk:switch-thumb', {
+          attributes: create_attribute({class: ['fm-sq-thumb']}), content: icon('moon'),
+        }, with_context = false),
+      }, with_context = false) }}
+    &lt;/label&gt;
+    {% embed 'uisdk:button' with {options: {'pending-announcement': 'Saving'}} only %}
+      {% block content %}
+        {% from '@uisdk_lab/components/sink/icons.twig' import icon %}
+        &lt;button type="button" class="b-btn fm-alerts-save" data-variant="primary"&gt;
+          &lt;span class="sink-idle" data-unsaved&gt;Save preferences&lt;/span&gt;
+          &lt;span class="sink-idle" data-saved hidden&gt;{{ icon('check') }} Preferences saved&lt;/span&gt;
+          &lt;span class="sink-saving"&gt;{{ icon('spinner', 14, 'fm-spin') }} Saving&lt;/span&gt;
+        &lt;/button&gt;
+      {% endblock %}
+    {% endembed %}
+  &lt;/div&gt;
+&lt;/div&gt;
+</code></pre>
+      </details>
+                                  <details class="lab-source">
+            <summary>Drupal behavior <span class="lab-source-path">uisdk_lab/components/sink/alerts.js</span></summary>
+            <pre><code data-language="javascript">Drupal.behaviors.sinkTripAlerts = {
+  attach(context) {
+    for (const alerts of once('sink-trip-alerts', '.sink-stage .fm-alerts', context)) {
+      for (const group of alerts.querySelectorAll('ui-checkbox-group')) {
+        group.addEventListener('valuechange', event =&gt; {
+          group.querySelector('[data-selected-count]').textContent = event.detail.value.length;
+        });
+      }
+      const showSaved = saved =&gt; {
+        alerts.querySelector('[data-saved]').hidden = !saved;
+        alerts.querySelector('[data-unsaved]').hidden = saved;
+      };
+      alerts.querySelector('ui-switch').addEventListener('checkedchange', () =&gt; showSaved(false));
+      alerts.querySelector('ui-button').addEventListener('action', event =&gt; {
+        // Simulate the asynchronous save performed by the Sink demo.
+        event.detail.waitUntil(new Promise(resolve =&gt; setTimeout(resolve, 900)).then(() =&gt; showSaved(true)));
+      });
+    }
+  },
+};
+</code></pre>
+          </details>
+                <section class="lab-parts" aria-labelledby="lab-parts">
+          <h2 id="lab-parts">Components used</h2>
+          <ul>            <li><a href="/drupal-uisdk-demo/checkbox/basic/#main-content">Checkbox</a></li>
+                      <li><a href="/drupal-uisdk-demo/switch/basic/#main-content">Switch</a></li>
+                      <li><a href="/drupal-uisdk-demo/button/basic/#main-content">Button</a></li>
+          </ul>
+        </section>
+          </main>
+  </div>
+</div>
+
+  </div>
+
+    
+    <script src="/drupal-uisdk-demo/themes/contrib/uisdk_lab/js/gallery.js" type="module"></script>
+
+  
+
+</body></html>

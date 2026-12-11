@@ -1,0 +1,1 @@
+import{r as e,t}from"./platform-Ba4HXNQp.js";var n=t=>t===t.ownerDocument.body||!t.isConnected||t.matches(`:disabled`)||e(t,`[inert]`)!==null||t.checkVisibility?.({visibilityProperty:!0})===!1;function r(e){let r=()=>{let r=e(),i=r&&t(r.ownerDocument);r&&i!==r&&(!i||n(i)||i.contains(r))&&r.focus()};queueMicrotask(r),setTimeout(r)}export{r as n,n as t};

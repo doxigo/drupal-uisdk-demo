@@ -1,0 +1,278 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+    <meta charset="utf-8">
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)">
+<meta name="MobileOptimized" content="width">
+<meta name="HandheldFriendly" content="true">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/drupal-uisdk-demo/core/misc/favicon.ico" type="image/vnd.microsoft.icon">
+
+    <title>Calendar | Fixed Weeks | UI SDK Lab</title>
+    <link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/align.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/container-inline.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/clearfix.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/hidden.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/js.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk/dist/layer.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/css/site.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-tokens-B5fe43vg.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-base-DytmKKIe.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-calendar-CPG9A8la.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-select-BrKrXc_R.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/css/gallery.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/css/upstream.css">
+
+    
+  <script defer="" src="/drupal-uisdk-demo/variants.js"></script></head>
+  <body>
+        <a href="#main-content" class="visually-hidden focusable">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+    
+<div class="lab">
+  <header class="lab-bar">
+    <a class="lab-brand" href="/drupal-uisdk-demo/accordion/basic/">UI SDK <span>Lab</span></a>
+    <span class="lab-platform">Drupal SDC</span>
+  </header>
+  <div class="lab-layout">
+    <nav class="lab-nav" aria-label="Component catalog">
+      <a class="lab-sink-link" href="/drupal-uisdk-demo/sink/forms-alerts/#main-content">Sink examples</a>
+      <label class="lab-nav-heading" for="lab-filter">Components <span>56</span></label>
+      <input id="lab-filter" type="search" placeholder="Find a component" autocomplete="off">
+      <div class="lab-links" id="lab-links">
+                  <a href="/drupal-uisdk-demo/accordion/basic/#main-content">Accordion</a>
+                  <a href="/drupal-uisdk-demo/alert-dialog/basic/#main-content">Alert Dialog</a>
+                  <a href="/drupal-uisdk-demo/autocomplete/demo/#main-content">Autocomplete</a>
+                  <a href="/drupal-uisdk-demo/avatar/basic/#main-content">Avatar</a>
+                  <a href="/drupal-uisdk-demo/button/basic/#main-content">Button</a>
+                  <a href="/drupal-uisdk-demo/calendar/basic/#main-content" aria-current="page">Calendar</a>
+                  <a href="/drupal-uisdk-demo/carousel/basic/#main-content">Carousel</a>
+                  <a href="/drupal-uisdk-demo/checkbox/basic/#main-content">Checkbox</a>
+                  <a href="/drupal-uisdk-demo/collapsible/basic/#main-content">Collapsible</a>
+                  <a href="/drupal-uisdk-demo/color-picker/basic/#main-content">Color Picker</a>
+                  <a href="/drupal-uisdk-demo/combobox/demo/#main-content">Combobox</a>
+                  <a href="/drupal-uisdk-demo/command/demo/#main-content">Command</a>
+                  <a href="/drupal-uisdk-demo/date-input/basic/#main-content">Date Input</a>
+                  <a href="/drupal-uisdk-demo/date-picker/basic/#main-content">Date Picker</a>
+                  <a href="/drupal-uisdk-demo/dialog/basic/#main-content">Dialog</a>
+                  <a href="/drupal-uisdk-demo/drawer/basic/#main-content">Drawer</a>
+                  <a href="/drupal-uisdk-demo/field/input/#main-content">Field</a>
+                  <a href="/drupal-uisdk-demo/file-input/basic/#main-content">File Input</a>
+                  <a href="/drupal-uisdk-demo/hover-card/basic/#main-content">Hover Card</a>
+                  <a href="/drupal-uisdk-demo/image-cropper/basic/#main-content">Image Cropper</a>
+                  <a href="/drupal-uisdk-demo/input/basic/#main-content">Input</a>
+                  <a href="/drupal-uisdk-demo/label/basic/#main-content">Label</a>
+                  <a href="/drupal-uisdk-demo/listbox/basic/#main-content">Listbox</a>
+                  <a href="/drupal-uisdk-demo/menu/basic/#main-content">Menu</a>
+                  <a href="/drupal-uisdk-demo/menubar/demo/#main-content">Menubar</a>
+                  <a href="/drupal-uisdk-demo/meter/basic/#main-content">Meter</a>
+                  <a href="/drupal-uisdk-demo/navigation-menu/basic/#main-content">Navigation Menu</a>
+                  <a href="/drupal-uisdk-demo/number-input/basic/#main-content">Number Input</a>
+                  <a href="/drupal-uisdk-demo/otp-input/basic/#main-content">OTP Input</a>
+                  <a href="/drupal-uisdk-demo/overlays/local/#main-content">Overlay host</a>
+                  <a href="/drupal-uisdk-demo/pagination/basic/#main-content">Pagination</a>
+                  <a href="/drupal-uisdk-demo/password-input/basic/#main-content">Password Input</a>
+                  <a href="/drupal-uisdk-demo/popover/basic/#main-content">Popover</a>
+                  <a href="/drupal-uisdk-demo/preferences/basic/#main-content">Preferences</a>
+                  <a href="/drupal-uisdk-demo/progress/basic/#main-content">Progress</a>
+                  <a href="/drupal-uisdk-demo/radio/basic/#main-content">Radio</a>
+                  <a href="/drupal-uisdk-demo/rating/basic/#main-content">Rating</a>
+                  <a href="/drupal-uisdk-demo/resizable/basic/#main-content">Resizable</a>
+                  <a href="/drupal-uisdk-demo/scroll-area/basic/#main-content">Scroll Area</a>
+                  <a href="/drupal-uisdk-demo/segmented-control/basic/#main-content">Segmented Control</a>
+                  <a href="/drupal-uisdk-demo/select/demo/#main-content">Select</a>
+                  <a href="/drupal-uisdk-demo/separator/basic/#main-content">Separator</a>
+                  <a href="/drupal-uisdk-demo/slider/basic/#main-content">Slider</a>
+                  <a href="/drupal-uisdk-demo/switch/basic/#main-content">Switch</a>
+                  <a href="/drupal-uisdk-demo/tabs/basic/#main-content">Tabs</a>
+                  <a href="/drupal-uisdk-demo/textarea/basic/#main-content">Textarea</a>
+                  <a href="/drupal-uisdk-demo/time-input/time/#main-content">Time Input</a>
+                  <a href="/drupal-uisdk-demo/timeline/demo/#main-content">Timeline</a>
+                  <a href="/drupal-uisdk-demo/toast/demo/#main-content">Toast</a>
+                  <a href="/drupal-uisdk-demo/toggle/basic/#main-content">Toggle</a>
+                  <a href="/drupal-uisdk-demo/token-input/demo/#main-content">Token Input</a>
+                  <a href="/drupal-uisdk-demo/toolbar/demo/#main-content">Toolbar</a>
+                  <a href="/drupal-uisdk-demo/tooltip/basic/#main-content">Tooltip</a>
+                  <a href="/drupal-uisdk-demo/tree/demo/#main-content">Tree</a>
+                  <a href="/drupal-uisdk-demo/trigger-menu/demo/#main-content">Trigger Menu</a>
+                  <a href="/drupal-uisdk-demo/waterfall/network/#main-content">Waterfall</a>
+              </div>
+      <p id="lab-empty" hidden="">No matching components.</p>
+    </nav>
+    <main id="main-content" tabindex="-1" class="lab-main" data-family="calendar" data-variant-id="fixed-weeks" data-sdk-base="/drupal-uisdk-demo/themes/contrib/uisdk/dist/web/" data-demo-script="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/drupal/calendar/fixed-weeks.js" data-view="drupal">
+      <div class="lab-heading">
+        <h1>Calendar</h1>
+        <p>Choose one date, several dates, or a range from a month grid.</p>
+        <a href="https://ui-sdk.dev/docs/web-components/components/calendar#fixed-weeks">Upstream documentation <span aria-hidden="true">↗</span></a>
+      </div>
+      <section class="lab-test" aria-labelledby="lab-preview">
+        <header>
+          <h2 id="lab-preview">Preview</h2>
+                      <nav aria-label="Preview renderer" class="lab-views">
+              <a href="/drupal-uisdk-demo/calendar/fixed-weeks/#lab-preview" aria-current="page">Drupal SDC</a>
+              <a href="/drupal-uisdk-demo/calendar/fixed-weeks/upstream/#lab-preview">Upstream</a>
+            </nav>
+                    <a href="/drupal-uisdk-demo/calendar/fixed-weeks/#lab-preview">Reset</a>
+        </header>
+                  <form class="lab-variant" action="#lab-preview" method="get">
+            <input type="hidden" name="component" value="calendar">
+                        <label for="lab-variant">Variant</label>
+            <select id="lab-variant" name="variant">
+              <option value="basic" data-page="/drupal-uisdk-demo/calendar/basic/#lab-preview">Overview</option><option value="range" data-page="/drupal-uisdk-demo/calendar/range/#lab-preview">Range</option><option value="multiple" data-page="/drupal-uisdk-demo/calendar/multiple/#lab-preview">Multiple</option><option value="unavailable" data-page="/drupal-uisdk-demo/calendar/unavailable/#lab-preview">Unavailable Dates</option><option value="min-max" data-page="/drupal-uisdk-demo/calendar/min-max/#lab-preview">Min and Max</option><option value="disabled" data-page="/drupal-uisdk-demo/calendar/disabled/#lab-preview">Disabled</option><option value="read-only" data-page="/drupal-uisdk-demo/calendar/read-only/#lab-preview">Read Only</option><option value="two-months" data-page="/drupal-uisdk-demo/calendar/two-months/#lab-preview">Two Months</option><option value="fixed-weeks" selected="" data-page="/drupal-uisdk-demo/calendar/fixed-weeks/#lab-preview">Fixed Weeks</option><option value="month-year-select" data-page="/drupal-uisdk-demo/calendar/month-year-select/#lab-preview">Month and Year Selects</option><option value="custom-select" data-page="/drupal-uisdk-demo/calendar/custom-select/#lab-preview">Custom Month and Year Selects</option><option value="locale" data-page="/drupal-uisdk-demo/calendar/locale/#lab-preview">Language</option><option value="formats" data-page="/drupal-uisdk-demo/calendar/formats/#lab-preview">Name Formats</option><option value="custom-day" data-page="/drupal-uisdk-demo/calendar/custom-day/#lab-preview">Custom Days</option><option value="range-limits" data-page="/drupal-uisdk-demo/calendar/range-limits/#lab-preview">Range Limits</option><option value="range-progress" data-page="/drupal-uisdk-demo/calendar/range-progress/#lab-preview">Range in Progress</option><option value="controlled" data-page="/drupal-uisdk-demo/calendar/controlled/#lab-preview">Controlled</option><option value="time-zone" data-page="/drupal-uisdk-demo/calendar/time-zone/#lab-preview">Today</option><option value="controller" data-page="/drupal-uisdk-demo/calendar/controller/#lab-preview">Driving It from Anywhere</option><option value="presets" data-page="/drupal-uisdk-demo/calendar/presets/#lab-preview">Presets</option><option value="custom-grid" data-page="/drupal-uisdk-demo/calendar/custom-grid/#lab-preview">Custom Rendering</option>            </select>
+            <button type="submit">Show</button>
+          </form><noscript><style>.lab-variant{display:none}</style><details><summary>Choose an example</summary><ul><li><a href="/drupal-uisdk-demo/calendar/basic/#lab-preview">Overview</a></li><li><a href="/drupal-uisdk-demo/calendar/range/#lab-preview">Range</a></li><li><a href="/drupal-uisdk-demo/calendar/multiple/#lab-preview">Multiple</a></li><li><a href="/drupal-uisdk-demo/calendar/unavailable/#lab-preview">Unavailable Dates</a></li><li><a href="/drupal-uisdk-demo/calendar/min-max/#lab-preview">Min and Max</a></li><li><a href="/drupal-uisdk-demo/calendar/disabled/#lab-preview">Disabled</a></li><li><a href="/drupal-uisdk-demo/calendar/read-only/#lab-preview">Read Only</a></li><li><a href="/drupal-uisdk-demo/calendar/two-months/#lab-preview">Two Months</a></li><li><a href="/drupal-uisdk-demo/calendar/fixed-weeks/#lab-preview">Fixed Weeks</a></li><li><a href="/drupal-uisdk-demo/calendar/month-year-select/#lab-preview">Month and Year Selects</a></li><li><a href="/drupal-uisdk-demo/calendar/custom-select/#lab-preview">Custom Month and Year Selects</a></li><li><a href="/drupal-uisdk-demo/calendar/locale/#lab-preview">Language</a></li><li><a href="/drupal-uisdk-demo/calendar/formats/#lab-preview">Name Formats</a></li><li><a href="/drupal-uisdk-demo/calendar/custom-day/#lab-preview">Custom Days</a></li><li><a href="/drupal-uisdk-demo/calendar/range-limits/#lab-preview">Range Limits</a></li><li><a href="/drupal-uisdk-demo/calendar/range-progress/#lab-preview">Range in Progress</a></li><li><a href="/drupal-uisdk-demo/calendar/controlled/#lab-preview">Controlled</a></li><li><a href="/drupal-uisdk-demo/calendar/time-zone/#lab-preview">Today</a></li><li><a href="/drupal-uisdk-demo/calendar/controller/#lab-preview">Driving It from Anywhere</a></li><li><a href="/drupal-uisdk-demo/calendar/presets/#lab-preview">Presets</a></li><li><a href="/drupal-uisdk-demo/calendar/custom-grid/#lab-preview">Custom Rendering</a></li></ul></details></noscript>
+                <div class="lab-canvas" data-example="calendar/fixed-weeks" data-frame="standard"><div class="lab-example"><ui-calendar data-component-id="uisdk:calendar" default-month="2026-02" fixed-weeks="" show-outside-days="false">      <div data-slot="row">
+        <ui-calendar-previous data-component-id="uisdk:calendar-previous">          <button data-variant="ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+          </button>
+          </ui-calendar-previous>
+        <ui-calendar-heading data-component-id="uisdk:calendar-heading"></ui-calendar-heading>
+
+        <ui-calendar-next data-component-id="uisdk:calendar-next">          <button data-variant="ghost">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+          </button>
+          </ui-calendar-next>
+      </div>
+      <ui-calendar-grid data-component-id="uisdk:calendar-grid">        <ui-calendar-weekdays data-component-id="uisdk:calendar-weekdays">          <template><ui-calendar-weekday data-component-id="uisdk:calendar-weekday"></ui-calendar-weekday>
+</template>
+          </ui-calendar-weekdays>
+        <ui-calendar-weeks data-component-id="uisdk:calendar-weeks">          <template><ui-calendar-day data-component-id="uisdk:calendar-day"></ui-calendar-day>
+</template>
+          </ui-calendar-weeks>
+        </ui-calendar-grid>
+      </ui-calendar>
+</div></div>
+        <output id="lab-event" aria-live="off">Ready</output>
+      </section>
+      <details class="lab-source">
+        <summary>Twig source <span class="lab-source-path">uisdk_lab/components/calendar/examples/fixed-weeks.twig</span></summary>
+        <pre id="lab-twig"><code>{% embed 'uisdk:calendar' with { options: {"fixed-weeks":true,"show-outside-days":false,"default-month":"2026-02"} } only %}
+  {% block content %}
+      &lt;div data-slot="row"&gt;
+        {% embed 'uisdk:calendar-previous' only %}
+          {% block content %}
+          &lt;button data-variant="ghost"&gt;
+            &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="m15 18-6-6 6-6"&gt;&lt;/path&gt;&lt;/svg&gt;
+          &lt;/button&gt;
+          {% endblock %}
+        {% endembed %}
+        {{ include('uisdk:calendar-heading', {}, with_context = false) }}
+        {% embed 'uisdk:calendar-next' only %}
+          {% block content %}
+          &lt;button data-variant="ghost"&gt;
+            &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="m9 18 6-6-6-6"&gt;&lt;/path&gt;&lt;/svg&gt;
+          &lt;/button&gt;
+          {% endblock %}
+        {% endembed %}
+      &lt;/div&gt;
+      {% embed 'uisdk:calendar-grid' only %}
+        {% block content %}
+        {% embed 'uisdk:calendar-weekdays' only %}
+          {% block content %}
+          &lt;template&gt;{{ include('uisdk:calendar-weekday', {}, with_context = false) }}&lt;/template&gt;
+          {% endblock %}
+        {% endembed %}
+        {% embed 'uisdk:calendar-weeks' only %}
+          {% block content %}
+          &lt;template&gt;{{ include('uisdk:calendar-day', {}, with_context = false) }}&lt;/template&gt;
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}
+</code></pre>
+      </details>
+              <section class="lab-parts" aria-labelledby="lab-parts">
+          <h2 id="lab-parts">Parts <span>12</span></h2>
+                      <details>
+              <summary><code>uisdk:calendar</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-calendar&gt;</code></dd>
+                <dt>Options</dt><dd>mode, value, default-value, month, default-month, min, max, unavailable, disabled, read-only, deselectable, months, page-by, locale, week-starts-on, weekday-format, month-format, fixed-weeks, show-outside-days, today, time-zone, min-days, max-days, allow-unavailable, debug</dd>                <dt>Events</dt><dd>valuechange, monthchange, focusedchange, anchorchange</dd>              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:calendar-heading</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-calendar-heading&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:calendar-previous</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-calendar-previous&gt;</code></dd>
+                <dt>Options</dt><dd>for</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:calendar-next</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-calendar-next&gt;</code></dd>
+                <dt>Options</dt><dd>for</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:calendar-month-select</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-calendar-month-select&gt;</code></dd>
+                <dt>Options</dt><dd>for</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:calendar-year-select</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-calendar-year-select&gt;</code></dd>
+                <dt>Options</dt><dd>for</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:calendar-grid</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-calendar-grid&gt;</code></dd>
+                <dt>Options</dt><dd>offset, for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:calendar-weekdays</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-calendar-weekdays&gt;</code></dd>
+                <dt>Options</dt><dd>for</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:calendar-weekday</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-calendar-weekday&gt;</code></dd>
+                <dt>Options</dt><dd>index, for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:calendar-weeks</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-calendar-weeks&gt;</code></dd>
+                                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:calendar-week</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-calendar-week&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:calendar-day</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-calendar-day&gt;</code></dd>
+                <dt>Options</dt><dd>value, for, as-child</dd>                              </dl>
+            </details>
+                  </section>
+          </main>
+  </div>
+</div>
+
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"/drupal-uisdk-demo/","pathPrefix":"","currentPath":"user/login","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"en","currentQuery":{"component":"calendar","variant":"fixed-weeks","view":"drupal"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"user":{"uid":0,"permissionsHash":"9d90736f37a247bac35193eb1376b4048ac3e89e3c81aaf06a00768942f5b1b0"}}</script>
+<script src="/drupal-uisdk-demo/core/misc/drupalSettingsLoader.js"></script>
+<script src="/drupal-uisdk-demo/themes/contrib/uisdk_lab/js/gallery.js" type="module"></script>
+<script src="/drupal-uisdk-demo/core/misc/drupal.js"></script>
+<script src="/drupal-uisdk-demo/core/misc/drupal.init.js"></script>
+<script src="/drupal-uisdk-demo/themes/contrib/uisdk/dist/web/calendar.js" type="module"></script>
+
+  
+
+</body></html>

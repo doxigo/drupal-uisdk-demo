@@ -1,0 +1,15 @@
+import{D as t,E as o,a as e}from"../chunks/chunk-V4LHUZ3D.js";function r(i){i.hasChildNodes()||(i.innerHTML=`
+    <ui-field>
+      <ui-field-label>Recovery key</ui-field-label>
+      <ui-password-input name="recovery-key" read-only default-value="7Hq2-vX9p-Lm4c">
+        <input autocomplete="off" />
+        <ui-password-input-toggle>
+          <button aria-label="Show recovery key">
+            ${e(o,{"aria-hidden":"true"}).outerHTML}
+            ${e(t,{"aria-hidden":"true"}).outerHTML}
+          </button>
+        </ui-password-input-toggle>
+      </ui-password-input>
+      <ui-field-description>Keep it somewhere safe. You can show it, but not change it.</ui-field-description>
+    </ui-field>
+  `)}export{r as mount};

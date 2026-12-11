@@ -1,0 +1,1 @@
+import{a as n}from"./chunks/chunk-M6JXTHZX.js";function u(t){t.hasChildNodes()||(t.innerHTML="<ui-button><button>Button</button></ui-button>"),t.querySelector("ui-button").addEventListener("action",()=>n(t,"Pressed"))}export{u as mount};

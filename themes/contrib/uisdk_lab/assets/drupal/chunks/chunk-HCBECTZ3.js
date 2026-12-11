@@ -1,0 +1,1 @@
+function r(e,t,n,s){return e.addEventListener(t,n,s),()=>e.removeEventListener(t,n,s)}function i(e){let t="nativeEvent"in e?e.nativeEvent:e;return t.isComposing===!0||t.keyCode===229}export{r as a,i as b};

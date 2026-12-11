@@ -1,0 +1,597 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+    <meta charset="utf-8">
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)">
+<meta name="MobileOptimized" content="width">
+<meta name="HandheldFriendly" content="true">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/drupal-uisdk-demo/core/misc/favicon.ico" type="image/vnd.microsoft.icon">
+
+    <title>Combobox | Groups | UI SDK Lab</title>
+    <link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/align.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/container-inline.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/clearfix.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/hidden.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/core/modules/system/css/components/js.module.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk/dist/layer.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/css/site.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-tokens-B5fe43vg.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-base-DytmKKIe.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-combobox-DaRXEITU.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-select-BrKrXc_R.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-checkbox-CSABtFHp.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-switch-e7tUrvv4.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/styles/fixture-field-DeRLRkwT.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/css/gallery.css">
+<link rel="stylesheet" media="all" href="/drupal-uisdk-demo/themes/contrib/uisdk_lab/css/upstream.css">
+
+    
+  <script defer="" src="/drupal-uisdk-demo/variants.js"></script></head>
+  <body>
+        <a href="#main-content" class="visually-hidden focusable">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas="">
+    
+<div class="lab">
+  <header class="lab-bar">
+    <a class="lab-brand" href="/drupal-uisdk-demo/accordion/basic/">UI SDK <span>Lab</span></a>
+    <span class="lab-platform">Drupal SDC</span>
+  </header>
+  <div class="lab-layout">
+    <nav class="lab-nav" aria-label="Component catalog">
+      <a class="lab-sink-link" href="/drupal-uisdk-demo/sink/forms-alerts/#main-content">Sink examples</a>
+      <label class="lab-nav-heading" for="lab-filter">Components <span>56</span></label>
+      <input id="lab-filter" type="search" placeholder="Find a component" autocomplete="off">
+      <div class="lab-links" id="lab-links">
+                  <a href="/drupal-uisdk-demo/accordion/basic/#main-content">Accordion</a>
+                  <a href="/drupal-uisdk-demo/alert-dialog/basic/#main-content">Alert Dialog</a>
+                  <a href="/drupal-uisdk-demo/autocomplete/demo/#main-content">Autocomplete</a>
+                  <a href="/drupal-uisdk-demo/avatar/basic/#main-content">Avatar</a>
+                  <a href="/drupal-uisdk-demo/button/basic/#main-content">Button</a>
+                  <a href="/drupal-uisdk-demo/calendar/basic/#main-content">Calendar</a>
+                  <a href="/drupal-uisdk-demo/carousel/basic/#main-content">Carousel</a>
+                  <a href="/drupal-uisdk-demo/checkbox/basic/#main-content">Checkbox</a>
+                  <a href="/drupal-uisdk-demo/collapsible/basic/#main-content">Collapsible</a>
+                  <a href="/drupal-uisdk-demo/color-picker/basic/#main-content">Color Picker</a>
+                  <a href="/drupal-uisdk-demo/combobox/demo/#main-content" aria-current="page">Combobox</a>
+                  <a href="/drupal-uisdk-demo/command/demo/#main-content">Command</a>
+                  <a href="/drupal-uisdk-demo/date-input/basic/#main-content">Date Input</a>
+                  <a href="/drupal-uisdk-demo/date-picker/basic/#main-content">Date Picker</a>
+                  <a href="/drupal-uisdk-demo/dialog/basic/#main-content">Dialog</a>
+                  <a href="/drupal-uisdk-demo/drawer/basic/#main-content">Drawer</a>
+                  <a href="/drupal-uisdk-demo/field/input/#main-content">Field</a>
+                  <a href="/drupal-uisdk-demo/file-input/basic/#main-content">File Input</a>
+                  <a href="/drupal-uisdk-demo/hover-card/basic/#main-content">Hover Card</a>
+                  <a href="/drupal-uisdk-demo/image-cropper/basic/#main-content">Image Cropper</a>
+                  <a href="/drupal-uisdk-demo/input/basic/#main-content">Input</a>
+                  <a href="/drupal-uisdk-demo/label/basic/#main-content">Label</a>
+                  <a href="/drupal-uisdk-demo/listbox/basic/#main-content">Listbox</a>
+                  <a href="/drupal-uisdk-demo/menu/basic/#main-content">Menu</a>
+                  <a href="/drupal-uisdk-demo/menubar/demo/#main-content">Menubar</a>
+                  <a href="/drupal-uisdk-demo/meter/basic/#main-content">Meter</a>
+                  <a href="/drupal-uisdk-demo/navigation-menu/basic/#main-content">Navigation Menu</a>
+                  <a href="/drupal-uisdk-demo/number-input/basic/#main-content">Number Input</a>
+                  <a href="/drupal-uisdk-demo/otp-input/basic/#main-content">OTP Input</a>
+                  <a href="/drupal-uisdk-demo/overlays/local/#main-content">Overlay host</a>
+                  <a href="/drupal-uisdk-demo/pagination/basic/#main-content">Pagination</a>
+                  <a href="/drupal-uisdk-demo/password-input/basic/#main-content">Password Input</a>
+                  <a href="/drupal-uisdk-demo/popover/basic/#main-content">Popover</a>
+                  <a href="/drupal-uisdk-demo/preferences/basic/#main-content">Preferences</a>
+                  <a href="/drupal-uisdk-demo/progress/basic/#main-content">Progress</a>
+                  <a href="/drupal-uisdk-demo/radio/basic/#main-content">Radio</a>
+                  <a href="/drupal-uisdk-demo/rating/basic/#main-content">Rating</a>
+                  <a href="/drupal-uisdk-demo/resizable/basic/#main-content">Resizable</a>
+                  <a href="/drupal-uisdk-demo/scroll-area/basic/#main-content">Scroll Area</a>
+                  <a href="/drupal-uisdk-demo/segmented-control/basic/#main-content">Segmented Control</a>
+                  <a href="/drupal-uisdk-demo/select/demo/#main-content">Select</a>
+                  <a href="/drupal-uisdk-demo/separator/basic/#main-content">Separator</a>
+                  <a href="/drupal-uisdk-demo/slider/basic/#main-content">Slider</a>
+                  <a href="/drupal-uisdk-demo/switch/basic/#main-content">Switch</a>
+                  <a href="/drupal-uisdk-demo/tabs/basic/#main-content">Tabs</a>
+                  <a href="/drupal-uisdk-demo/textarea/basic/#main-content">Textarea</a>
+                  <a href="/drupal-uisdk-demo/time-input/time/#main-content">Time Input</a>
+                  <a href="/drupal-uisdk-demo/timeline/demo/#main-content">Timeline</a>
+                  <a href="/drupal-uisdk-demo/toast/demo/#main-content">Toast</a>
+                  <a href="/drupal-uisdk-demo/toggle/basic/#main-content">Toggle</a>
+                  <a href="/drupal-uisdk-demo/token-input/demo/#main-content">Token Input</a>
+                  <a href="/drupal-uisdk-demo/toolbar/demo/#main-content">Toolbar</a>
+                  <a href="/drupal-uisdk-demo/tooltip/basic/#main-content">Tooltip</a>
+                  <a href="/drupal-uisdk-demo/tree/demo/#main-content">Tree</a>
+                  <a href="/drupal-uisdk-demo/trigger-menu/demo/#main-content">Trigger Menu</a>
+                  <a href="/drupal-uisdk-demo/waterfall/network/#main-content">Waterfall</a>
+              </div>
+      <p id="lab-empty" hidden="">No matching components.</p>
+    </nav>
+    <main id="main-content" tabindex="-1" class="lab-main" data-family="combobox" data-variant-id="groups" data-sdk-base="/drupal-uisdk-demo/themes/contrib/uisdk/dist/web/" data-demo-script="/drupal-uisdk-demo/themes/contrib/uisdk_lab/assets/drupal/combobox/groups.js" data-view="drupal">
+      <div class="lab-heading">
+        <h1>Combobox</h1>
+        <p>Search a list of options and choose one or several values.</p>
+        <a href="https://ui-sdk.dev/docs/web-components/components/combobox#groups">Upstream documentation <span aria-hidden="true">↗</span></a>
+      </div>
+      <section class="lab-test" aria-labelledby="lab-preview">
+        <header>
+          <h2 id="lab-preview">Preview</h2>
+                      <nav aria-label="Preview renderer" class="lab-views">
+              <a href="/drupal-uisdk-demo/combobox/groups/#lab-preview" aria-current="page">Drupal SDC</a>
+              <a href="/drupal-uisdk-demo/combobox/groups/upstream/#lab-preview">Upstream</a>
+            </nav>
+                    <a href="/drupal-uisdk-demo/combobox/groups/#lab-preview">Reset</a>
+        </header>
+                  <form class="lab-variant" action="#lab-preview" method="get">
+            <input type="hidden" name="component" value="combobox">
+                        <label for="lab-variant">Variant</label>
+            <select id="lab-variant" name="variant">
+              <option value="demo" data-page="/drupal-uisdk-demo/combobox/demo/#lab-preview">Overview</option><option value="disabled" data-page="/drupal-uisdk-demo/combobox/disabled/#lab-preview">Disabled</option><option value="clear" data-page="/drupal-uisdk-demo/combobox/clear/#lab-preview">Clear and Trigger</option><option value="auto-highlight" data-page="/drupal-uisdk-demo/combobox/auto-highlight/#lab-preview">Auto Highlight</option><option value="highlight" data-page="/drupal-uisdk-demo/combobox/highlight/#lab-preview">Highlight Matches</option><option value="filter" data-page="/drupal-uisdk-demo/combobox/filter/#lab-preview">Filter and Keywords</option><option value="groups" selected="" data-page="/drupal-uisdk-demo/combobox/groups/#lab-preview">Groups</option><option value="icons" data-page="/drupal-uisdk-demo/combobox/icons/#lab-preview">Icons</option><option value="custom-items" data-page="/drupal-uisdk-demo/combobox/custom-items/#lab-preview">Custom Items</option><option value="recent" data-page="/drupal-uisdk-demo/combobox/recent/#lab-preview">Recent Items</option><option value="multiple" data-page="/drupal-uisdk-demo/combobox/multiple/#lab-preview">Multiple</option><option value="select-all" data-page="/drupal-uisdk-demo/combobox/select-all/#lab-preview">Select All</option><option value="chips-overflow" data-page="/drupal-uisdk-demo/combobox/chips-overflow/#lab-preview">Chips That Collapse</option><option value="max-selected" data-page="/drupal-uisdk-demo/combobox/max-selected/#lab-preview">Max Selected</option><option value="create" data-page="/drupal-uisdk-demo/combobox/create/#lab-preview">Create Option</option><option value="custom-value" data-page="/drupal-uisdk-demo/combobox/custom-value/#lab-preview">Custom Value</option><option value="popup" data-page="/drupal-uisdk-demo/combobox/popup/#lab-preview">Input in the Popup</option><option value="async" data-page="/drupal-uisdk-demo/combobox/async/#lab-preview">Async Search</option><option value="infinite" data-page="/drupal-uisdk-demo/combobox/infinite/#lab-preview">Load More</option><option value="virtualized" data-page="/drupal-uisdk-demo/combobox/virtualized/#lab-preview">Virtualized</option><option value="controlled" data-page="/drupal-uisdk-demo/combobox/controlled/#lab-preview">Controlled</option><option value="controller" data-page="/drupal-uisdk-demo/combobox/controller/#lab-preview">Controller</option><option value="positioning" data-page="/drupal-uisdk-demo/combobox/positioning/#lab-preview">Positioning</option><option value="animation" data-page="/drupal-uisdk-demo/combobox/animation/#lab-preview">Animation</option><option value="presentation" data-page="/drupal-uisdk-demo/combobox/presentation/#lab-preview">Presentation</option><option value="form" data-page="/drupal-uisdk-demo/combobox/form/#lab-preview">Forms</option><option value="custom-rendering" data-page="/drupal-uisdk-demo/combobox/custom-rendering/#lab-preview">Custom Rendering</option>            </select>
+            <button type="submit">Show</button>
+          </form><noscript><style>.lab-variant{display:none}</style><details><summary>Choose an example</summary><ul><li><a href="/drupal-uisdk-demo/combobox/demo/#lab-preview">Overview</a></li><li><a href="/drupal-uisdk-demo/combobox/disabled/#lab-preview">Disabled</a></li><li><a href="/drupal-uisdk-demo/combobox/clear/#lab-preview">Clear and Trigger</a></li><li><a href="/drupal-uisdk-demo/combobox/auto-highlight/#lab-preview">Auto Highlight</a></li><li><a href="/drupal-uisdk-demo/combobox/highlight/#lab-preview">Highlight Matches</a></li><li><a href="/drupal-uisdk-demo/combobox/filter/#lab-preview">Filter and Keywords</a></li><li><a href="/drupal-uisdk-demo/combobox/groups/#lab-preview">Groups</a></li><li><a href="/drupal-uisdk-demo/combobox/icons/#lab-preview">Icons</a></li><li><a href="/drupal-uisdk-demo/combobox/custom-items/#lab-preview">Custom Items</a></li><li><a href="/drupal-uisdk-demo/combobox/recent/#lab-preview">Recent Items</a></li><li><a href="/drupal-uisdk-demo/combobox/multiple/#lab-preview">Multiple</a></li><li><a href="/drupal-uisdk-demo/combobox/select-all/#lab-preview">Select All</a></li><li><a href="/drupal-uisdk-demo/combobox/chips-overflow/#lab-preview">Chips That Collapse</a></li><li><a href="/drupal-uisdk-demo/combobox/max-selected/#lab-preview">Max Selected</a></li><li><a href="/drupal-uisdk-demo/combobox/create/#lab-preview">Create Option</a></li><li><a href="/drupal-uisdk-demo/combobox/custom-value/#lab-preview">Custom Value</a></li><li><a href="/drupal-uisdk-demo/combobox/popup/#lab-preview">Input in the Popup</a></li><li><a href="/drupal-uisdk-demo/combobox/async/#lab-preview">Async Search</a></li><li><a href="/drupal-uisdk-demo/combobox/infinite/#lab-preview">Load More</a></li><li><a href="/drupal-uisdk-demo/combobox/virtualized/#lab-preview">Virtualized</a></li><li><a href="/drupal-uisdk-demo/combobox/controlled/#lab-preview">Controlled</a></li><li><a href="/drupal-uisdk-demo/combobox/controller/#lab-preview">Controller</a></li><li><a href="/drupal-uisdk-demo/combobox/positioning/#lab-preview">Positioning</a></li><li><a href="/drupal-uisdk-demo/combobox/animation/#lab-preview">Animation</a></li><li><a href="/drupal-uisdk-demo/combobox/presentation/#lab-preview">Presentation</a></li><li><a href="/drupal-uisdk-demo/combobox/form/#lab-preview">Forms</a></li><li><a href="/drupal-uisdk-demo/combobox/custom-rendering/#lab-preview">Custom Rendering</a></li></ul></details></noscript>
+                <div class="lab-canvas" data-example="combobox/groups" data-frame="standard"><div class="lab-example"><ui-combobox data-component-id="uisdk:combobox">      <div data-slot="stack">
+        <ui-combobox-label data-component-id="uisdk:combobox-label">Timezone</ui-combobox-label>
+        <div data-slot="row">
+          <ui-combobox-input data-component-id="uisdk:combobox-input">            <input placeholder="Search cities…">
+            </ui-combobox-input>
+          <ui-combobox-trigger data-component-id="uisdk:combobox-trigger">            <button aria-label="Show timezones"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+            </ui-combobox-trigger>
+        </div>
+      </div>
+      <ui-combobox-content hidden="" data-component-id="uisdk:combobox-content">        <ui-combobox-empty data-component-id="uisdk:combobox-empty">No cities found.</ui-combobox-empty>
+        <ui-combobox-list data-component-id="uisdk:combobox-list">          
+                
+                <ui-combobox-group data-component-id="uisdk:combobox-group">                  <ui-combobox-group-label data-component-id="uisdk:combobox-group-label">Americas</ui-combobox-group-label>
+                  
+                        <ui-combobox-item data-component-id="uisdk:combobox-item" label="New York" value="America/New_York">                          New York
+                          <ui-combobox-item-indicator data-component-id="uisdk:combobox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-combobox-item-indicator>
+                          </ui-combobox-item>
+                      
+                        <ui-combobox-item data-component-id="uisdk:combobox-item" label="Chicago" value="America/Chicago">                          Chicago
+                          <ui-combobox-item-indicator data-component-id="uisdk:combobox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-combobox-item-indicator>
+                          </ui-combobox-item>
+                      
+                        <ui-combobox-item data-component-id="uisdk:combobox-item" label="Denver" value="America/Denver">                          Denver
+                          <ui-combobox-item-indicator data-component-id="uisdk:combobox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-combobox-item-indicator>
+                          </ui-combobox-item>
+                      
+                        <ui-combobox-item data-component-id="uisdk:combobox-item" label="Los Angeles" value="America/Los_Angeles">                          Los Angeles
+                          <ui-combobox-item-indicator data-component-id="uisdk:combobox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-combobox-item-indicator>
+                          </ui-combobox-item>
+                      
+                        <ui-combobox-item data-component-id="uisdk:combobox-item" label="São Paulo" value="America/Sao_Paulo">                          São Paulo
+                          <ui-combobox-item-indicator data-component-id="uisdk:combobox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-combobox-item-indicator>
+                          </ui-combobox-item>
+                      
+                  </ui-combobox-group>
+              
+                <ui-combobox-separator data-component-id="uisdk:combobox-separator"></ui-combobox-separator>
+
+                <ui-combobox-group data-component-id="uisdk:combobox-group">                  <ui-combobox-group-label data-component-id="uisdk:combobox-group-label">Europe</ui-combobox-group-label>
+                  
+                        <ui-combobox-item data-component-id="uisdk:combobox-item" label="London" value="Europe/London">                          London
+                          <ui-combobox-item-indicator data-component-id="uisdk:combobox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-combobox-item-indicator>
+                          </ui-combobox-item>
+                      
+                        <ui-combobox-item data-component-id="uisdk:combobox-item" label="Paris" value="Europe/Paris">                          Paris
+                          <ui-combobox-item-indicator data-component-id="uisdk:combobox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-combobox-item-indicator>
+                          </ui-combobox-item>
+                      
+                        <ui-combobox-item data-component-id="uisdk:combobox-item" label="Berlin" value="Europe/Berlin">                          Berlin
+                          <ui-combobox-item-indicator data-component-id="uisdk:combobox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-combobox-item-indicator>
+                          </ui-combobox-item>
+                      
+                        <ui-combobox-item data-component-id="uisdk:combobox-item" label="Madrid" value="Europe/Madrid">                          Madrid
+                          <ui-combobox-item-indicator data-component-id="uisdk:combobox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-combobox-item-indicator>
+                          </ui-combobox-item>
+                      
+                  </ui-combobox-group>
+              
+                <ui-combobox-separator data-component-id="uisdk:combobox-separator"></ui-combobox-separator>
+
+                <ui-combobox-group data-component-id="uisdk:combobox-group">                  <ui-combobox-group-label data-component-id="uisdk:combobox-group-label">Asia &amp; Pacific</ui-combobox-group-label>
+                  
+                        <ui-combobox-item data-component-id="uisdk:combobox-item" label="Tokyo" value="Asia/Tokyo">                          Tokyo
+                          <ui-combobox-item-indicator data-component-id="uisdk:combobox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-combobox-item-indicator>
+                          </ui-combobox-item>
+                      
+                        <ui-combobox-item data-component-id="uisdk:combobox-item" label="Singapore" value="Asia/Singapore">                          Singapore
+                          <ui-combobox-item-indicator data-component-id="uisdk:combobox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-combobox-item-indicator>
+                          </ui-combobox-item>
+                      
+                        <ui-combobox-item data-component-id="uisdk:combobox-item" label="Kolkata" value="Asia/Kolkata">                          Kolkata
+                          <ui-combobox-item-indicator data-component-id="uisdk:combobox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-combobox-item-indicator>
+                          </ui-combobox-item>
+                      
+                        <ui-combobox-item data-component-id="uisdk:combobox-item" label="Sydney" value="Australia/Sydney">                          Sydney
+                          <ui-combobox-item-indicator data-component-id="uisdk:combobox-item-indicator"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></ui-combobox-item-indicator>
+                          </ui-combobox-item>
+                      
+                  </ui-combobox-group>
+              
+          </ui-combobox-list>
+        </ui-combobox-content>
+      </ui-combobox>
+</div></div>
+        <output id="lab-event" aria-live="off">Ready</output>
+      </section>
+      <details class="lab-source">
+        <summary>Twig source <span class="lab-source-path">uisdk_lab/components/combobox/examples/groups.twig</span></summary>
+        <pre id="lab-twig"><code>{% embed 'uisdk:combobox' only %}
+  {% block content %}
+      &lt;div data-slot="stack"&gt;
+        {% embed 'uisdk:combobox-label' only %}
+          {% block content -%}
+            Timezone
+          {%- endblock %}
+        {% endembed %}
+        &lt;div data-slot="row"&gt;
+          {% embed 'uisdk:combobox-input' only %}
+            {% block content %}
+            &lt;input placeholder="Search cities…" /&gt;
+            {% endblock %}
+          {% endembed %}
+          {% embed 'uisdk:combobox-trigger' only %}
+            {% block content %}
+            &lt;button aria-label="Show timezones"&gt;&lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="m6 9 6 6 6-6"&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/button&gt;
+            {% endblock %}
+          {% endembed %}
+        &lt;/div&gt;
+      &lt;/div&gt;
+      {% embed 'uisdk:combobox-content' with { attributes: create_attribute({"hidden":""}) } only %}
+        {% block content %}
+        {% embed 'uisdk:combobox-empty' only %}
+          {% block content -%}
+            No cities found.
+          {%- endblock %}
+        {% endembed %}
+        {% embed 'uisdk:combobox-list' only %}
+          {% block content %}
+          
+                
+                {% embed 'uisdk:combobox-group' only %}
+                  {% block content %}
+                  {% embed 'uisdk:combobox-group-label' only %}
+                    {% block content -%}
+                      Americas
+                    {%- endblock %}
+                  {% endembed %}
+                  
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"America/New_York","label":"New York"} } only %}
+                          {% block content %}
+                          New York
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"America/Chicago","label":"Chicago"} } only %}
+                          {% block content %}
+                          Chicago
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"America/Denver","label":"Denver"} } only %}
+                          {% block content %}
+                          Denver
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"America/Los_Angeles","label":"Los Angeles"} } only %}
+                          {% block content %}
+                          Los Angeles
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"America/Sao_Paulo","label":"São Paulo"} } only %}
+                          {% block content %}
+                          São Paulo
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                  {% endblock %}
+                {% endembed %}
+              
+                {{ include('uisdk:combobox-separator', {}, with_context = false) }}
+                {% embed 'uisdk:combobox-group' only %}
+                  {% block content %}
+                  {% embed 'uisdk:combobox-group-label' only %}
+                    {% block content -%}
+                      Europe
+                    {%- endblock %}
+                  {% endembed %}
+                  
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"Europe/London","label":"London"} } only %}
+                          {% block content %}
+                          London
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"Europe/Paris","label":"Paris"} } only %}
+                          {% block content %}
+                          Paris
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"Europe/Berlin","label":"Berlin"} } only %}
+                          {% block content %}
+                          Berlin
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"Europe/Madrid","label":"Madrid"} } only %}
+                          {% block content %}
+                          Madrid
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                  {% endblock %}
+                {% endembed %}
+              
+                {{ include('uisdk:combobox-separator', {}, with_context = false) }}
+                {% embed 'uisdk:combobox-group' only %}
+                  {% block content %}
+                  {% embed 'uisdk:combobox-group-label' only %}
+                    {% block content -%}
+                      Asia &amp; Pacific
+                    {%- endblock %}
+                  {% endembed %}
+                  
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"Asia/Tokyo","label":"Tokyo"} } only %}
+                          {% block content %}
+                          Tokyo
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"Asia/Singapore","label":"Singapore"} } only %}
+                          {% block content %}
+                          Singapore
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"Asia/Kolkata","label":"Kolkata"} } only %}
+                          {% block content %}
+                          Kolkata
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                        {% embed 'uisdk:combobox-item' with { options: {"value":"Australia/Sydney","label":"Sydney"} } only %}
+                          {% block content %}
+                          Sydney
+                          {% embed 'uisdk:combobox-item-indicator' only %}
+                            {% block content -%}
+                              &lt;svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;&lt;path d="M20 6 9 17l-5-5"&gt;&lt;/path&gt;&lt;/svg&gt;
+                            {%- endblock %}
+                          {% endembed %}
+                          {% endblock %}
+                        {% endembed %}
+                      
+                  {% endblock %}
+                {% endembed %}
+              
+          {% endblock %}
+        {% endembed %}
+        {% endblock %}
+      {% endembed %}
+      {% endblock %}
+{% endembed %}
+</code></pre>
+      </details>
+              <section class="lab-parts" aria-labelledby="lab-parts">
+          <h2 id="lab-parts">Parts <span>24</span></h2>
+                      <details>
+              <summary><code>uisdk:combobox</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox&gt;</code></dd>
+                <dt>Options</dt><dd>container, value, default-value, query, default-query, open, default-open, multiple, max-selected, pending-announcement, filter, auto-highlight, keep-query, allow-custom-value, status, loop, modal, presentation, disabled, read-only, required, name, form, dismissible, debug</dd>                <dt>Events</dt><dd>querychange, openchange, openchangecomplete, highlight, loadmore, dismissattempt, valuechange</dd>              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-label</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-label&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-input</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-input&gt;</code></dd>
+                <dt>Options</dt><dd>for</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-trigger</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-trigger&gt;</code></dd>
+                <dt>Options</dt><dd>for</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-clear</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-clear&gt;</code></dd>
+                <dt>Options</dt><dd>keep-mounted, for</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-content</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-content&gt;</code></dd>
+                <dt>Options</dt><dd>side, align, side-offset, align-offset, collision-padding, arrow-padding, container, anchor, keep-mounted, for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-list</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-list&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-item</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-item&gt;</code></dd>
+                <dt>Options</dt><dd>label, keywords, disabled, index, value, for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-item-indicator</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-item-indicator&gt;</code></dd>
+                <dt>Options</dt><dd>keep-mounted, for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-item-icon</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-item-icon&gt;</code></dd>
+                <dt>Options</dt><dd>mirror, for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-value-icon</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-value-icon&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-group</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-group&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-group-label</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-group-label&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-separator</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-separator&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-create</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-create&gt;</code></dd>
+                <dt>Options</dt><dd>min-length, for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-empty</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-empty&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-status</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-status&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-chips</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-chips&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-chip</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-chip&gt;</code></dd>
+                <dt>Options</dt><dd>value, for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-chips-overflow</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-chips-overflow&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-item-text</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-item-text&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-select-all</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-select-all&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-chip-remove</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-chip-remove&gt;</code></dd>
+                <dt>Options</dt><dd>for</dd>                              </dl>
+            </details>
+                      <details>
+              <summary><code>uisdk:combobox-arrow</code></summary>
+              <dl>
+                <dt>Element</dt><dd><code>&lt;ui-combobox-arrow&gt;</code></dd>
+                <dt>Options</dt><dd>for, as-child</dd>                              </dl>
+            </details>
+                  </section>
+          </main>
+  </div>
+</div>
+
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"/drupal-uisdk-demo/","pathPrefix":"","currentPath":"user/login","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"en","currentQuery":{"component":"combobox","variant":"groups","view":"drupal"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"user":{"uid":0,"permissionsHash":"9d90736f37a247bac35193eb1376b4048ac3e89e3c81aaf06a00768942f5b1b0"}}</script>
+<script src="/drupal-uisdk-demo/core/misc/drupalSettingsLoader.js"></script>
+<script src="/drupal-uisdk-demo/themes/contrib/uisdk_lab/js/gallery.js" type="module"></script>
+<script src="/drupal-uisdk-demo/core/misc/drupal.js"></script>
+<script src="/drupal-uisdk-demo/core/misc/drupal.init.js"></script>
+<script src="/drupal-uisdk-demo/themes/contrib/uisdk/dist/web/combobox.js" type="module"></script>
+
+  
+
+</body></html>

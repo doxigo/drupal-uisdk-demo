@@ -1,0 +1,1 @@
+import"../chunks/button-BCnIAjrq.js";var e=e=>new Promise(t=>setTimeout(t,e));function t(t){t.innerHTML=`<ui-button pending-announcement="Saving"><button>Save</button></ui-button>`,t.querySelector(`ui-button`).addEventListener(`action`,t=>t.detail.waitUntil(e(1500)))}export{t as mount};
