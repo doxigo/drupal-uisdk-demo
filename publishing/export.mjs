@@ -112,6 +112,12 @@ for (const path of publicFiles) {
   await mkdir(dirname(target), { recursive: true });
   await copyFile(join(webRoot, path), target);
 }
+const notices = ['assets/sink-reference.js.LEGAL.txt', ...(await readdir(join(lab, 'licenses'))).map(name => 'licenses/' + name)];
+for (const name of notices) {
+  const target = join(output, relative(webRoot, lab), name);
+  await mkdir(dirname(target), { recursive: true });
+  await copyFile(join(lab, name), target);
+}
 await copyFile(join(output, route('sink', 'forms-alerts', false), 'index.html'), join(output, 'index.html'));
 await copyFile(new URL('./variants.js', import.meta.url), join(output, 'variants.js'));
 await writeFile(join(output, '.nojekyll'), '');
